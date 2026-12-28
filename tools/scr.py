@@ -71,6 +71,29 @@ def lines(data, table):
                 yield token[1], token[2]
 
 
+def rebuild(data, table, edits=None):
+    """Re-emit the events in physical order. Edits map original FEFE offsets to line bytes."""
+    pending = dict(edits or {})
+    index = events(data)
+    base = 3 + 3 * len(index)
+    blocks = sorted({(s, e) for _, s, e in index})
+    # sol0N has a prologue between the index and the first indexed block.
+    body = bytearray(data[base:blocks[0][0]])
+    offsets = {}
+    for start, end in blocks:
+        offsets[start] = len(body).to_bytes(3, "little")
+        for token in tokens(data, start, end, table):
+            if token[0] == "text":
+                line = pending.pop(token[1], token[2])
+                body += b"\xfe\xfe" + line + b"\xfe\xfe"
+            else:
+                body += struct.pack("<H", token[2]) + token[3]
+    if pending:
+        raise ValueError(f"no text at {min(pending):#x}")
+    return (len(index).to_bytes(3, "little")
+            + b"".join(offsets[s] for _, s, _ in index) + body)
+
+
 if __name__ == "__main__":
     if len(sys.argv) < 2:
         sys.exit(__doc__)

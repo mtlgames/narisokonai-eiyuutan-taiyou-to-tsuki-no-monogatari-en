@@ -8,8 +8,13 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 import build  # noqa: E402
 import iso9660  # noqa: E402
+import identity  # noqa: E402
 
 pytestmark = pytest.mark.skipif(not build.ROM.is_file(), reason="no dump in rom/")
+
+
+def test_identity():
+    identity.verify()
 
 
 def test_layout():

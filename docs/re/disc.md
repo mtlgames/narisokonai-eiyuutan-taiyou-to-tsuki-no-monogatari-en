@@ -1,6 +1,19 @@
 # Disc layout and boot flow
 
-First look from phase 0; phase 1 fills in the formats.
+## Identity test (verified, `python -X utf8 tools/identity.py`)
+
+After checking `rom.sha1`, the test rebuilds the scripts, tables and archives and passes them to
+`iso9660.patch(..., repack_all=True)`. The writer copies the filesystem metadata and gaps into an empty
+image, writes all 7,015 files and their directory addresses and sizes, and zeroes the sector padding.
+The test compares all 707,919,872 bytes against the dump. Its temporary image and executable files are
+removed on exit. The ordinary build still writes only the replacements.
+
+`pyeboot` 0.3.0 can read the disc EBOOT and sign the unmodified ELF. Reading that new wrapper back
+reproduces all 1,390,340 ELF bytes. The signed wrapper differs from the disc version, so the identity
+image retains the original EBOOT. This test covers file conversion only. A patched executable will
+need its own boot test.
+
+## Files
 
 - **verified** (read from the image): plain ISO9660, 7,015 files, no CPK or other archive around them. Game files are
   loose in `/PSP_GAME/USRDIR/umd/`, voices in `umd/voice/NNNN.at3` (6,482 `.at3` on the disc in all).

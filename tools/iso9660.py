@@ -25,16 +25,44 @@ def listing(f):
 
 def both(v): return struct.pack('<I', v) + struct.pack('>I', v)
 
-def patch(iso_in, iso_out, repl):
+def _copy_layout(source, dest, files):
+    """Copy metadata and inter-file gaps, leaving file sectors empty for the writer."""
+    if os.path.exists(dest) and os.path.samefile(source, dest):
+        raise ValueError('a full repack needs a separate destination')
+    with open(source, 'rb') as src, open(dest, 'wb') as out:
+        for lba, size, _ in sorted(files.values()):
+            if not size:
+                continue
+            start = lba * 2048
+            if start < src.tell():
+                raise ValueError(f'overlapping ISO files at sector {lba}')
+            out.write(src.read(start - src.tell()))
+            next_sector = start + ((size + 2047) // 2048) * 2048
+            src.seek(next_sector)
+            out.seek(next_sector)
+        shutil.copyfileobj(src, out)
+        out.truncate()
+
+def patch(iso_in, iso_out, repl, *, repack_all=False):
+    """With repack_all, read back and reinsert even unchanged files through the same writer."""
     with open(iso_in, 'rb') as f: files = {p: (lba, ln, pos) for p, lba, ln, pos in listing(f)}
     repl = {'/' + p.replace('\\', '/').lstrip('/'): d for p, d in repl.items()}  # Git Bash rewrites a leading /
     for p in repl:   # before the copy: a failed put must not leave OUT as an unpatched copy
         if p not in files: raise ValueError(f'{p}: not in the image (give the path `list` prints, without the leading /)')
-    if os.path.abspath(iso_in) != os.path.abspath(iso_out): shutil.copyfile(iso_in, iso_out)
-    with open(iso_out, 'r+b') as f:
+    if repack_all:
+        _copy_layout(iso_in, iso_out, files)
+    elif os.path.abspath(iso_in) != os.path.abspath(iso_out):
+        shutil.copyfile(iso_in, iso_out)
+    with open(iso_in, 'rb') as src, open(iso_out, 'r+b') as f:
         f.seek(0, 2); end = f.tell(); assert end % 2048 == 0
-        for p, data in repl.items():
+        for p in (files if repack_all else repl):
             lba, ln, pos = files[p]
+            if p in repl:
+                data = repl[p]
+            else:
+                src.seek(lba * 2048)
+                data = src.read(ln)
+                if len(data) != ln: raise ValueError(f'{p}: truncated file')
             if -(-len(data) // 2048) <= -(-ln // 2048): new_lba = lba
             else:
                 new_lba = end // 2048; f.seek(end); f.write(b'\0' * (-(-len(data) // 2048) * 2048)); end += -(-len(data) // 2048) * 2048

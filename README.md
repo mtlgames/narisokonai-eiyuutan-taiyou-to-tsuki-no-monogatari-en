@@ -42,6 +42,8 @@ cd narisokonai-eiyuutan-taiyou-to-tsuki-no-monogatari-en
 # copy your dump to: rom/Narisokonai Eiyuutan - Taiyou to Tsuki no Monogatari.iso
 #   (707,919,872 bytes, SHA-1 164ff21b00b460062ca3254a5a204c29ad9014d0; the build refuses any other dump, see rom.sha1)
 python -X utf8 tools/build.py                          # -> build/narisokonai_en.iso
+python -m pip install pytest pyeboot==0.3.0           # for the checks
+python -X utf8 tools/identity.py                       # compare an unedited repack with the dump
 python -X utf8 tools/check.py                          # tests + text lint
 ```
 

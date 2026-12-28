@@ -20,7 +20,10 @@ Uncompressed. `u24 count`, `count` x `u24 offset` (from the end of the offset ta
   them structurally, so **there are no byte offsets inside an event**: changing a line's length only moves later
   events, fixed up in the u24 table.
 
-`tools/scr.py` parses all 57 files with no unexplained byte (`tools/recon_check.py`). Interpreter dispatch:
+`tools/scr.py` parses all indexed events of all 57 files (`tools/recon_check.py`). In each of the six `sol`
+scripts, 1,511 bytes precede the first indexed event after the offset table. This region has no `FE FE`
+line delimiters. Its meaning is unverified. `scr.rebuild` preserves it, serializes every distinct event once
+in physical order, then emits offsets in ID order, including aliases (`tools/identity.py`). Interpreter dispatch:
 0x0882EBD0 (script base pointer at 0x097DC8F8, position at 0x097D941C).
 
 ## Codes inside lines
@@ -43,7 +46,10 @@ file: 12,719 / 1,999 / 2,412 / 3,787 / 4,367 / 5,162); the `niko` files add 2,44
 
 One stream read in order by the loader 0x0883A1D0-0x0883DB3C (201 calls of the byte reader 0x0883A0D4), so strings
 can change length if their length bytes follow. Strings are `u8 length` + Shift-JIS: a scan finds about 1,900
-(1,795 unique). The record layout is phase 4 work.
+(1,795 unique). The first block has a u24 byte length including the length word (2,644), u16 count (224),
+then that many length-prefixed names. `tools/sol.py` rebuilds this block and the opcode-size table at
+the original offset 336903 and preserves intervening and trailing bytes. The remaining record layout
+is phase 4 work. The argument table offset applies only to the original file once names change length.
 
 ## EBOOT strings
 
