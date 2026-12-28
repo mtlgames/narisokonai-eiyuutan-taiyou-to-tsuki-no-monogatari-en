@@ -1,0 +1,12 @@
+# cold boot with an empty memory stick -> three system-data prompts -> title -> Start -> title menu (NewGame/Continue/Option/Install)
+700 -
+6 circle
+200 -
+6 circle
+200 -
+6 circle
+300 -
+6 circle
+300 -
+6 start
+300 -
