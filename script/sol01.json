@@ -1086,7 +1086,7 @@
    "sol01:098AB1"
   ],
   "jp": "もうちょっと待って、ピンチになったときに",
-  "en": "Why not wait a bit? Wouldn't it be cooler",
+  "en": "Why not wait a bit? Wouldn't we",
   "dup": "sol01:098AB1"
  },
  {
@@ -1097,7 +1097,7 @@
    "sol01:098ADD"
   ],
   "jp": "助けたほうがカッコよくないかな？\\E",
-  "en": "to swoop in when they're in a pinch?\\E",
+  "en": "cut a finer figure swooping in\nto save them at the last moment?\\E",
   "dup": "sol01:098AB1"
  },
  {
@@ -2061,7 +2061,7 @@
    "sol01:09A197"
   ],
   "jp": "%Sえっ？　ここには山登りのために",
-  "en": "%SOh? I thought we were..."
+  "en": "%SOh? Isn't this a hike?"
  },
  {
   "id": "sol01:09A1BB",
@@ -2125,7 +2125,7 @@
    "sol01:09A2A3"
   ],
   "jp": "えっ？　ここには山登りのために",
-  "en": "Oh? I thought we were here to go",
+  "en": "Oh? Isn't this a hike? I thought we'd come",
   "dup": "sol01:09A2A3"
  },
  {
@@ -2136,7 +2136,7 @@
    "sol01:09A2C5"
   ],
   "jp": "来たんじゃありませんでしたっけ？\\E",
-  "en": "mountain climbing. Was I mistaken?\\E",
+  "en": "here to climb the mountain. Was I mistaken?\\E",
   "dup": "sol01:09A2A3"
  },
  {
@@ -2659,7 +2659,7 @@
    "sol01:09AEE6"
   ],
   "jp": "%Sみんなの考えていることがわかって便利ね",
-  "en": "%SIt's pretty convenient."
+  "en": "%SIt's pretty handy."
  },
  {
   "id": "sol01:09AF12",
@@ -2709,7 +2709,7 @@
    "sol01:09AFA6"
   ],
   "jp": "みんなの考えていることがわかって便利ね\\E",
-  "en": "It's pretty convenient.\nI can tell what everyone's thinking.\\E"
+  "en": "It's pretty handy.\nI can tell what everyone's thinking!\\E"
  },
  {
   "id": "sol01:09AFE4",
@@ -3093,7 +3093,7 @@
    "sol01:09B67E"
   ],
   "jp": "仲間や敵の考えていることがわかるんだ",
-  "en": "I can read friend and foe alike, down to their",
+  "en": "I can read friend and foe alike, down",
   "dup": "sol01:09B67E"
  },
  {
@@ -3104,7 +3104,7 @@
    "sol01:09B6A6"
   ],
   "jp": "戦いの場では重宝している\\E",
-  "en": "very thoughts. It serves me well in battle.\\E",
+  "en": "to their very thoughts. Quite handy in battle.\\E",
   "dup": "sol01:09B67E"
  },
  {
@@ -3459,7 +3459,7 @@
    "sol01:09BCA6"
   ],
   "jp": "…仲間同士、『心の声』が聞こえるんだ",
-  "en": "...In a party, everyone hears 'the voice",
+  "en": "...With 'the voice of the heart,' companions",
   "dup": "sol01:09BCA6"
  },
  {
@@ -3470,7 +3470,7 @@
    "sol01:09BCCE"
   ],
   "jp": "不満や侮蔑、隠し事…",
-  "en": "of the heart.' Complaints, contempt,",
+  "en": "can hear each other's thoughts. Complaints,",
   "dup": "sol01:09BCA6"
  },
  {
@@ -3481,7 +3481,7 @@
    "sol01:09BCE6"
   ],
   "jp": "全部、筒抜けさ\\E",
-  "en": "secrets... Nothing stays hidden.\\E",
+  "en": "contempt, secrets... Nothing stays hidden.\\E",
   "dup": "sol01:09BCA6"
  },
  {
@@ -3718,7 +3718,7 @@
    "sol01:09C134"
   ],
   "jp": "%Sなんで私たちの両親を殺したの！？",
-  "en": "%SWhy'd you kill them!?"
+  "en": "%SOur parents... Why!?"
  },
  {
   "id": "sol01:09C15A",
@@ -3748,7 +3748,7 @@
    "sol01:09C1AA"
   ],
   "jp": "なんで私たちの両親を殺したの！？",
-  "en": "Why'd you kill them!?",
+  "en": "Our parents...",
   "dup": "sol01:09C1AA"
  },
  {
@@ -3759,7 +3759,7 @@
    "sol01:09C1CE"
   ],
   "jp": "答えろ！\\E",
-  "en": "Our parents! Answer me!\\E",
+  "en": "Why'd you kill them!? Answer me!\\E",
   "dup": "sol01:09C1AA"
  },
  {
@@ -3835,7 +3835,7 @@
    "sol01:09C37C"
   ],
   "jp": "あの二人の子供か…",
-  "en": "So you're the children of those two...",
+  "en": "Their kids, huh...",
   "dup": "sol01:09C37C"
  },
  {
@@ -3846,7 +3846,7 @@
    "sol01:09C392"
   ],
   "jp": "…お前たちの相手をしている暇はない\\E",
-  "en": "...I don't have time to deal with you.\\E",
+  "en": "I don't have time for you.\\E",
   "dup": "sol01:09C37C"
  },
  {
@@ -12124,7 +12124,7 @@
    "sol01:0A5DDE"
   ],
   "jp": "これも世界樹崩壊の影響でしょうか…\\E",
-  "en": "Could this be another effect\nof the World Tree's collapse...?\\E",
+  "en": "Could this be another sign that\nthe World Tree is nearing collapse...?\\E",
   "dup": "sol01:0A5DB4"
  },
  {
@@ -12264,7 +12264,7 @@
    "sol01:0A6614"
   ],
   "jp": "初めての土地だし、まずは街で情報を集めよう\\E",
-  "en": "We've never been here before,\nso let's ask around the city first!\\E"
+  "en": "I've never been here before,\nso let's ask around the city first!\\E"
  },
  {
   "id": "sol01:0A67E8",
@@ -12317,7 +12317,7 @@
    "sol01:0A6897"
   ],
   "jp": "%Sよし！　まずは街で情報集めだ！",
-  "en": "%SAll right! Townsfolk!"
+  "en": "%SLet's ask around town!"
  },
  {
   "id": "sol01:0A68BB",
@@ -12327,7 +12327,7 @@
    "sol01:0A68BB"
   ],
   "jp": "%Sよし！　まずはギルドで情報集めだ！",
-  "en": "%SAll right! The guild!"
+  "en": "%SLet's ask at the guild!"
  },
  {
   "id": "sol01:0A68E3",
@@ -12347,7 +12347,7 @@
    "sol01:0A691D"
   ],
   "jp": "よし！　まずは街で情報集めだ！\\E",
-  "en": "All right! Townsfolk! Let's hit the streets\nand see what we can dig up first!\\E"
+  "en": "All right! Townsfolk!\nLet's see what they've got to tell us!\\E"
  },
  {
   "id": "sol01:0A6953",
@@ -14787,7 +14787,7 @@
    "sol01:0A95A0"
   ],
   "jp": "%Sそんなことよりお腹がすきました…",
-  "en": "%SMore importantly, food..."
+  "en": "%SUm, could we eat first?"
  },
  {
   "id": "sol01:0A95E4",
@@ -14851,7 +14851,7 @@
    "sol01:0A96CC"
   ],
   "jp": "そんなことよりお腹がすきました…\\E",
-  "en": "More importantly, food...\nI'm afraid I'm rather hungry...\\E"
+  "en": "Um, could we eat first?\nI'm afraid I'm rather hungry...\\E"
  },
  {
   "id": "sol01:0A9729",
@@ -15092,7 +15092,7 @@
    "sol01:0A9AEA"
   ],
   "jp": "そんなことより腹が減ったな…\\E",
-  "en": "I could go for a bite...\nGetting hungry over here.\\E"
+  "en": "I could go for a bite...\nAll this talk's given me an appetite.\\E"
  },
  {
   "id": "sol01:0A9B2A",
@@ -19502,7 +19502,7 @@
    "sol01:0AEAA1"
   ],
   "jp": "世界に火・水・風・樹の",
-  "en": "You do know that the world has",
+  "en": "Surely you know of the Fire,",
   "dup": "sol01:0AEAA1"
  },
  {
@@ -19513,7 +19513,7 @@
    "sol01:0AEABB"
   ],
   "jp": "神殿があるのは知っておるな？\\E",
-  "en": "four temples: those of fire,\nwater and wind, and the Tree Temple?\\E",
+  "en": "Water, Wind and Tree Temples?\\E",
   "dup": "sol01:0AEAA1"
  },
  {
@@ -19986,7 +19986,7 @@
    "sol01:0AF267"
   ],
   "jp": "それゆえ、樹の神殿の権威は別格なのだ",
-  "en": "That is why the Tree Temple's authority",
+  "en": "That is why the Tree Temple stands above",
   "dup": "sol01:0AF23F"
  },
  {
@@ -19997,7 +19997,7 @@
    "sol01:0AF28F"
   ],
   "jp": "この数千年の長きに渡ってな…！\\E",
-  "en": "has stood apart for thousands of years...!\\E",
+  "en": "us all. And has for thousands of years...!\\E",
   "dup": "sol01:0AF23F"
  },
  {
@@ -20108,7 +20108,7 @@
    "sol01:0AF457"
   ],
   "jp": "そうだ！　樹の神殿は悪くない！\\E",
-  "en": "They did nothing wrong! Not the Tree Temple!\\E"
+  "en": "They did nothing wrong!\nLay off the Tree Temple!\\E"
  },
  {
   "id": "sol01:0AF48D",
@@ -20118,7 +20118,7 @@
    "sol01:0AF48D"
   ],
   "jp": "そうさ！　世界を護って",
-  "en": "Right! Protect the world, and have",
+  "en": "Right! Protect the world and everyone makes",
   "dup": "sol01:0AF48D"
  },
  {
@@ -20129,7 +20129,7 @@
    "sol01:0AF4A7"
   ],
   "jp": "皆からチヤホヤされたいんだ！\\E",
-  "en": "everybody make a big fuss over us!\\E",
+  "en": "a big fuss over you! That's the whole idea!\\E",
   "dup": "sol01:0AF48D"
  },
  {
@@ -20291,7 +20291,7 @@
    "sol01:0AF7ED"
   ],
   "jp": "そうよ！　世界を護って",
-  "en": "Yes! Protect the world,",
+  "en": "Yes! Protect the world and everyone",
   "dup": "sol01:0AF7ED"
  },
  {
@@ -20302,7 +20302,7 @@
    "sol01:0AF807"
   ],
   "jp": "みんなの憧れの的になるのよ！\\E",
-  "en": "and have everybody idolize me!\\E",
+  "en": "looks up to you! That's the whole point!\\E",
   "dup": "sol01:0AF7ED"
  },
  {
@@ -21325,7 +21325,7 @@
    "sol01:0B0D40"
   ],
   "jp": "ドラゴンって……",
-  "en": "Don't tell me it's the one that's",
+  "en": "Don't tell me it's the one",
   "dup": "sol01:0B0D0C"
  },
  {
@@ -21336,7 +21336,7 @@
    "sol01:0B0D54"
   ],
   "jp": "まさかキドラ村を襲ってたやつじゃあ…！\\E",
-  "en": "been attacking Kidra Village...!\\E",
+  "en": "that attacked Kidra Village...!\\E",
   "dup": "sol01:0B0D0C"
  },
  {

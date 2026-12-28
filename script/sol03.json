@@ -12555,7 +12555,7 @@
    "sol03:0AB880"
   ],
   "jp": "%S安心してください　青風の革命軍は",
-  "en": "%SRest easy, the rebels"
+  "en": "%SRest easy! We'll defeat"
  },
  {
   "id": "sol03:0AB8A6",
@@ -12586,7 +12586,7 @@
    "sol03:0AB908"
   ],
   "jp": "安心してください　青風の革命軍は",
-  "en": "Rest easy, the rebels of the Blue Wind",
+  "en": "Rest easy! We'll defeat the Blue Wind",
   "dup": "sol03:0AB908"
  },
  {
@@ -12597,7 +12597,7 @@
    "sol03:0AB92C"
   ],
   "jp": "ボクたちが討伐してご覧に入れます！\\E",
-  "en": "will be subdued! W-we'll do it, you'll see!\\E",
+  "en": "Rebel Army for you. Y-you'll see!\\E",
   "dup": "sol03:0AB908"
  },
  {
@@ -12974,7 +12974,7 @@
    "sol03:0ABFC4"
   ],
   "jp": "お言葉ですが、ならず者など問題ありません",
-  "en": "Sir, ruffians? No trouble at all,",
+  "en": "Sir, ruffians? No trouble at all, if I may",
   "dup": "sol03:0ABFC4"
  },
  {
@@ -12985,7 +12985,7 @@
    "sol03:0ABFF0"
   ],
   "jp": "どうか大船に乗ったつもりでいてください\\E",
-  "en": "if I may say so. Do consider yourself\naboard the sturdiest of ships.\\E",
+  "en": "say so. You're in good hands, I assure you.\\E",
   "dup": "sol03:0ABFC4"
  },
  {
@@ -13062,7 +13062,7 @@
    "sol03:0AC112"
   ],
   "jp": "う～ん、割にあわなさそうな相手ですね…",
-  "en": "Hmm, a poor bargain, this foe... Shall we",
+  "en": "Hmm, a poor bargain... Shall we pass",
   "dup": "sol03:0AC112"
  },
  {
@@ -13073,7 +13073,7 @@
    "sol03:0AC13C"
   ],
   "jp": "今回の世界樹の実は見送りましょうか\\E",
-  "en": "pass on the World Tree fruit this time?\\E",
+  "en": "on the World Tree fruit this time?\\E",
   "dup": "sol03:0AC112"
  },
  {
@@ -13227,7 +13227,7 @@
    "sol03:0AC408"
   ],
   "jp": "やつらは人心をたぶらかし、",
-  "en": "I hear that they beguile people's hearts,",
+  "en": "I hear they trick people",
   "dup": "sol03:0AC408"
  },
  {
@@ -13238,7 +13238,7 @@
    "sol03:0AC426"
   ],
   "jp": "自分達の仲間を増やしていると聞きます\\E",
-  "en": "and so add to their own numbers.\\E",
+  "en": "into joining their ranks.\\E",
   "dup": "sol03:0AC408"
  },
  {
@@ -13391,7 +13391,7 @@
    "sol03:0AC769"
   ],
   "jp": "私に力がないばかりに",
-  "en": "All because I have no strength,",
+  "en": "It is my own inadequacy that has left",
   "dup": "sol03:0AC74B"
  },
  {
@@ -13402,7 +13402,7 @@
    "sol03:0AC781"
   ],
   "jp": "この国は、無法者ばかりだ…\\E",
-  "en": "this country is full of outlaws...\\E",
+  "en": "this country overrun with outlaws...\\E",
   "dup": "sol03:0AC74B"
  },
  {
@@ -13625,7 +13625,7 @@
    "sol03:0ACD29"
   ],
   "jp": "そして…　『無垢なる世界樹の実』を",
-  "en": "And... we weren't able to find",
+  "en": "And... we couldn't find the 'Pure",
   "dup": "sol03:0ACD29"
  },
  {
@@ -13636,7 +13636,7 @@
    "sol03:0ACD4F"
   ],
   "jp": "見つけることもできませんでした",
-  "en": "the 'Pure World Tree Fruit,' either.",
+  "en": "World Tree Fruit,' either. ...I realize",
   "dup": "sol03:0ACD29"
  },
  {
@@ -13647,7 +13647,7 @@
    "sol03:0ACD71"
   ],
   "jp": "…私の力のなさを痛感しております\\E",
-  "en": "...I feel my own lack of strength so keenly.\\E",
+  "en": "now how little I've been able to do.\\E",
   "dup": "sol03:0ACD29"
  },
  {
@@ -14156,7 +14156,7 @@
    "sol03:0AD5F8"
   ],
   "jp": "%S風の神女様の神託ですけど、",
-  "en": "%SOracle's divine message"
+  "en": "%SAbout the wind oracle..."
  },
  {
   "id": "sol03:0AD659",
@@ -14263,7 +14263,7 @@
    "sol03:0AD835"
   ],
   "jp": "風の神女様の神託ですけど、",
-  "en": "The oracle's divine message, um...",
+  "en": "About the wind oracle... Um, her divine",
   "dup": "sol03:0AD835"
  },
  {
@@ -14274,7 +14274,7 @@
    "sol03:0AD853"
   ],
   "jp": "全然、当てになりませんでしたね\\E",
-  "en": "It wasn't the least bit reliable, was it?\\E",
+  "en": "message wasn't the least bit reliable, was it?\\E",
   "dup": "sol03:0AD835"
  },
  {
@@ -14972,7 +14972,7 @@
    "sol03:0AE5BE"
   ],
   "jp": "%S風の神女様の神託をいただいたわけですが、",
-  "en": "%SOracle's divine message?"
+  "en": "%SThe divine message?"
  },
  {
   "id": "sol03:0AE62B",
@@ -15079,7 +15079,7 @@
    "sol03:0AE805"
   ],
   "jp": "風の神女様の神託をいただいたわけですが、",
-  "en": "The oracle's divine message?",
+  "en": "The divine message? We did receive",
   "dup": "sol03:0AE805"
  },
  {
@@ -15090,7 +15090,7 @@
    "sol03:0AE831"
   ],
   "jp": "全然、当てになりませんでしたねえ\\E",
-  "en": "We did receive it, yes, but it\nproved to be of no use whatsoever.\\E",
+  "en": "one from the wind oracle, yes,\nbut it proved to be of no use whatsoever.\\E",
   "dup": "sol03:0AE805"
  },
  {
@@ -15186,7 +15186,7 @@
    "sol03:0AE9E2"
   ],
   "jp": "%S風の神女様の神託を聞いた結果がこれだもの",
-  "en": "%SOracle's divine message!"
+  "en": "%SWe listened to her!"
  },
  {
   "id": "sol03:0AEA6D",
@@ -15283,7 +15283,7 @@
    "sol03:0AEBF3"
   ],
   "jp": "風の神女様の神託を聞いた結果がこれだもの",
-  "en": "The oracle's divine message!",
+  "en": "We listened to her! And look where",
   "dup": "sol03:0AEBF3"
  },
  {
@@ -15294,7 +15294,7 @@
    "sol03:0AEC1F"
   ],
   "jp": "あ～あ　ガッカリだなあ\\E",
-  "en": "We listened to it, and this is what\nwe got. Awww, what a letdooown.\\E",
+  "en": "the wind oracle's divine message got us.\nAwww, what a letdooown.\\E",
   "dup": "sol03:0AEBF3"
  },
  {
@@ -16115,7 +16115,7 @@
    "sol03:0AF97D"
   ],
   "jp": "%S嬉しいけど、褒美が欲しくてしたことじゃない",
-  "en": "%SWe didn't want a reward."
+  "en": "%SIt wasn't for a reward!"
  },
  {
   "id": "sol03:0AF9AD",
@@ -16159,7 +16159,7 @@
    "sol03:0AFA39"
   ],
   "jp": "嬉しいけど、褒美が欲しくてしたことじゃない",
-  "en": "We didn't want a reward.",
+  "en": "It wasn't for a reward! I'm glad you",
   "dup": "sol03:0AFA39"
  },
  {
@@ -16170,7 +16170,7 @@
    "sol03:0AFA67"
   ],
   "jp": "気にしないでくれ\\E",
-  "en": "I'm happy you offered, but that's not\nwhy we did it. Don't worry about it!\\E",
+  "en": "offered, though. Don't worry about it!\\E",
   "dup": "sol03:0AFA39"
  },
  {
@@ -16181,7 +16181,7 @@
    "sol03:0AFA8F"
   ],
   "jp": "そんなものより、もっと良いものが欲しいな\\E",
-  "en": "Got anything better?\nI'd rather have that than this thing.\\E"
+  "en": "Got anything better?\\E"
  },
  {
   "id": "sol03:0AFB0D",
@@ -16233,7 +16233,7 @@
    "sol03:0AFC1F"
   ],
   "jp": "そんなものより、もっと良いものが欲しいわ\\E",
-  "en": "I want something better.\nBetter than that, anyway.\\E"
+  "en": "I want something better.\\E"
  },
  {
   "id": "sol03:0AFC9D",
@@ -16605,7 +16605,7 @@
    "sol03:0B02CB"
   ],
   "jp": "%S非常に嬉しいですけど…",
-  "en": "%SI am truly delighted..."
+  "en": "%SI'm truly delighted, but"
  },
  {
   "id": "sol03:0B02E7",
@@ -16647,7 +16647,7 @@
    "sol03:0B0373"
   ],
   "jp": "非常に嬉しいですけど、",
-  "en": "I am truly delighted, but we merely",
+  "en": "I'm truly delighted, but we merely",
   "dup": "sol03:0B0373"
  },
  {
@@ -16712,7 +16712,7 @@
    "sol03:0B046B"
   ],
   "jp": "%S私たちは当然のことをしただけですよ～",
-  "en": "%SIt was only naturalll!"
+  "en": "%SWe just did our paaart!"
  },
  {
   "id": "sol03:0B0495",
@@ -16754,7 +16754,7 @@
    "sol03:0B050B"
   ],
   "jp": "私たちは当然のことをしただけですよ～",
-  "en": "It was only naturalll! Buuut, instead of that,",
+  "en": "We just did our paaart! Buuut,",
   "dup": "sol03:0B050B"
  },
  {
@@ -16765,7 +16765,7 @@
    "sol03:0B0533"
   ],
   "jp": "それより、できれば神女様にお目通りを…\\E",
-  "en": "could I maybe get to meet the oracle...?\\E",
+  "en": "could I maybe meet the oracle instead...?\\E",
   "dup": "sol03:0B050B"
  },
  {
@@ -17006,7 +17006,7 @@
    "sol03:0B0912"
   ],
   "jp": "革命軍を倒した%PN10殿が",
-  "en": "After all, Folia-sama has you with her,",
+  "en": "You defeated the rebels, %PN10-dono,",
   "dup": "sol03:0B0912"
  },
  {
@@ -17017,7 +17017,7 @@
    "sol03:0B092D"
   ],
   "jp": "フォリア様についているのですから",
-  "en": "%PN10-dono, who defeated the rebels.",
+  "en": "and you're at Folia-sama's side.",
   "dup": "sol03:0B0912"
  },
  {
@@ -17692,7 +17692,7 @@
    "sol03:0B1528"
   ],
   "jp": "風の巫女、いや革命軍の仲間め！",
-  "en": "Wind priestess? No, a rebel!",
+  "en": "Priestess?",
   "dup": "sol03:0B1528"
  },
  {
@@ -17703,7 +17703,7 @@
    "sol03:0B154A"
   ],
   "jp": "覚悟しろ！\\E",
-  "en": "You're one of them! Get ready!\\E",
+  "en": "No, a rebel! Get ready!\\E",
   "dup": "sol03:0B1528"
  },
  {
@@ -17796,7 +17796,7 @@
    "sol03:0B1784"
   ],
   "jp": "風の巫女、いいえ、革命軍め！",
-  "en": "Wind priestess? Ha! A rebel!",
+  "en": "Priestess? Ha! A rebel! Submit thyself",
   "dup": "sol03:0B1784"
  },
  {
@@ -17807,7 +17807,7 @@
    "sol03:0B17A4"
   ],
   "jp": "神妙にお縄を頂戴するのよ！\\E",
-  "en": "Submit thyself meekly to my ropes!\\E",
+  "en": "meekly to my ropes, wind priestess!\\E",
   "dup": "sol03:0B1784"
  },
  {
@@ -17848,7 +17848,7 @@
    "sol03:0B18CF"
   ],
   "jp": "風の巫女、いや革命軍の一味！",
-  "en": "The wind priestess... a rebel!",
+  "en": "The priestess... a rebel!",
   "dup": "sol03:0B18CF"
  },
  {
@@ -17859,7 +17859,7 @@
    "sol03:0B18EF"
   ],
   "jp": "覚悟してください！\\E",
-  "en": "You're one of them! P-please prepare yourself!\\E",
+  "en": "P-please prepare yourself!\\E",
   "dup": "sol03:0B18CF"
  },
  {
@@ -17975,7 +17975,7 @@
    "sol03:0B1B23"
   ],
   "jp": "風の巫女が革命軍の一味とはな！",
-  "en": "A priestess of the wind, and a rebel!",
+  "en": "A priestess, and a rebel! Who'd have",
   "dup": "sol03:0B1B23"
  },
  {
@@ -17986,7 +17986,7 @@
    "sol03:0B1B45"
   ],
   "jp": "さあ、もう覚悟しな！\\E",
-  "en": "Who'd have thought? Come on, time to give up!\\E",
+  "en": "thought it of the wind priestess?\nCome on, time to give up!\\E",
   "dup": "sol03:0B1B23"
  },
  {
@@ -18072,7 +18072,7 @@
    "sol03:0B1D0D"
   ],
   "jp": "%Sそれでは…、話を聞かせていただけますか？",
-  "en": "%SNow then... may we hear?"
+  "en": "%SNow then... may we hear"
  },
  {
   "id": "sol03:0B1D9B",
@@ -19509,7 +19509,7 @@
    "sol03:0B3DC5"
   ],
   "jp": "むぅ～　出たなぁ！　怪人ハンバーグ～！",
-  "en": "Rrrgh! Hamburger Monster! So you've",
+  "en": "Rrrgh! Hamburger Monster! So you've shown up!",
   "dup": "sol03:0B3DC5"
  },
  {
@@ -19520,7 +19520,7 @@
    "sol03:0B3DEF"
   ],
   "jp": "正義の力でおまえを",
-  "en": "shown up! By the power of justice,",
+  "en": "By the power of justice, I'll make",
   "dup": "sol03:0B3DC5"
  },
  {
@@ -19531,7 +19531,7 @@
    "sol03:0B3E05"
   ],
   "jp": "ミンチに戻してくれるぅ～！\\E",
-  "en": "I'll turn you back into minced meat!\\E",
+  "en": "mincemeat of you all over again!\\E",
   "dup": "sol03:0B3DC5"
  },
  {
@@ -19773,7 +19773,7 @@
    "sol03:0B418B"
   ],
   "jp": "フフッ…　よくもおめおめと私の前に",
-  "en": "Heheh... You dare appear before me,",
+  "en": "Heheh... You dare appear before me",
   "dup": "sol03:0B418B"
  },
  {
@@ -19784,7 +19784,7 @@
    "sol03:0B41B1"
   ],
   "jp": "姿を現せたものだな！",
-  "en": "without a shred of shame! Now, at last,",
+  "en": "so brazenly! After all these years,",
   "dup": "sol03:0B418B"
  },
  {
@@ -19795,7 +19795,7 @@
    "sol03:0B41C9"
   ],
   "jp": "積年の恨み！　今こそ晴らさせてもらう！\\E",
-  "en": "I shall avenge my grudge of many years!\\E",
+  "en": "I shall finally have my revenge!\\E",
   "dup": "sol03:0B418B"
  },
  {
@@ -19942,7 +19942,7 @@
    "sol03:0B4487"
   ],
   "jp": "%Sうう～　歯が抜ける～",
-  "en": "%SUrgh... My teeth are..."
+  "en": "%SUgh! I'm losing my teeth!"
  },
  {
   "id": "sol03:0B44A1",
@@ -20006,7 +20006,7 @@
    "sol03:0B457B"
   ],
   "jp": "うう～　歯が抜ける～",
-  "en": "Urgh... My teeth are falling out...",
+  "en": "Ugh! I'm losing my teeth!",
   "dup": "sol03:0B457B"
  },
  {
@@ -20017,7 +20017,7 @@
    "sol03:0B4593"
   ],
   "jp": "ああ…　なんてことだ！",
-  "en": "Ohhh... How dreadful!",
+  "en": "Ohhh... How dreadful! There goes",
   "dup": "sol03:0B457B"
  },
  {
@@ -20028,7 +20028,7 @@
    "sol03:0B45AD"
   ],
   "jp": "どんどん歯が抜けていく～\\E",
-  "en": "They just keep falling and falling...\\E",
+  "en": "another one... And another...\\E",
   "dup": "sol03:0B457B"
  },
  {
@@ -20193,7 +20193,7 @@
    "sol03:0B4885"
   ],
   "jp": "そうですね…",
-  "en": "Quite so... I detect a slight",
+  "en": "Quite so... I detect a slight decline",
   "dup": "sol03:0B4885"
  },
  {
@@ -20204,7 +20204,7 @@
    "sol03:0B4895"
   ],
   "jp": "少々品が悪くなったような…\\E",
-  "en": "decline in quality...\\E",
+  "en": "in the quality of her manners...\\E",
   "dup": "sol03:0B4885"
  },
  {
@@ -20864,7 +20864,7 @@
    "sol03:0B5391"
   ],
   "jp": "逃してしまいますよ～！\\E",
-  "en": "to get close to the oracllle!\\E",
+  "en": "to get clooose to the oracle!\\E",
   "dup": "sol03:0B5345"
  },
  {
@@ -21185,7 +21185,7 @@
    "sol03:0B59C4"
   ],
   "jp": "%Sこのニセフォリアめ！　正体を現しなさい！",
-  "en": "%SYou phony Fake Folia!"
+  "en": "%SFake Folia! Who are you!?"
  },
  {
   "id": "sol03:0B59F2",
@@ -21225,7 +21225,7 @@
    "sol03:0B5A82"
   ],
   "jp": "このニセフォリアめ！　正体を現しなさい！\\E",
-  "en": "You phony Fake Folia!\nShow your true self this instant!\\E"
+  "en": "Fake Folia! Who are you!?\nShow your true self this instant!\\E"
  },
  {
   "id": "sol03:0B5AC8",
@@ -21305,7 +21305,7 @@
    "sol03:0B5C45"
   ],
   "jp": "フォリアの偽者か…　正体を現しな！\\E",
-  "en": "A fake Folia, is it...\nTime to show your true colors.\\E"
+  "en": "A fake Folia, is it...\nLet's see who you really are.\\E"
  },
  {
   "id": "sol03:0B5C85",
@@ -21734,7 +21734,7 @@
    "sol03:0B62CF"
   ],
   "jp": "おいおまえ！　正体を現せ！\\E",
-  "en": "Show us your true colors!\\E",
+  "en": "Show us who you really are!\\E",
   "dup": "sol03:0B62BD"
  },
  {
@@ -21921,7 +21921,7 @@
    "sol03:0B65D5"
   ],
   "jp": "おいおまえ！　正体を現せ！\\E",
-  "en": "Show us your true colors!\\E",
+  "en": "Show us who you really are!\\E",
   "dup": "sol03:0B65B7"
  },
  {
@@ -22369,7 +22369,7 @@
    "sol03:0B6E28"
   ],
   "jp": "たしか、呼び出した後、",
-  "en": "her outside, and then hid her somewhere",
+  "en": "her away and hid her somewhere",
   "dup": "sol03:0B6E14"
  },
  {
@@ -22467,7 +22467,7 @@
    "sol03:0B70F5"
   ],
   "jp": "幸い今回は大丈夫でしたけど、",
-  "en": "Luckily, I was all right this time,",
+  "en": "Luckily, I'm all right this time.",
   "dup": "sol03:0B70F5"
  },
  {
@@ -22478,7 +22478,7 @@
    "sol03:0B7115"
   ],
   "jp": "巫女は人に触れられると、穢れを受けて、",
-  "en": "but if a priestess is touched, she takes on",
+  "en": "If anyone touches a priestess, she takes on",
   "dup": "sol03:0B70F5"
  },
  {
@@ -23156,7 +23156,7 @@
    "sol03:0B7D21"
   ],
   "jp": "%Sじゃ、罪を償ってもらおうか？",
-  "en": "%SSo, how about you atone?"
+  "en": "%SSo, care to make amends?"
  },
  {
   "id": "sol03:0B7D43",
@@ -23208,7 +23208,7 @@
    "sol03:0B7DFD"
   ],
   "jp": "じゃ、罪を償ってもらおうか？\\E",
-  "en": "So, how about you atone?\\E"
+  "en": "So, care to make amends?\\E"
  },
  {
   "id": "sol03:0B7E37",
@@ -23250,7 +23250,7 @@
    "sol03:0B7EB2"
   ],
   "jp": "%Sいやあ、参りました",
-  "en": "%SMy, I concede defeat!"
+  "en": "%SMy, well played!"
  },
  {
   "id": "sol03:0B7ECA",
@@ -23292,7 +23292,7 @@
    "sol03:0B7F76"
   ],
   "jp": "いやあ、参りました",
-  "en": "My, I concede defeat!",
+  "en": "My, well played!",
   "dup": "sol03:0B7F76"
  },
  {
@@ -23376,7 +23376,7 @@
    "sol03:0B8156"
   ],
   "jp": "%PN10、あんなのに",
-  "en": "%PN10, please don't get",
+  "en": "%PN10-san, please don't",
   "dup": "sol03:0B8156"
  },
  {
@@ -23387,7 +23387,7 @@
    "sol03:0B816B"
   ],
   "jp": "だまされないでください…\\E",
-  "en": "fooled by something like that...\\E",
+  "en": "fall for something like that...\\E",
   "dup": "sol03:0B8156"
  },
  {
@@ -23408,7 +23408,7 @@
    "sol03:0B81EC"
   ],
   "jp": "%PN10、本気で言うなよ",
-  "en": "%PN10, don't go saying that in",
+  "en": "%PN10, tell me you're kidding.",
   "dup": "sol03:0B81EC"
  },
  {
@@ -23419,7 +23419,7 @@
    "sol03:0B8205"
   ],
   "jp": "こっちがヘコむぜ…\\E",
-  "en": "earnest. You're bringing me down...\\E",
+  "en": "You're bringing me down here...\\E",
   "dup": "sol03:0B81EC"
  },
  {
@@ -23681,7 +23681,7 @@
    "sol03:0B8656"
   ],
   "jp": "%Sなに言ってるの！　許したらまた同じこと",
-  "en": "%SWhat are you saying!?"
+  "en": "%SWhat!? She might do it..."
  },
  {
   "id": "sol03:0B869E",
@@ -23735,7 +23735,7 @@
    "sol03:0B8744"
   ],
   "jp": "なに言ってるの！　許したらまた同じこと",
-  "en": "What are you saying!? If we forgive her,",
+  "en": "What!? She might do it",
   "dup": "sol03:0B8744"
  },
  {
@@ -23746,7 +23746,7 @@
    "sol03:0B876E"
   ],
   "jp": "しでかすかもしれないでしょう！\\E",
-  "en": "she might go and do the same thing again!\\E",
+  "en": "again if we forgive her!\\E",
   "dup": "sol03:0B8744"
  },
  {
@@ -23767,7 +23767,7 @@
    "sol03:0B87EC"
   ],
   "jp": "%S実はボクも最初から許すつもりでした",
-  "en": "%SActually, I meant to..."
+  "en": "%SI meant to forgive you."
  },
  {
   "id": "sol03:0B8814",
@@ -23809,7 +23809,7 @@
    "sol03:0B88A4"
   ],
   "jp": "実はボクも最初から許すつもりでした\\E",
-  "en": "Actually, I meant to... Um, I meant\nto forgive you from the start, too.\\E"
+  "en": "I meant to forgive you.\nUm, right from the start, actually.\\E"
  },
  {
   "id": "sol03:0B88E4",
@@ -24007,7 +24007,7 @@
    "sol03:0B8C5B"
   ],
   "jp": "%Sダメですよ、許すことはできません",
-  "en": "%SNo, no, I cannot forgive."
+  "en": "%SNo, no. I can't do that."
  },
  {
   "id": "sol03:0B8C9D",
@@ -24061,7 +24061,7 @@
    "sol03:0B8D55"
   ],
   "jp": "ダメですよ、許すことはできません\\E",
-  "en": "No, no, I cannot forgive.\nNot this, I'm afraid.\\E"
+  "en": "No, no. I can't do that.\nI'm afraid I can't forgive you.\\E"
  },
  {
   "id": "sol03:0B8DB5",
@@ -24203,7 +24203,7 @@
    "sol03:0B901E"
   ],
   "jp": "神女様のお役に立ちたいんですう！\\E",
-  "en": "I wanna be of use to the oracllle!\\E",
+  "en": "I reeeally wanna help the oracle!\\E",
   "dup": "sol03:0B8FE8"
  },
  {
@@ -24375,7 +24375,7 @@
    "sol05:0E4E1A"
   ],
   "jp": "天然少女",
-  "en": "The natural airhead %PN07",
+  "en": "That lovable airhead %PN07",
   "dup": "sol03:0B943E"
  },
  {
@@ -24522,7 +24522,7 @@
    "sol03:0B96CA"
   ],
   "jp": "なんだかバタバタと慌しいね",
-  "en": "Everything seems to be in such",
+  "en": "What's all the commotion about?",
   "dup": "sol03:0B96CA"
  },
  {
@@ -24533,7 +24533,7 @@
    "sol03:0B96E8"
   ],
   "jp": "革命軍に何か動きがあったっていうのは",
-  "en": "an uproar. Is it true there's",
+  "en": "Is it true the rebels",
   "dup": "sol03:0B96CA"
  },
  {
@@ -24544,7 +24544,7 @@
    "sol03:0B9710"
   ],
   "jp": "本当なのかい？\\E",
-  "en": "been some move from the rebels?\\E",
+  "en": "have made a move?\\E",
   "dup": "sol03:0B96CA"
  },
  {
@@ -24851,7 +24851,7 @@
    "sol03:0B9B4A"
   ],
   "jp": "ふ～ん、フランソニアから来たのか～",
-  "en": "Huuuh, so you came from Fransonia?",
+  "en": "Huuuh, you came from Fransonia?",
   "dup": "sol03:0B9B36"
  },
  {
@@ -24862,7 +24862,7 @@
    "sol03:0B9B70"
   ],
   "jp": "いいな～　ここの家のねーちゃんも",
-  "en": "Lucky! Looks like the big girl from",
+  "en": "Lucky! Looks like the girl who lives",
   "dup": "sol03:0B9B36"
  },
  {
@@ -24873,7 +24873,7 @@
    "sol03:0B9B94"
   ],
   "jp": "フランソニアに出て行っちゃったみたいなんだ\\E",
-  "en": "this house went off to Fransonia, too.\\E",
+  "en": "here went off to Fransonia, too.\\E",
   "dup": "sol03:0B9B36"
  },
  {
@@ -25605,7 +25605,7 @@
    "sol03:0BA6A6"
   ],
   "jp": "革命軍が、破られたそうですのぅ…",
-  "en": "I hear the rebels were beaten... ...A few",
+  "en": "I hear the rebels were beaten...",
   "dup": "sol03:0BA696"
  },
  {
@@ -25616,7 +25616,7 @@
    "sol03:0BA6CA"
   ],
   "jp": "…うちの若いのも、何人か参加してたそうです",
-  "en": "of our own young folk had joined them.",
+  "en": "A few of our own young folk joined them.",
   "dup": "sol03:0BA696"
  },
  {
@@ -25627,7 +25627,7 @@
    "sol03:0BA6F8"
   ],
   "jp": "話し合いという道はなかったのじゃろうか…\\E",
-  "en": "Was there no way to talk it out, I wonder...\\E",
+  "en": "Could we not have talked it out, I wonder...\\E",
   "dup": "sol03:0BA696"
  },
  {
@@ -26457,7 +26457,7 @@
    "sol03:0BB5A7"
   ],
   "jp": "なんだい、",
-  "en": "What's this?",
+  "en": "What's this? Ya accusin'",
   "dup": "sol03:0BB597"
  },
  {
@@ -26468,7 +26468,7 @@
    "sol03:0BB5B5"
   ],
   "jp": "言いがかりかい…\\E",
-  "en": "Ya tryin' to pick a fight...?\\E",
+  "en": "me of somethin'...?\\E",
   "dup": "sol03:0BB597"
  },
  {
@@ -31300,7 +31300,7 @@
    "sol03:0C12B9"
   ],
   "jp": "どうして巫女になりたいんですか？\\E",
-  "en": "Why do you want to become a priestess?\\E"
+  "en": "Why become a priestess?\nWhat makes you want to?\\E"
  },
  {
   "id": "sol03:0C12F1",

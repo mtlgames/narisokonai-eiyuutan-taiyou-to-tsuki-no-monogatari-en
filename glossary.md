@@ -137,8 +137,8 @@ No official English exists for this game and no earlier patch was found: the spe
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| 世界樹 | World Tree | | | |
-| 世界樹の実 | World Tree fruit/World Tree Fruit/World Tree's fruit/fruit of the World Tree | | | |
+| 世界樹 | World Tree/the Tree | | "the Tree" only where the scene has just said World Tree | |
+| 世界樹の実 | World Tree fruit/World Tree Fruit/World Tree's fruit/fruit of the World Tree/the fruit/that fruit | | "the fruit" only where the scene has just said World Tree fruit | |
 | 無垢なる世界樹の実 | Pure World Tree Fruit/Pure World Fruit | | the item's own name has 20 cells | |
 | 神女 | oracle | | しんにょ, human | goddess |
 | 女神 | goddess | | | |
@@ -158,7 +158,7 @@ No official English exists for this game and no earlier patch was found: the spe
 | 仲間技 | Team Skill | | | |
 | 武技 | Arts/Art | | | |
 | リーダー | leader | | | |
-| 冒険者 | adventurer | | | |
+| 冒険者 | adventurer/keep adventuring | | | |
 | ギルド | guild | | | |
 | 免許証 | license | | ギルド免許証 Guild License | licence |
 | 依頼主/依頼人 | client | | | |

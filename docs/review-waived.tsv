@@ -155,3 +155,14 @@ sol03:098765	no room for it (doesn't fit 1 rows of 46); the full wording is in d
 sol04:09EF59	the spoken line now opens with the choice's words
 sol00:05435C	the check counts neighboring color spans as one; one span covers both phrases
 sol00:04B117	the line is right; only the label in our speaker table is wrong
+sol00:003AE7	no room for it (timeline: 60 cells, limit 32); the full wording is in docs/long-text.tsv
+sol00:003E2E	no room for it (timeline: 35 cells, limit 32); the full wording is in docs/long-text.tsv
+sol00:003A89	no room for it (timeline: 38 cells, limit 32); the full wording is in docs/long-text.tsv
+sol00:003CE0	no room for it (timeline: 34 cells, limit 32); the full wording is in docs/long-text.tsv
+sol00:004215	no room for it (timeline: 38 cells, limit 32); the full wording is in docs/long-text.tsv
+sol00:004279	no room for it (timeline: 47 cells, limit 32); the full wording is in docs/long-text.tsv
+sol00:06F606	the choice names the two; the spoken line asks about them
+sol00:0A1030	the spoken line opens with these words; the joke needs the sentence cut
+sol03:0B1260	one row of 46 cells; everyone here knows whose priestess she is
+sfo:000158	the console's title field holds 40 cells; the project keeps the romanized title
+niko:00CD14	a battle comment holds 78 bytes; the call is repeated, the plea said once

@@ -8523,7 +8523,7 @@
    "sol02:0A3638"
   ],
   "jp": "%S良かったな、フォリア",
-  "en": "%SLucky you, Folia."
+  "en": "%SGlad you're safe, Folia."
  },
  {
   "id": "sol02:0A3652",
@@ -8575,7 +8575,7 @@
    "sol02:0A370C"
   ],
   "jp": "良かったな、フォリア",
-  "en": "Lucky you, Folia.",
+  "en": "Glad you're safe, Folia.",
   "dup": "sol02:0A370C"
  },
  {
@@ -8586,7 +8586,7 @@
    "sol02:0A3724"
   ],
   "jp": "このおっさんが駆けつけてくれたおかげで",
-  "en": "This old man came running,",
+  "en": "This old man came running",
   "dup": "sol02:0A370C"
  },
  {
@@ -8597,7 +8597,7 @@
    "sol02:0A374E"
   ],
   "jp": "助かったんだぜ\\E",
-  "en": "and that's what saved you.\\E",
+  "en": "just in time to save you.\\E",
   "dup": "sol02:0A370C"
  },
  {
@@ -9234,7 +9234,7 @@
    "sol02:0AF37C"
   ],
   "jp": "これは私たち商人のウワサですが…",
-  "en": "It's a rumor among us merchants, but...",
+  "en": "Word among us merchants is that this",
   "dup": "sol02:0A435F"
  },
  {
@@ -9246,7 +9246,7 @@
    "sol02:0AF3A0"
   ],
   "jp": "どうもこの国の水が涸れたのは、",
-  "en": "it seems this country's water dried up",
+  "en": "country's water dried up because",
   "dup": "sol02:0A435F"
  },
  {
@@ -9258,7 +9258,7 @@
    "sol02:0AF3C2"
   ],
   "jp": "水脈が何かの拍子で塞がれたことが原因だとか\\E",
-  "en": "because something blocked the water vein.\\E",
+  "en": "something blocked an underground stream.\\E",
   "dup": "sol02:0A435F"
  },
  {
@@ -9270,7 +9270,7 @@
    "sol02:0AF406"
   ],
   "jp": "水の神殿の地下から、",
-  "en": "I hear you can reach the water",
+  "en": "I hear you can reach that underground",
   "dup": "sol02:0A43E9"
  },
  {
@@ -9282,7 +9282,7 @@
    "sol02:0AF41E"
   ],
   "jp": "水脈に行くことができると聞いています",
-  "en": "vein from beneath the Water Temple.",
+  "en": "stream from beneath the Water Temple.",
   "dup": "sol02:0A43E9"
  },
  {
@@ -11709,7 +11709,7 @@
    "sol02:0AA606"
   ],
   "jp": "お金を出して水を買うようになるとは…\\E",
-  "en": "money for water, here in Elen,\na land so blessed with water veins...\\E",
+  "en": "for water, here in Elen, a land\nso rich in underground streams...\\E",
   "dup": "sol02:0AA5D0"
  },
  {
@@ -11852,7 +11852,7 @@
    "sol02:0AA89F"
   ],
   "jp": "お金を出して水を買うようになるとは…\\E",
-  "en": "money for water, here in Elen,\na land so blessed with water veins...\\E",
+  "en": "for water, here in Elen, a land\nso rich in underground streams...\\E",
   "dup": "sol02:0AA869"
  },
  {
@@ -12377,7 +12377,7 @@
    "sol02:0AB2E8"
   ],
   "jp": "%L030000010000 SOLの水！　今だけですよ",
-  "en": "%L0300000Water for 10000 SOL! Now only! You'll be",
+  "en": "%L0300000Water for 10000 SOL! Limited time only! You'll",
   "dup": "sol02:0AB2E8"
  },
  {
@@ -12388,7 +12388,7 @@
    "sol02:0AB312"
   ],
   "jp": "きっと、後で後悔しますよ～～、絶対ね",
-  "en": "sorry later, I'm suuure of it. Absolutely.",
+  "en": "be sorry later, I'm suuure of it. Absolutely.",
   "dup": "sol02:0AB2E8"
  },
  {

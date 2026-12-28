@@ -11,9 +11,9 @@ no official English version, and none was found).
 
 | key | source | text | action |
 |---|---|---|---|
-| 1636_0 | tex01_000 | field action buttons: はなす, しらべる, おりる, のぼる, はしご | redraw |
-| 1647_0 | tex01_011 | system messages: install data, memory stick, suspend, save/load interrupted | redraw |
-| 1648_0 | tex01_012 | system messages: no memory stick, install errors | redraw |
+| 1636_0 | tex01_000 | field action buttons: はなす, しらべる, おりる, のぼる, はしご | done: `tools/gfx.py`, `gfx/textures.tsv` |
+| 1647_0 | tex01_011 | system messages: install data, memory stick, suspend, save/load interrupted | done: `tools/gfx.py`, `gfx/textures.tsv` |
+| 1648_0 | tex01_012 | system messages: no memory stick, install errors | done: `tools/gfx.py`, `gfx/textures.tsv` |
 | 027_0 | tex01_005, batef2_001 | title logo (なりそこない英雄譚, 太陽と月の物語) | keep (logo, D5) |
 | 1646_0 | tex01_010 | title logo in pieces | keep (logo, D5) |
 | 1666_0, 1667_0 | tex02_015, tex02_016 | title screen halves, logo | keep (logo, D5) |
@@ -26,9 +26,9 @@ Already English, checked and left alone: 029_0 (damage popups), 1649_0 (HP/MP/Lv
 | file | text | action |
 |---|---|---|
 | `ICON0.PNG`, `PIC1.PNG`, `umd/pic1.png` | logo | keep (logo, D5) |
-| `umd/icon_game.png` | logo + ゲームデータ | redraw the subtitle |
-| `umd/icon_inst.png` | logo + インストールデータ | redraw the subtitle |
-| `umd/icon_sys.png` | logo + システムデータ | redraw the subtitle |
+| `umd/icon_game.png` | logo + ゲームデータ | done: `tools/gfx.py` |
+| `umd/icon_inst.png` | logo + インストールデータ | done: `tools/gfx.py` |
+| `umd/icon_sys.png` | logo + システムデータ | done: `tools/gfx.py` |
 
 ## Movies (`umd/*.pmf`)
 

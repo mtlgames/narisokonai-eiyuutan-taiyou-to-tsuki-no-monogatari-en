@@ -339,7 +339,7 @@
    "niko0049:00014E"
   ],
   "jp": "ウケケケケケケケケッ！　敵ダ～ッ！　敵はミンナ倒ス！",
-  "en": "Ukekekekekekeke! ENEMYYY! Me SMASH all ENEMY!"
+  "en": "Ukekekekekekeke! ENEMYYY! I'll SMASH every last one!"
  },
  {
   "id": "niko:00016E",
@@ -2901,7 +2901,7 @@
    "niko0049:0006CA"
   ],
   "jp": "ダ、ダメだ　どんどん体がしびれて…",
-  "en": "N-no good... I'm getting number and number..."
+  "en": "N-no good... I'm losing feeling all over..."
  },
  {
   "id": "niko:0006D8",
@@ -4832,7 +4832,7 @@
    "niko0049:000ACB"
   ],
   "jp": "まさかボクを狙っているのか…？",
-  "en": "Wait, are they all going after me...?"
+  "en": "Wait, are they after me...?"
  },
  {
   "id": "niko:000AD2",
@@ -8921,7 +8921,7 @@
    "niko0049:001432"
   ],
   "jp": "何がしたいのか全然わかりませんね",
-  "en": "I have no idea what you're trying to do, but all right."
+  "en": "I have no idea what you're trying to do."
  },
  {
   "id": "niko:001430",
@@ -10968,7 +10968,7 @@
    "niko0049:001800"
   ],
   "jp": "こ、声が出ませんよ！",
-  "en": "I-I can't get my voice out!"
+  "en": "M-my voice is gone!"
  },
  {
   "id": "niko:0017E0",
@@ -13150,7 +13150,7 @@
    "niko0049:001CF6"
   ],
   "jp": "毒を受けてること、忘れてるんじゃないか？",
-  "en": "Haven't you forgotten you're poisoned?"
+  "en": "You haven't forgotten you're poisoned, have you?"
  },
  {
   "id": "niko:001CCC",
@@ -15117,7 +15117,7 @@
    "niko0049:0020E0"
   ],
   "jp": "ふぅ　ヒヤヒヤしたぜ",
-  "en": "Phew. That gave me the chills."
+  "en": "Phew. You had me worried there."
  },
  {
   "id": "niko:002080",
@@ -16836,7 +16836,7 @@
    "niko0049:002380"
   ],
   "jp": "クッ　覚えとけよぉ",
-  "en": "Ngh. I'll remember that."
+  "en": "Ngh... You'll regret that!"
  },
  {
   "id": "niko:002306",
@@ -17165,7 +17165,7 @@
    "niko0049:002466"
   ],
   "jp": "早く回復してもらえませんかね～",
-  "en": "Might I trouble someone for a prompt recovery?"
+  "en": "Might I trouble someone to heal me? The sooner the better."
  },
  {
   "id": "niko:0023F8",
@@ -18861,7 +18861,7 @@
    "niko0049:00282A"
   ],
   "jp": "景気が悪そうな顔をしてますねえ",
-  "en": "My, you have the face of a market in a slump."
+  "en": "My, what a long face. Business slow?"
  },
  {
   "id": "niko:002780",
@@ -22605,7 +22605,7 @@
    "niko0049:00300E"
   ],
   "jp": "儲けさせてもらいましたよ",
-  "en": "A pleasure making a profit off you."
+  "en": "Thanks for the tidy profit!"
  },
  {
   "id": "niko:002EF0",
@@ -24482,7 +24482,7 @@
    "niko0049:003458"
   ],
   "jp": "戦闘中に眠るとは、神経を疑うな",
-  "en": "Asleep in mid-battle? I question your nerves."
+  "en": "Asleep in mid-battle? I question your sanity."
  },
  {
   "id": "niko:003300",
@@ -24542,7 +24542,7 @@
    "niko0049:00347A"
   ],
   "jp": "呪われているだと？　程度がしれるな",
-  "en": "Cursed, you say? That shows the level you're on."
+  "en": "Cursed, you say? That speaks volumes about your abilities."
  },
  {
   "id": "niko:003326",
@@ -26029,7 +26029,7 @@
    "niko0049:0037FC"
   ],
   "jp": "クッ　助けられなかったか…",
-  "en": "Ngh... So I couldn't save them..."
+  "en": "Ngh... So I could not save them..."
  },
  {
   "id": "niko:00365C",
@@ -26449,7 +26449,7 @@
    "niko0049:003892"
   ],
   "jp": "良い動きだ",
-  "en": "Well moved."
+  "en": "Fine footwork."
  },
  {
   "id": "niko:0036E2",
@@ -27048,7 +27048,7 @@
    "niko0049:003980"
   ],
   "jp": "威力を殺す",
-  "en": "I shall deaden the force."
+  "en": "I shall soften the blow."
  },
  {
   "id": "niko:0037D0",
@@ -28358,7 +28358,7 @@
    "niko0049:003BCC"
   ],
   "jp": "この働きでリーダーとはね",
-  "en": "And that performance passes for a leader's."
+  "en": "And you call yourself a leader after that display?"
  },
  {
   "id": "niko:003A22",
@@ -29063,7 +29063,7 @@
    "niko0049:003DB2"
   ],
   "jp": "リーダー、たまにはいいとこ見せてよね",
-  "en": "Leader, show us your good side for once, okay?"
+  "en": "Leader, show us what you've got for once, okay?"
  },
  {
   "id": "niko:003BFE",
@@ -29109,7 +29109,7 @@
    "niko0049:003DDA"
   ],
   "jp": "うわ、強そう…　本当に戦うの…？",
-  "en": "Whoa, they look strong... Are we really fighting that?"
+  "en": "Whoa, they look strong... Are we really fighting them?"
  },
  {
   "id": "niko:003C22",
@@ -29470,7 +29470,7 @@
    "niko0049:003EC8"
   ],
   "jp": "そんな傷で…　私も見習わなきゃ",
-  "en": "Even with that wound... I should take a page from you."
+  "en": "Even with that wound... I should take a page from your book."
  },
  {
   "id": "niko:003D0E",
@@ -32201,7 +32201,7 @@
    "niko0049:00444A"
   ],
   "jp": "さすがね！",
-  "en": "Now that's more like it!"
+  "en": "I knew you had it in you!"
  },
  {
   "id": "niko:004272",
@@ -32501,7 +32501,7 @@
    "niko0049:0044B0"
   ],
   "jp": "リーダー、無理にかばうことないのに…",
-  "en": "Leader, you didn't have to go and cover for them..."
+  "en": "Leader, you didn't have to put yourself in danger like that..."
  },
  {
   "id": "niko:0042F2",
@@ -34480,7 +34480,7 @@
    "niko0049:004899"
   ],
   "jp": "わ、私、声出てる？",
-  "en": "H-hey, is my voice coming out?"
+  "en": "H-hey, can you hear me!?"
  },
  {
   "id": "niko:0046C9",
@@ -34964,7 +34964,7 @@
    "niko0049:0049FD"
   ],
   "jp": "ふふ～ん　余裕だわ！",
-  "en": "Heh heeen! This'll be easy!"
+  "en": "Heh-heh! This'll be a cinch!"
  },
  {
   "id": "niko:00482F",
@@ -36114,7 +36114,7 @@
    "niko0049:004C97"
   ],
   "jp": "%NT0、混乱してる！　危なっかしい！",
-  "en": "%NT0's all confused! Watch where you swing that!"
+  "en": "%NT0's all confused! Watch out!"
  },
  {
   "id": "niko:004AD7",
@@ -36920,7 +36920,7 @@
    "niko0049:004E25"
   ],
   "jp": "こ、声が出ない…！",
-  "en": "M-my voice won't come out...!"
+  "en": "I-I can't talk...!"
  },
  {
   "id": "niko:004C55",
@@ -37764,7 +37764,7 @@
    "niko0049:004FD7"
   ],
   "jp": "%NT0！　なにやられてるのよ！",
-  "en": "%NT0! What are you doing, getting beaten!?"
+  "en": "%NT0! How could you let them beat you!?"
  },
  {
   "id": "niko:004E0B",
@@ -38304,7 +38304,7 @@
    "niko0049:0050D3"
   ],
   "jp": "なんでそいつをかばうのよ～",
-  "en": "Why would you cover for that one!?"
+  "en": "Why'd you go and protect that one!?"
  },
  {
   "id": "niko:004F05",
@@ -39502,7 +39502,7 @@
    "niko0049:0052ED"
   ],
   "jp": "ヤバイ！　こ、声が出ないよ！",
-  "en": "Uh-oh! M-my voice won't come out!"
+  "en": "Uh-oh! I-I can't talk!"
  },
  {
   "id": "niko:005121",
@@ -42644,7 +42644,7 @@
    "niko0049:005A10"
   ],
   "jp": "ヽ(ﾟ▽､ﾟ)ﾉ 神女サマ、ドコ～？",
-  "en": "(@o@)/ lady oracle, where?"
+  "en": "(@o@)/ lady oracle, where'd you gooo?"
  },
  {
   "id": "niko:0057E9",
@@ -45211,7 +45211,7 @@
    "niko0049:005F7D"
   ],
   "jp": "☆￣(＞。☆) イタッ",
-  "en": "☆(>_o) ouch"
+  "en": "☆(>o☆) ouch"
  },
  {
   "id": "niko:005CF8",
@@ -45271,7 +45271,7 @@
    "niko0049:005FBB"
   ],
   "jp": "┐(￣ヘ￣）┌ リーダーニハ、ツイテイケナイヨ",
-  "en": "q(-_-)p i just can't keep up with this leader"
+  "en": "q(-_-)p i just can't follow a leader like this"
  },
  {
   "id": "niko:005D4F",
@@ -49036,7 +49036,7 @@
    "niko0049:006803"
   ],
   "jp": "リーダーが身を挺する価値があるのか…？",
-  "en": "Was that worth the leader's own body as a shield...?"
+  "en": "Are they worth such a risk to our leader...?"
  },
  {
   "id": "niko:0064E8",
@@ -50495,7 +50495,7 @@
    "niko0049:006A63"
   ],
   "jp": "リーダー、これからも我々を導いて欲しい",
-  "en": "Leader, I would have you guide us from here on as well."
+  "en": "Leader, I ask that you continue to guide us."
  },
  {
   "id": "niko:006736",
@@ -54669,7 +54669,7 @@
    "niko0049:007323"
   ],
   "jp": "私もおねが～い♪",
-  "en": "Do me too, pleeease♪"
+  "en": "Shield me too, pleeease♪"
  },
  {
   "id": "niko:006F56",
@@ -57287,7 +57287,7 @@
    "niko0049:00782F"
   ],
   "jp": "リーダー！　頼みますよ！",
-  "en": "Leader! We're counting on you, please!"
+  "en": "Leader! I'm counting on you!"
  },
  {
   "id": "niko:007458",
@@ -58787,7 +58787,7 @@
    "niko0049:007B7B"
   ],
   "jp": "%NT0さん、しばらく石のままでいてください！",
-  "en": "%NT0-san, please stay a stone for a while!"
+  "en": "%NT0-san, please stay petrified for a while!"
  },
  {
   "id": "niko:0077B6",
@@ -60767,7 +60767,7 @@
    "niko0049:007F6A"
   ],
   "jp": "%NT0さん、意外にすごいなあ…",
-  "en": "%NT0-san is surprisingly amazing..."
+  "en": "%NT0-san is much better than I expected..."
  },
  {
   "id": "niko:007B97",
@@ -62147,7 +62147,7 @@
    "niko0049:0081BC"
   ],
   "jp": "あれっ？　うわっ！　声が出ない！",
-  "en": "Huh? Waah! My voice won't come out!"
+  "en": "Huh? Waah! I can't make a sound!"
  },
  {
   "id": "niko:007DED",
@@ -62507,7 +62507,7 @@
    "niko0049:008270"
   ],
   "jp": "さすがリーダーですね…",
-  "en": "You really are our leader, aren't you..."
+  "en": "That's just what I'd expect from our leader..."
  },
  {
   "id": "niko:007E97",
@@ -63187,7 +63187,7 @@
    "niko:008448"
   ],
   "jp": "#6633CC,1,2,体が…痺れ…て…",
-  "en": "#6633CC,1,2,My body... going... numb..."
+  "en": "#6633CC,1,2,My body... is going... numb..."
  },
  {
   "id": "niko:008468",
@@ -63417,7 +63417,7 @@
    "niko:00877B"
   ],
   "jp": "#6633CC,1,2,なんだ～？俺様にたてつくきか？",
-  "en": "#6633CC,1,2,What's thiiis? You wanna defy the great me?"
+  "en": "#6633CC,1,2,What's thiiis? You think you can take ME on?"
  },
  {
   "id": "niko:0087A9",
@@ -63637,7 +63637,7 @@
    "niko:008B58"
   ],
   "jp": "#6633CC,1,2,ここは…逃げるに限る！",
-  "en": "#6633CC,1,2,Time like this... running's the only way to go!"
+  "en": "#6633CC,1,2,At a time like this... running's the only way to go!"
  },
  {
   "id": "niko:008B7E",
@@ -64407,7 +64407,7 @@
    "niko:009218"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9には%H1混乱させて%H9やろう",
-  "en": "#6633CC,1,2,I shall see %H2%NT1%H9 %H1confused%H9."
+  "en": "#6633CC,1,2,I shall %H1confuse%H9 %H2%NT1%H9."
  },
  {
   "id": "niko:00924C",
@@ -64417,7 +64417,7 @@
    "niko:00924C"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9には%H1痺れさせて%H9やろう",
-  "en": "#6633CC,1,2,I shall see %H2%NT1%H9 %H1go numb%H9."
+  "en": "#6633CC,1,2,I shall make %H2%NT1%H9 %H1go numb%H9."
  },
  {
   "id": "niko:009280",
@@ -64547,7 +64547,7 @@
    "niko:0093CF"
   ],
   "jp": "#6633CC,1,2,ガハッ",
-  "en": "#6633CC,1,2,Gahah!"
+  "en": "#6633CC,1,2,Gahk!"
  },
  {
   "id": "niko:0093FB",
@@ -64617,7 +64617,7 @@
    "niko:0093FF"
   ],
   "jp": "#6633CC,1,2,ナンダ、俺ノ邪魔スル気カ？",
-  "en": "#6633CC,1,2,what...? you mean... to get in my way...?"
+  "en": "#6633CC,1,2,What? You dare stand in my way?"
  },
  {
   "id": "niko:009429",
@@ -64627,7 +64627,7 @@
    "niko:009429"
   ],
   "jp": "#6633CC,1,2,愚カ者ガ、ヒトガ俺ニ逆ラウ気カ！",
-  "en": "#6633CC,1,2,fools... you humans... dare defy me...!"
+  "en": "#6633CC,1,2,Fools! You humans dare defy me!"
  },
  {
   "id": "niko:009459",
@@ -64687,7 +64687,7 @@
    "niko0049:009306"
   ],
   "jp": "#6633CC,1,2,毒ナド、蹴散ラシテヤル",
-  "en": "#6633CC,1,2,poison...? i will scatter it...!"
+  "en": "#6633CC,1,2,Poison? I shall scatter it!"
  },
  {
   "id": "niko:00947F",
@@ -64747,7 +64747,7 @@
    "niko0049:00932C"
   ],
   "jp": "#6633CC,1,2,…ネムイ…ナゼダ…",
-  "en": "#6633CC,1,2,...so sleepy... but why..."
+  "en": "#6633CC,1,2,...So sleepy... But why..."
  },
  {
   "id": "niko:0094A1",
@@ -64807,7 +64807,7 @@
    "niko0049:00934E"
   ],
   "jp": "#6633CC,1,2,呪イナド、蹴散ラシテヤル",
-  "en": "#6633CC,1,2,curses...? i will scatter them...!"
+  "en": "#6633CC,1,2,Curses? I shall scatter them!"
  },
  {
   "id": "niko:0094C9",
@@ -64867,7 +64867,7 @@
    "niko0049:009376"
   ],
   "jp": "#6633CC,1,2,魔封ジナド、コザカシイ",
-  "en": "#6633CC,1,2,sealing my magic...? what a petty trick...!"
+  "en": "#6633CC,1,2,A seal on my magic? How petty"
  },
  {
   "id": "niko:0094EF",
@@ -64927,7 +64927,7 @@
    "niko0049:00939C"
   ],
   "jp": "#6633CC,1,2,ヒトニナド、惑ワサレルモノカ！",
-  "en": "#6633CC,1,2,i will not be led astray... by humans...!"
+  "en": "#6633CC,1,2,I shall not be led astray by humans!"
  },
  {
   "id": "niko:00951D",
@@ -64987,7 +64987,7 @@
    "niko0049:0093CA"
   ],
   "jp": "#6633CC,1,2,痺レナドキカヌ！",
-  "en": "#6633CC,1,2,numbness... does not work on me...!"
+  "en": "#6633CC,1,2,Numbness does not work on me!"
  },
  {
   "id": "niko:00953D",
@@ -65047,7 +65047,7 @@
    "niko0049:0093EA"
   ],
   "jp": "#6633CC,1,2,…体ガ…重イ……",
-  "en": "#6633CC,1,2,...my body... is heavy......"
+  "en": "#6633CC,1,2,...My body... is heavy......"
  },
  {
   "id": "niko:00955D",
@@ -65107,7 +65107,7 @@
    "niko0049:00940A"
   ],
   "jp": "#6633CC,1,2,暗闇ナド蹴散ラシテヤル！",
-  "en": "#6633CC,1,2,darkness...? i will scatter it...!"
+  "en": "#6633CC,1,2,Darkness? I shall scatter it!"
  },
  {
   "id": "niko:009585",
@@ -65167,7 +65167,7 @@
    "niko0049:009432"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1毒ヲ%H9クラエ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... can %H1eat poison%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1taste poison%H9!"
  },
  {
   "id": "niko:0095B5",
@@ -65227,7 +65227,7 @@
    "niko0049:009462"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1眠ッテシ%H9マエ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... can %H1go to sleep%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1go to sleep%H9!"
  },
  {
   "id": "niko:0095E7",
@@ -65287,7 +65287,7 @@
    "niko0049:009494"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1呪ッテ%H9ヤロウ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... i will %H1curse%H9...!"
+  "en": "#6633CC,1,2,I shall %H1curse%H9 the likes of %H2%NT1%H9!"
  },
  {
   "id": "niko:009619",
@@ -65347,7 +65347,7 @@
    "niko0049:0094C6"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1黙レ%H9！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... %H1be silent%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1be silent%H9!"
  },
  {
   "id": "niko:009643",
@@ -65407,7 +65407,7 @@
    "niko0049:0094F0"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1混乱スルガ%H9イイ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... can %H1be confused%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1fall into confusion%H9!"
  },
  {
   "id": "niko:009677",
@@ -65467,7 +65467,7 @@
    "niko0049:009524"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1痺レテイ%H9レバイイ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... can %H1stay numb%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1stay numb%H9!"
  },
  {
   "id": "niko:0096AD",
@@ -65527,7 +65527,7 @@
    "niko0049:00955A"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1石ニシテ%H9ヤル！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... i will turn %H1to stone%H9...!"
+  "en": "#6633CC,1,2,I shall turn the likes of %H2%NT1%H9 %H1to stone%H9!"
  },
  {
   "id": "niko:0096DF",
@@ -65587,7 +65587,7 @@
    "niko0049:00958C"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1見ル必要%H9ナシ！！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... have %H1no need to see%H9...!!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 have %H1no need to see%H9!!"
  },
  {
   "id": "niko:009713",
@@ -65597,7 +65597,7 @@
    "niko:009713"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ヲ狙ッテヤル！",
-  "en": "#6633CC,1,2,i will hunt... %H2%NT1%H9...!"
+  "en": "#6633CC,1,2,I shall hunt down %H2%NT1%H9!"
  },
  {
   "id": "niko:00973B",
@@ -65607,7 +65607,7 @@
    "niko:00973B"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1%NA%H9ホネマデ、ハイニシテヤル…！",
-  "en": "#6633CC,1,2,%H2%NT1%H9... %H1%NA%H9... i will burn even your bones to ash...!"
+  "en": "#6633CC,1,2,%H2%NT1%H9, %H1%NA%H9 shall burn you to ash, down to the bone...!"
  },
  {
   "id": "niko:00977E",
@@ -65617,7 +65617,7 @@
    "niko:00977E"
   ],
   "jp": "#6633CC,1,2,焦ルナ、オレ！",
-  "en": "#6633CC,1,2,steady... steady, me...!"
+  "en": "#6633CC,1,2,Don't rush it, me!"
  },
  {
   "id": "niko:00979C",
@@ -65677,7 +65677,7 @@
    "niko0049:009630"
   ],
   "jp": "#6633CC,1,2,ヒトノ分際デェェェ！",
-  "en": "#6633CC,1,2,you mere humaaans...!"
+  "en": "#6633CC,1,2,You mere humaaans!"
  },
  {
   "id": "niko:0097C0",
@@ -65737,7 +65737,7 @@
    "niko0049:009654"
   ],
   "jp": "#6633CC,1,2,ヒトノクセニ！",
-  "en": "#6633CC,1,2,and you only... a human...!"
+  "en": "#6633CC,1,2,How dare you, mere hu-man!"
  },
  {
   "id": "niko:0097DE",
@@ -65797,7 +65797,7 @@
    "niko0049:009672"
   ],
   "jp": "#6633CC,1,2,愚カナ、愚カナ、愚カナ、愚カナ、愚カナ、愚カナ、愚カナ、愚カナ",
-  "en": "#6633CC,1,2,fools, fools, fools, fools, fools, fools, fools, fools..."
+  "en": "#6633CC,1,2,Fools, fools, fools, fools, fools, fools, fools, fools"
  },
  {
   "id": "niko:009842",
@@ -65917,7 +65917,7 @@
    "niko0049:0096DA"
   ],
   "jp": "#6633CC,1,2,ハラ、ヘッタ、ハラ、ヘッタ、ハラ、ヘッタ",
-  "en": "#6633CC,1,2,belly empty... belly empty... belly empty..."
+  "en": "#6633CC,1,2,Belly, empty, belly, empty, belly, empty"
  },
  {
   "id": "niko:00987E",
@@ -65977,7 +65977,7 @@
    "niko0049:009712"
   ],
   "jp": "#6633CC,1,2,エサ、エサ、エサ、エサ、エサ、エサ、エサ、エサ、エサ、",
-  "en": "#6633CC,1,2,food, food, food, food, food, food, food, food, food..."
+  "en": "#6633CC,1,2,Food, food, food, food, food, food, food, food, food,"
  },
  {
   "id": "niko:0098C4",
@@ -65987,7 +65987,7 @@
    "niko:0098C4"
   ],
   "jp": "#6633CC,1,2,クルシィ…ヤダヤダ",
-  "en": "#6633CC,1,2,it huuurts... no like, no like"
+  "en": "#6633CC,1,2,Huuurts... No, no"
  },
  {
   "id": "niko:0098E6",
@@ -65997,7 +65997,7 @@
    "niko:0098E6"
   ],
   "jp": "#6633CC,1,2,…ネムイ…ヤダヤダ",
-  "en": "#6633CC,1,2,...sleepy... no like, no like"
+  "en": "#6633CC,1,2,...Sleepy... No, no"
  },
  {
   "id": "niko:009908",
@@ -66008,7 +66008,7 @@
    "niko:009934"
   ],
   "jp": "#6633CC,1,2,…ヤダヤダ、ヘンダ、ヤダヤダ",
-  "en": "#6633CC,1,2,...no like, no like... feel funny... no like, no like"
+  "en": "#6633CC,1,2,...No, no, feel weird, no, no"
  },
  {
   "id": "niko:009960",
@@ -66068,7 +66068,7 @@
    "niko0049:0097DE"
   ],
   "jp": "#6633CC,1,2,ヘン、ヘン、ヘン",
-  "en": "#6633CC,1,2,funny, funny, funny"
+  "en": "#6633CC,1,2,Weird, weird, weird"
  },
  {
   "id": "niko:009980",
@@ -66078,7 +66078,7 @@
    "niko:009980"
   ],
   "jp": "#6633CC,1,2,ウゴカ…ナイ…",
-  "en": "#6633CC,1,2,can't... move..."
+  "en": "#6633CC,1,2,Can't... move..."
  },
  {
   "id": "niko:00999E",
@@ -66088,7 +66088,7 @@
    "niko:00999E"
   ],
   "jp": "#6633CC,1,2,…体ガ…重イ……",
-  "en": "#6633CC,1,2,...my body... is heavy......"
+  "en": "#6633CC,1,2,...My body... is heavy......"
  },
  {
   "id": "niko:0099BE",
@@ -66098,7 +66098,7 @@
    "niko:0099BE"
   ],
   "jp": "#6633CC,1,2,暗イ、キモチイイ",
-  "en": "#6633CC,1,2,dark... feels niiice"
+  "en": "#6633CC,1,2,Dark, feels niiice"
  },
  {
   "id": "niko:0099DE",
@@ -66108,7 +66108,7 @@
    "niko:0099DE"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9、%H1毒%H9",
-  "en": "#6633CC,1,2,%H2%NT1%H9... %H1poison%H9"
+  "en": "#6633CC,1,2,%H2%NT1%H9, %H1poison%H9"
  },
  {
   "id": "niko:009A02",
@@ -66168,7 +66168,7 @@
    "niko0049:009897"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9、%H1眠レ%H9！",
-  "en": "#6633CC,1,2,%H2%NT1%H9... %H1sleep%H9!"
+  "en": "#6633CC,1,2,%H2%NT1%H9, %H1sleep%H9!"
  },
  {
   "id": "niko:009A2A",
@@ -66228,7 +66228,7 @@
    "niko0049:0098BF"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9、%H1呪ッ%H9！",
-  "en": "#6633CC,1,2,%H2%NT1%H9... %H1curse%H9!"
+  "en": "#6633CC,1,2,%H2%NT1%H9, %H1curse%H9!"
  },
  {
   "id": "niko:009A52",
@@ -66288,7 +66288,7 @@
    "niko0049:0098E7"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9、%H1黙レ%H9！",
-  "en": "#6633CC,1,2,%H2%NT1%H9... %H1hush%H9!"
+  "en": "#6633CC,1,2,%H2%NT1%H9, %H1hush%H9!"
  },
  {
   "id": "niko:009A7A",
@@ -66348,7 +66348,7 @@
    "niko0049:00990F"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9、%H1イヒヒ%H9！",
-  "en": "#6633CC,1,2,%H2%NT1%H9... %H1hee-hee-hee%H9!"
+  "en": "#6633CC,1,2,%H2%NT1%H9, %H1hee-hee-hee%H9!"
  },
  {
   "id": "niko:009AA4",
@@ -66408,7 +66408,7 @@
    "niko0049:009939"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9、%H1ビリビリ%H9！",
-  "en": "#6633CC,1,2,%H2%NT1%H9... %H1zap-zap%H9!"
+  "en": "#6633CC,1,2,%H2%NT1%H9, %H1zap-zap%H9!"
  },
  {
   "id": "niko:009AD0",
@@ -66468,7 +66468,7 @@
    "niko0049:009965"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9、%H1カタク%H9ナレ！",
-  "en": "#6633CC,1,2,%H2%NT1%H9... go all %H1hard like rock%H9!"
+  "en": "#6633CC,1,2,%H2%NT1%H9, go %H1hard like rock%H9!"
  },
  {
   "id": "niko:009AFE",
@@ -66528,7 +66528,7 @@
    "niko0049:009993"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9、%H1ミルナ%H9！！",
-  "en": "#6633CC,1,2,%H2%NT1%H9... %H1no look%H9!!"
+  "en": "#6633CC,1,2,%H2%NT1%H9, %H1no look%H9!!"
  },
  {
   "id": "niko:009B2A",
@@ -66538,7 +66538,7 @@
    "niko:009B2A"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9、エサ…　オレノエサ…",
-  "en": "#6633CC,1,2,%H2%NT1%H9... food... my food..."
+  "en": "#6633CC,1,2,%H2%NT1%H9, food... My food..."
  },
  {
   "id": "niko:009B5A",
@@ -66548,7 +66548,7 @@
    "niko:009B5A"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9エサ…　ニガサナイ…",
-  "en": "#6633CC,1,2,%H2%NT1%H9 is food... not get away..."
+  "en": "#6633CC,1,2,%H2%NT1%H9 food... Won't get away..."
  },
  {
   "id": "niko:009B88",
@@ -66558,7 +66558,7 @@
    "niko:009B88"
   ],
   "jp": "#6633CC,1,2,イタイノヤダ",
-  "en": "#6633CC,1,2,no like ouchie"
+  "en": "#6633CC,1,2,Don't like pain"
  },
  {
   "id": "niko:009BA4",
@@ -66618,7 +66618,7 @@
    "niko0049:009A35"
   ],
   "jp": "#6633CC,1,2,ムーン",
-  "en": "#6633CC,1,2,mmmrrrgh"
+  "en": "#6633CC,1,2,Mmmrrrgh"
  },
  {
   "id": "niko:009BBA",
@@ -66678,7 +66678,7 @@
    "niko0049:009A4B"
   ],
   "jp": "#6633CC,1,2,コワイコワイ",
-  "en": "#6633CC,1,2,scary, scary"
+  "en": "#6633CC,1,2,Scary, scary"
  },
  {
   "id": "niko:009BD6",
@@ -66688,7 +66688,7 @@
    "niko:009BD6"
   ],
   "jp": "#6633CC,1,2,…ヤダヤダ、ハラヘッタ、ヤダヤダ",
-  "en": "#6633CC,1,2,...no like, no like... belly empty... no like, no like"
+  "en": "#6633CC,1,2,...No, no, belly empty, no, no"
  },
  {
   "id": "niko:009C1C",
@@ -67069,7 +67069,7 @@
    "niko:009F3E"
   ],
   "jp": "#6633CC,1,2,お父さんとお母さんの仇！闇に包まれれろ！",
-  "en": "#6633CC,1,2,This is for Mom and Dad! Get lost in the dark!"
+  "en": "#6633CC,1,2,This is for Mom and Dad! Let darkness swallow you up!"
  },
  {
   "id": "niko:009F76",
@@ -67403,7 +67403,7 @@
    "niko:00A100"
   ],
   "jp": "#6633CC,1,2,ナンダ、ネムリヲ妨ゲル者カ？",
-  "en": "#6633CC,1,2,what...? one who disturbs... my sleep...?"
+  "en": "#6633CC,1,2,What...? You dare disturb my slum-ber?"
  },
  {
   "id": "niko:00A12C",
@@ -67414,7 +67414,7 @@
    "niko:00A4F1"
   ],
   "jp": "#6633CC,1,2,我ガ守ルモノ、受ケ継グニ相応シキ者カ？　試シテヤロウ",
-  "en": "#6633CC,1,2,are you worthy... to inherit what i guard...? i will test you..."
+  "en": "#6633CC,1,2,Are you worthy to inherit that which I guard? I shall test you"
  },
  {
   "id": "niko:00A170",
@@ -67474,7 +67474,7 @@
    "niko0049:009FE1"
   ],
   "jp": "#6633CC,1,2,毒ナド、蹴散ラシテヤル",
-  "en": "#6633CC,1,2,poison...? i will scatter it...!"
+  "en": "#6633CC,1,2,Poison? I shall scatter it!"
  },
  {
   "id": "niko:00A196",
@@ -67534,7 +67534,7 @@
    "niko0049:00A007"
   ],
   "jp": "#6633CC,1,2,…ネムイ…ナゼダ…",
-  "en": "#6633CC,1,2,...so sleepy... but why..."
+  "en": "#6633CC,1,2,...So sleepy... But why..."
  },
  {
   "id": "niko:00A1B8",
@@ -67594,7 +67594,7 @@
    "niko0049:00A029"
   ],
   "jp": "#6633CC,1,2,呪イナド、蹴散ラシテヤル",
-  "en": "#6633CC,1,2,curses...? i will scatter them...!"
+  "en": "#6633CC,1,2,Curses? I shall scatter them!"
  },
  {
   "id": "niko:00A1E0",
@@ -67654,7 +67654,7 @@
    "niko0049:00A051"
   ],
   "jp": "#6633CC,1,2,魔封ジナド、コザカシイ",
-  "en": "#6633CC,1,2,sealing my magic...? what a petty trick...!"
+  "en": "#6633CC,1,2,A seal on my magic? How petty"
  },
  {
   "id": "niko:00A206",
@@ -67714,7 +67714,7 @@
    "niko0049:00A077"
   ],
   "jp": "#6633CC,1,2,ヒトニナド、惑ワサレルモノカ！",
-  "en": "#6633CC,1,2,i will not be led astray... by humans...!"
+  "en": "#6633CC,1,2,I shall not be led astray by humans!"
  },
  {
   "id": "niko:00A234",
@@ -67774,7 +67774,7 @@
    "niko0049:00A0A5"
   ],
   "jp": "#6633CC,1,2,痺レナドキカヌ！",
-  "en": "#6633CC,1,2,numbness... does not work on me...!"
+  "en": "#6633CC,1,2,Numbness does not work on me!"
  },
  {
   "id": "niko:00A254",
@@ -67834,7 +67834,7 @@
    "niko0049:00A0C5"
   ],
   "jp": "#6633CC,1,2,…体ガ…重イ……",
-  "en": "#6633CC,1,2,...my body... is heavy......"
+  "en": "#6633CC,1,2,...My body... is heavy......"
  },
  {
   "id": "niko:00A274",
@@ -67894,7 +67894,7 @@
    "niko0049:00A0E5"
   ],
   "jp": "#6633CC,1,2,暗闇ナド蹴散ラシテヤル！",
-  "en": "#6633CC,1,2,darkness...? i will scatter it...!"
+  "en": "#6633CC,1,2,Darkness? I shall scatter it!"
  },
  {
   "id": "niko:00A29C",
@@ -67904,7 +67904,7 @@
    "niko:00A29C"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1毒ヲ%H9クラエ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... can %H1eat poison%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1taste poison%H9!"
  },
  {
   "id": "niko:00A2CC",
@@ -67914,7 +67914,7 @@
    "niko:00A2CC"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1眠ッテシ%H9マエ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... can %H1go to sleep%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1go to sleep%H9!"
  },
  {
   "id": "niko:00A2FE",
@@ -67924,7 +67924,7 @@
    "niko:00A2FE"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1呪ッテ%H9ヤロウ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... i will %H1curse%H9...!"
+  "en": "#6633CC,1,2,I shall %H1curse%H9 the likes of %H2%NT1%H9!"
  },
  {
   "id": "niko:00A330",
@@ -67934,7 +67934,7 @@
    "niko:00A330"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1黙レ%H9！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... %H1be silent%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1be silent%H9!"
  },
  {
   "id": "niko:00A35A",
@@ -67944,7 +67944,7 @@
    "niko:00A35A"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1混乱スルガ%H9イイ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... can %H1be confused%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1fall into confusion%H9!"
  },
  {
   "id": "niko:00A38E",
@@ -67954,7 +67954,7 @@
    "niko:00A38E"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1痺レテイ%H9レバイイ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... can %H1stay numb%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1stay numb%H9!"
  },
  {
   "id": "niko:00A3C4",
@@ -67964,7 +67964,7 @@
    "niko:00A3C4"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1石ニシテ%H9ヤル！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... i will turn %H1to stone%H9...!"
+  "en": "#6633CC,1,2,I shall turn the likes of %H2%NT1%H9 %H1to stone%H9!"
  },
  {
   "id": "niko:00A3F6",
@@ -67974,7 +67974,7 @@
    "niko:00A3F6"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1見ル必要%H9ナシ！！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... have %H1no need to see%H9...!!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 have %H1no need to see%H9!!"
  },
  {
   "id": "niko:00A42A",
@@ -67984,7 +67984,7 @@
    "niko:00A42A"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ハ、是ヲ耐エレル者カ",
-  "en": "#6633CC,1,2,%H2%NT1%H9... are you one... who can endure this..."
+  "en": "#6633CC,1,2,%H2%NT1%H9, are you one who can endure this?"
  },
  {
   "id": "niko:00A458",
@@ -67994,7 +67994,7 @@
    "niko:00A458"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9、%H1%NA%H9キリキザンデヤル…！",
-  "en": "#6633CC,1,2,%H2%NT1%H9... %H1%NA%H9... i will slash you to pieces...!"
+  "en": "#6633CC,1,2,%H2%NT1%H9, %H1%NA%H9 shall slash you to pieces...!"
  },
  {
   "id": "niko:00A491",
@@ -68004,7 +68004,7 @@
    "niko:00A491"
   ],
   "jp": "#6633CC,1,2,焦ルナ、オレ！",
-  "en": "#6633CC,1,2,steady... steady, me...!"
+  "en": "#6633CC,1,2,Don't rush it, me!"
  },
  {
   "id": "niko:00A4AF",
@@ -68014,7 +68014,7 @@
    "niko:00A4AF"
   ],
   "jp": "#6633CC,1,2,ヒトノ分際デェェェ！",
-  "en": "#6633CC,1,2,you mere humaaans...!"
+  "en": "#6633CC,1,2,You mere humaaans!"
  },
  {
   "id": "niko:00A4D3",
@@ -68074,7 +68074,7 @@
    "niko0049:00A294"
   ],
   "jp": "#6633CC,1,2,ヒトノクセニ！",
-  "en": "#6633CC,1,2,and you only... a human...!"
+  "en": "#6633CC,1,2,How dare you, mere hu-man!"
  },
  {
   "id": "niko:00A54B",
@@ -68144,7 +68144,7 @@
    "niko:00A54F"
   ],
   "jp": "#6633CC,1,2,…………ダレだ…",
-  "en": "#6633CC,1,2,............who is it..."
+  "en": "#6633CC,1,2,............Who is it..."
  },
  {
   "id": "niko:00A56F",
@@ -68155,7 +68155,7 @@
    "niko:00A951"
   ],
   "jp": "#6633CC,1,2,…ダレ…ダ…ワタシヲ…穢シタ…ダレだ…",
-  "en": "#6633CC,1,2,...who... is it... that... tainted... me... who is it..."
+  "en": "#6633CC,1,2,...Who... is it... that... tainted... me... Who is it..."
  },
  {
   "id": "niko:00A5A5",
@@ -68215,7 +68215,7 @@
    "niko0049:00A34C"
   ],
   "jp": "#6633CC,1,2,毒ナド、蹴散ラシテヤル",
-  "en": "#6633CC,1,2,poison...? i will scatter it...!"
+  "en": "#6633CC,1,2,Poison? I shall scatter it!"
  },
  {
   "id": "niko:00A5CB",
@@ -68275,7 +68275,7 @@
    "niko0049:00A372"
   ],
   "jp": "#6633CC,1,2,…ネムイ…ナゼダ…",
-  "en": "#6633CC,1,2,...so sleepy... but why..."
+  "en": "#6633CC,1,2,...So sleepy... But why..."
  },
  {
   "id": "niko:00A5ED",
@@ -68335,7 +68335,7 @@
    "niko0049:00A394"
   ],
   "jp": "#6633CC,1,2,呪イナド、蹴散ラシテヤル",
-  "en": "#6633CC,1,2,curses...? i will scatter them...!"
+  "en": "#6633CC,1,2,Curses? I shall scatter them!"
  },
  {
   "id": "niko:00A615",
@@ -68345,7 +68345,7 @@
    "niko:00A615"
   ],
   "jp": "#6633CC,1,2,魔封ジナド、コザカシイ",
-  "en": "#6633CC,1,2,sealing my magic...? what a petty trick...!"
+  "en": "#6633CC,1,2,A seal on my magic? How petty"
  },
  {
   "id": "niko:00A63B",
@@ -68355,7 +68355,7 @@
    "niko:00A63B"
   ],
   "jp": "#6633CC,1,2,ヒトニナド、惑ワサレルモノカ！",
-  "en": "#6633CC,1,2,i will not be led astray... by humans...!"
+  "en": "#6633CC,1,2,I shall not be led astray by humans!"
  },
  {
   "id": "niko:00A669",
@@ -68365,7 +68365,7 @@
    "niko:00A669"
   ],
   "jp": "#6633CC,1,2,痺レナドキカヌ！",
-  "en": "#6633CC,1,2,numbness... does not work on me...!"
+  "en": "#6633CC,1,2,Numbness does not work on me!"
  },
  {
   "id": "niko:00A689",
@@ -68425,7 +68425,7 @@
    "niko0049:00A422"
   ],
   "jp": "#6633CC,1,2,…体ガ…重イ……",
-  "en": "#6633CC,1,2,...my body... is heavy......"
+  "en": "#6633CC,1,2,...My body... is heavy......"
  },
  {
   "id": "niko:00A6A9",
@@ -68435,7 +68435,7 @@
    "niko:00A6A9"
   ],
   "jp": "#6633CC,1,2,暗闇ナド蹴散ラシテヤル！",
-  "en": "#6633CC,1,2,darkness...? i will scatter it...!"
+  "en": "#6633CC,1,2,Darkness? I shall scatter it!"
  },
  {
   "id": "niko:00A6D1",
@@ -68445,7 +68445,7 @@
    "niko:00A6D1"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1毒ヲ%H9クラエ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... can %H1eat poison%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1taste poison%H9!"
  },
  {
   "id": "niko:00A701",
@@ -68455,7 +68455,7 @@
    "niko:00A701"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1眠ッテシ%H9マエ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... can %H1go to sleep%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1go to sleep%H9!"
  },
  {
   "id": "niko:00A733",
@@ -68465,7 +68465,7 @@
    "niko:00A733"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1呪ッテ%H9ヤロウ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... i will %H1curse%H9...!"
+  "en": "#6633CC,1,2,I shall %H1curse%H9 the likes of %H2%NT1%H9!"
  },
  {
   "id": "niko:00A765",
@@ -68475,7 +68475,7 @@
    "niko:00A765"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1黙レ%H9！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... %H1be silent%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1be silent%H9!"
  },
  {
   "id": "niko:00A78F",
@@ -68485,7 +68485,7 @@
    "niko:00A78F"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1混乱スルガ%H9イイ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... can %H1be confused%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1fall into confusion%H9!"
  },
  {
   "id": "niko:00A7C3",
@@ -68495,7 +68495,7 @@
    "niko:00A7C3"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1痺レテイ%H9レバイイ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... can %H1stay numb%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1stay numb%H9!"
  },
  {
   "id": "niko:00A7F9",
@@ -68505,7 +68505,7 @@
    "niko:00A7F9"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1石ニシテ%H9ヤル！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... i will turn %H1to stone%H9...!"
+  "en": "#6633CC,1,2,I shall turn the likes of %H2%NT1%H9 %H1to stone%H9!"
  },
  {
   "id": "niko:00A82B",
@@ -68515,7 +68515,7 @@
    "niko:00A82B"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1見ル必要%H9ナシ！！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... have %H1no need to see%H9...!!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 have %H1no need to see%H9!!"
  },
  {
   "id": "niko:00A85F",
@@ -68525,7 +68525,7 @@
    "niko:00A85F"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ガ、ワタシ、穢シタ、者カ",
-  "en": "#6633CC,1,2,%H2%NT1%H9... is the one... who tainted... me"
+  "en": "#6633CC,1,2,%H2%NT1%H9... You... the one... who tainted me?"
  },
  {
   "id": "niko:00A891",
@@ -68535,7 +68535,7 @@
    "niko:00A891"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ガ、ワタシ、穢シタノカ？",
-  "en": "#6633CC,1,2,was it %H2%NT1%H9... who tainted... me...?"
+  "en": "#6633CC,1,2,%H2%NT1%H9... Was it you... who tainted me?"
  },
  {
   "id": "niko:00A8C3",
@@ -68545,7 +68545,7 @@
    "niko:00A8C3"
   ],
   "jp": "#6633CC,1,2,ワタシ、穢シタ、者、ツブレロ……！",
-  "en": "#6633CC,1,2,you... who tainted... me... be crushed......!"
+  "en": "#6633CC,1,2,You who tainted me, be crushed......!"
  },
  {
   "id": "niko:00A8F5",
@@ -68555,7 +68555,7 @@
    "niko:00A8F5"
   ],
   "jp": "#6633CC,1,2,イヤダ、元ノ樹ニ、モドリタイ",
-  "en": "#6633CC,1,2,no... to my old tree... i want to go back"
+  "en": "#6633CC,1,2,No... Want to go back... to the tree I came from..."
  },
  {
   "id": "niko:00A921",
@@ -68615,7 +68615,7 @@
    "niko0049:00A646"
   ],
   "jp": "#6633CC,1,2,ダイチヨ！",
-  "en": "#6633CC,1,2,o earth...!"
+  "en": "#6633CC,1,2,O earth!"
  },
  {
   "id": "niko:00A93B",
@@ -68675,7 +68675,7 @@
    "niko0049:00A660"
   ],
   "jp": "#6633CC,1,2,イヤダ",
-  "en": "#6633CC,1,2,no..."
+  "en": "#6633CC,1,2,No"
  },
  {
   "id": "niko:00A99D",
@@ -68745,7 +68745,7 @@
    "niko:00A9A1"
   ],
   "jp": "#6633CC,1,2,…………ダレだ…",
-  "en": "#6633CC,1,2,............who is it..."
+  "en": "#6633CC,1,2,............Who is it..."
  },
  {
   "id": "niko:00A9C1",
@@ -68757,7 +68757,7 @@
    "niko:00ADD9"
   ],
   "jp": "#6633CC,1,2,…ダレ…ダ…ワタシヲ…穢シタ…ダレだ…",
-  "en": "#6633CC,1,2,...who... is it... that... tainted... me... who is it..."
+  "en": "#6633CC,1,2,...Who... is it... that... tainted... me... Who is it..."
  },
  {
   "id": "niko:00A9F7",
@@ -68817,7 +68817,7 @@
    "niko0049:00A752"
   ],
   "jp": "#6633CC,1,2,毒ナド、蹴散ラシテヤル",
-  "en": "#6633CC,1,2,poison...? i will scatter it...!"
+  "en": "#6633CC,1,2,Poison? I shall scatter it!"
  },
  {
   "id": "niko:00AA1D",
@@ -68877,7 +68877,7 @@
    "niko0049:00A778"
   ],
   "jp": "#6633CC,1,2,…ネムイ…ナゼダ…",
-  "en": "#6633CC,1,2,...so sleepy... but why..."
+  "en": "#6633CC,1,2,...So sleepy... But why..."
  },
  {
   "id": "niko:00AA3F",
@@ -68937,7 +68937,7 @@
    "niko0049:00A79A"
   ],
   "jp": "#6633CC,1,2,呪イナド、蹴散ラシテヤル",
-  "en": "#6633CC,1,2,curses...? i will scatter them...!"
+  "en": "#6633CC,1,2,Curses? I shall scatter them!"
  },
  {
   "id": "niko:00AA67",
@@ -68947,7 +68947,7 @@
    "niko:00AA67"
   ],
   "jp": "#6633CC,1,2,魔封ジナド、コザカシイ",
-  "en": "#6633CC,1,2,sealing my magic...? what a petty trick...!"
+  "en": "#6633CC,1,2,A seal on my magic? How petty"
  },
  {
   "id": "niko:00AA8D",
@@ -68957,7 +68957,7 @@
    "niko:00AA8D"
   ],
   "jp": "#6633CC,1,2,ヒトニナド、惑ワサレルモノカ！",
-  "en": "#6633CC,1,2,i will not be led astray... by humans...!"
+  "en": "#6633CC,1,2,I shall not be led astray by humans!"
  },
  {
   "id": "niko:00AABB",
@@ -68967,7 +68967,7 @@
    "niko:00AABB"
   ],
   "jp": "#6633CC,1,2,痺レナドキカヌ！",
-  "en": "#6633CC,1,2,numbness... does not work on me...!"
+  "en": "#6633CC,1,2,Numbness does not work on me!"
  },
  {
   "id": "niko:00AADB",
@@ -69027,7 +69027,7 @@
    "niko0049:00A828"
   ],
   "jp": "#6633CC,1,2,…体ガ…重イ……",
-  "en": "#6633CC,1,2,...my body... is heavy......"
+  "en": "#6633CC,1,2,...My body... is heavy......"
  },
  {
   "id": "niko:00AAFB",
@@ -69037,7 +69037,7 @@
    "niko:00AAFB"
   ],
   "jp": "#6633CC,1,2,暗闇ナド蹴散ラシテヤル！",
-  "en": "#6633CC,1,2,darkness...? i will scatter it...!"
+  "en": "#6633CC,1,2,Darkness? I shall scatter it!"
  },
  {
   "id": "niko:00AB23",
@@ -69047,7 +69047,7 @@
    "niko:00AB23"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1毒ヲ%H9クラエ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... can %H1eat poison%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1taste poison%H9!"
  },
  {
   "id": "niko:00AB53",
@@ -69057,7 +69057,7 @@
    "niko:00AB53"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1眠ッテシ%H9マエ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... can %H1go to sleep%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1go to sleep%H9!"
  },
  {
   "id": "niko:00AB85",
@@ -69067,7 +69067,7 @@
    "niko:00AB85"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1呪ッテ%H9ヤロウ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... i will %H1curse%H9...!"
+  "en": "#6633CC,1,2,I shall %H1curse%H9 the likes of %H2%NT1%H9!"
  },
  {
   "id": "niko:00ABB7",
@@ -69077,7 +69077,7 @@
    "niko:00ABB7"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1黙レ%H9！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... %H1be silent%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1be silent%H9!"
  },
  {
   "id": "niko:00ABE1",
@@ -69087,7 +69087,7 @@
    "niko:00ABE1"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1混乱スルガ%H9イイ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... can %H1be confused%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1fall into confusion%H9!"
  },
  {
   "id": "niko:00AC15",
@@ -69097,7 +69097,7 @@
    "niko:00AC15"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1痺レテイ%H9レバイイ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... can %H1stay numb%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1stay numb%H9!"
  },
  {
   "id": "niko:00AC4B",
@@ -69107,7 +69107,7 @@
    "niko:00AC4B"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1石ニシテ%H9ヤル！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... i will turn %H1to stone%H9...!"
+  "en": "#6633CC,1,2,I shall turn the likes of %H2%NT1%H9 %H1to stone%H9!"
  },
  {
   "id": "niko:00AC7D",
@@ -69117,7 +69117,7 @@
    "niko:00AC7D"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1見ル必要%H9ナシ！！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... have %H1no need to see%H9...!!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 have %H1no need to see%H9!!"
  },
  {
   "id": "niko:00ACB1",
@@ -69127,7 +69127,7 @@
    "niko:00ACB1"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ガ、ワタシ、穢シタ、者カ",
-  "en": "#6633CC,1,2,%H2%NT1%H9... is the one... who tainted... me"
+  "en": "#6633CC,1,2,%H2%NT1%H9... You... the one... who tainted me?"
  },
  {
   "id": "niko:00ACE3",
@@ -69137,7 +69137,7 @@
    "niko:00ACE3"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ヨ、コレデモ、クラエ！",
-  "en": "#6633CC,1,2,%H2%NT1%H9... take this, too...!"
+  "en": "#6633CC,1,2,%H2%NT1%H9, take this!"
  },
  {
   "id": "niko:00AD13",
@@ -69147,7 +69147,7 @@
    "niko:00AD13"
   ],
   "jp": "#6633CC,1,2,ワタシ、穢シタ、者、モヤシテ…ヤル！",
-  "en": "#6633CC,1,2,you... who tainted... me... i will... burn you...!"
+  "en": "#6633CC,1,2,You who tainted me, I shall... burn you!"
  },
  {
   "id": "niko:00AD47",
@@ -69157,7 +69157,7 @@
    "niko:00AD47"
   ],
   "jp": "#6633CC,1,2,イヤダ、元ノ樹ニ、モドリタイ",
-  "en": "#6633CC,1,2,no... to my old tree... i want to go back"
+  "en": "#6633CC,1,2,No... Want to go back... to the tree I came from..."
  },
  {
   "id": "niko:00AD73",
@@ -69217,7 +69217,7 @@
    "niko0049:00AA50"
   ],
   "jp": "#6633CC,1,2,ダイチヨ！",
-  "en": "#6633CC,1,2,o earth...!"
+  "en": "#6633CC,1,2,O earth!"
  },
  {
   "id": "niko:00AD8D",
@@ -69277,7 +69277,7 @@
    "niko0049:00AA6A"
   ],
   "jp": "#6633CC,1,2,イヤダ",
-  "en": "#6633CC,1,2,no..."
+  "en": "#6633CC,1,2,No"
  },
  {
   "id": "niko:00AE25",
@@ -69347,7 +69347,7 @@
    "niko:00AE29"
   ],
   "jp": "#6633CC,1,2,やれやれ、金を払えば済むというのに",
-  "en": "#6633CC,1,2,Dear me, when a little money would have settled the matter."
+  "en": "#6633CC,1,2,Dear me. All you had to do was pay up."
  },
  {
   "id": "niko:00AE5B",
@@ -70157,7 +70157,7 @@
    "niko:00B305"
   ],
   "jp": "#6633CC,1,2,…………ダレだ…",
-  "en": "#6633CC,1,2,............who is it..."
+  "en": "#6633CC,1,2,............Who is it..."
  },
  {
   "id": "niko:00B325",
@@ -70169,7 +70169,7 @@
    "niko:00B73B"
   ],
   "jp": "#6633CC,1,2,…ダレ…ダ…ワタシヲ…穢シタ…ダレだ…",
-  "en": "#6633CC,1,2,...who... is it... that... tainted... me... who is it..."
+  "en": "#6633CC,1,2,...Who... is it... that... tainted... me... Who is it..."
  },
  {
   "id": "niko:00B35B",
@@ -70229,7 +70229,7 @@
    "niko0049:00AFE0"
   ],
   "jp": "#6633CC,1,2,毒ナド、蹴散ラシテヤル",
-  "en": "#6633CC,1,2,poison...? i will scatter it...!"
+  "en": "#6633CC,1,2,Poison? I shall scatter it!"
  },
  {
   "id": "niko:00B381",
@@ -70289,7 +70289,7 @@
    "niko0049:00B006"
   ],
   "jp": "#6633CC,1,2,…ネムイ…ナゼダ…",
-  "en": "#6633CC,1,2,...so sleepy... but why..."
+  "en": "#6633CC,1,2,...So sleepy... But why..."
  },
  {
   "id": "niko:00B3A3",
@@ -70349,7 +70349,7 @@
    "niko0049:00B028"
   ],
   "jp": "#6633CC,1,2,呪イナド、蹴散ラシテヤル",
-  "en": "#6633CC,1,2,curses...? i will scatter them...!"
+  "en": "#6633CC,1,2,Curses? I shall scatter them!"
  },
  {
   "id": "niko:00B3CB",
@@ -70359,7 +70359,7 @@
    "niko:00B3CB"
   ],
   "jp": "#6633CC,1,2,魔封ジナド、コザカシイ",
-  "en": "#6633CC,1,2,sealing my magic...? what a petty trick...!"
+  "en": "#6633CC,1,2,A seal on my magic? How petty"
  },
  {
   "id": "niko:00B3F1",
@@ -70369,7 +70369,7 @@
    "niko:00B3F1"
   ],
   "jp": "#6633CC,1,2,ヒトニナド、惑ワサレルモノカ！",
-  "en": "#6633CC,1,2,i will not be led astray... by humans...!"
+  "en": "#6633CC,1,2,I shall not be led astray by humans!"
  },
  {
   "id": "niko:00B41F",
@@ -70379,7 +70379,7 @@
    "niko:00B41F"
   ],
   "jp": "#6633CC,1,2,痺レナドキカヌ！",
-  "en": "#6633CC,1,2,numbness... does not work on me...!"
+  "en": "#6633CC,1,2,Numbness does not work on me!"
  },
  {
   "id": "niko:00B43F",
@@ -70439,7 +70439,7 @@
    "niko0049:00B0B6"
   ],
   "jp": "#6633CC,1,2,…体ガ…重イ……",
-  "en": "#6633CC,1,2,...my body... is heavy......"
+  "en": "#6633CC,1,2,...My body... is heavy......"
  },
  {
   "id": "niko:00B45F",
@@ -70449,7 +70449,7 @@
    "niko:00B45F"
   ],
   "jp": "#6633CC,1,2,暗闇ナド蹴散ラシテヤル！",
-  "en": "#6633CC,1,2,darkness...? i will scatter it...!"
+  "en": "#6633CC,1,2,Darkness? I shall scatter it!"
  },
  {
   "id": "niko:00B487",
@@ -70459,7 +70459,7 @@
    "niko:00B487"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1毒ヲ%H9クラエ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... can %H1eat poison%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1taste poison%H9!"
  },
  {
   "id": "niko:00B4B7",
@@ -70469,7 +70469,7 @@
    "niko:00B4B7"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1眠ッテシ%H9マエ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... can %H1go to sleep%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1go to sleep%H9!"
  },
  {
   "id": "niko:00B4E9",
@@ -70479,7 +70479,7 @@
    "niko:00B4E9"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1呪ッテ%H9ヤロウ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... i will %H1curse%H9...!"
+  "en": "#6633CC,1,2,I shall %H1curse%H9 the likes of %H2%NT1%H9!"
  },
  {
   "id": "niko:00B51B",
@@ -70489,7 +70489,7 @@
    "niko:00B51B"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1黙レ%H9！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... %H1be silent%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1be silent%H9!"
  },
  {
   "id": "niko:00B545",
@@ -70499,7 +70499,7 @@
    "niko:00B545"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1混乱スルガ%H9イイ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... can %H1be confused%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1fall into confusion%H9!"
  },
  {
   "id": "niko:00B579",
@@ -70509,7 +70509,7 @@
    "niko:00B579"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1痺レテイ%H9レバイイ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... can %H1stay numb%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1stay numb%H9!"
  },
  {
   "id": "niko:00B5AF",
@@ -70519,7 +70519,7 @@
    "niko:00B5AF"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1石ニシテ%H9ヤル！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... i will turn %H1to stone%H9...!"
+  "en": "#6633CC,1,2,I shall turn the likes of %H2%NT1%H9 %H1to stone%H9!"
  },
  {
   "id": "niko:00B5E1",
@@ -70529,7 +70529,7 @@
    "niko:00B5E1"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1見ル必要%H9ナシ！！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... have %H1no need to see%H9...!!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 have %H1no need to see%H9!!"
  },
  {
   "id": "niko:00B615",
@@ -70539,7 +70539,7 @@
    "niko:00B615"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ガ、ワタシ、穢シタ、者カ",
-  "en": "#6633CC,1,2,%H2%NT1%H9... is the one... who tainted... me"
+  "en": "#6633CC,1,2,%H2%NT1%H9... was it you... who tainted me...?"
  },
  {
   "id": "niko:00B647",
@@ -70549,7 +70549,7 @@
    "niko:00B647"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ヨ、コレデモ、クラエ！",
-  "en": "#6633CC,1,2,%H2%NT1%H9... take this, too...!"
+  "en": "#6633CC,1,2,%H2%NT1%H9, take this!"
  },
  {
   "id": "niko:00B677",
@@ -70559,7 +70559,7 @@
    "niko:00B677"
   ],
   "jp": "#6633CC,1,2,ワタシ、穢シタ、者、オボレテシマエ",
-  "en": "#6633CC,1,2,you... who tainted... me... drown and be gone"
+  "en": "#6633CC,1,2,You... who tainted me... drown!"
  },
  {
   "id": "niko:00B6A9",
@@ -70569,7 +70569,7 @@
    "niko:00B6A9"
   ],
   "jp": "#6633CC,1,2,イヤダ、元ノ樹ニ、モドリタイ",
-  "en": "#6633CC,1,2,no... to my old tree... i want to go back"
+  "en": "#6633CC,1,2,No... I want to go back... to the tree I came from..."
  },
  {
   "id": "niko:00B6D5",
@@ -70629,7 +70629,7 @@
    "niko0049:00B2DE"
   ],
   "jp": "#6633CC,1,2,ダイチヨ！",
-  "en": "#6633CC,1,2,o earth...!"
+  "en": "#6633CC,1,2,O earth!"
  },
  {
   "id": "niko:00B6EF",
@@ -70689,7 +70689,7 @@
    "niko0049:00B2F8"
   ],
   "jp": "#6633CC,1,2,イヤダ",
-  "en": "#6633CC,1,2,no..."
+  "en": "#6633CC,1,2,No"
  },
  {
   "id": "niko:00B787",
@@ -70759,7 +70759,7 @@
    "niko:00B78B"
   ],
   "jp": "#6633CC,1,2,…………ダレだ…",
-  "en": "#6633CC,1,2,............who is it..."
+  "en": "#6633CC,1,2,............Who is it..."
  },
  {
   "id": "niko:00B7AB",
@@ -70771,7 +70771,7 @@
    "niko:00BBC1"
   ],
   "jp": "#6633CC,1,2,…ダレ…ダ…ワタシヲ…穢シタ…ダレだ…",
-  "en": "#6633CC,1,2,...who... is it... that... tainted... me... who is it..."
+  "en": "#6633CC,1,2,...Who... is it... that... tainted... me... Who is it..."
  },
  {
   "id": "niko:00B7E1",
@@ -70831,7 +70831,7 @@
    "niko0049:00B3EA"
   ],
   "jp": "#6633CC,1,2,毒ナド、蹴散ラシテヤル",
-  "en": "#6633CC,1,2,poison...? i will scatter it...!"
+  "en": "#6633CC,1,2,Poison? I shall scatter it!"
  },
  {
   "id": "niko:00B807",
@@ -70891,7 +70891,7 @@
    "niko0049:00B410"
   ],
   "jp": "#6633CC,1,2,…ネムイ…ナゼダ…",
-  "en": "#6633CC,1,2,...so sleepy... but why..."
+  "en": "#6633CC,1,2,...So sleepy... But why..."
  },
  {
   "id": "niko:00B829",
@@ -70951,7 +70951,7 @@
    "niko0049:00B432"
   ],
   "jp": "#6633CC,1,2,呪イナド、蹴散ラシテヤル",
-  "en": "#6633CC,1,2,curses...? i will scatter them...!"
+  "en": "#6633CC,1,2,Curses? I shall scatter them!"
  },
  {
   "id": "niko:00B851",
@@ -70961,7 +70961,7 @@
    "niko:00B851"
   ],
   "jp": "#6633CC,1,2,魔封ジナド、コザカシイ",
-  "en": "#6633CC,1,2,sealing my magic...? what a petty trick...!"
+  "en": "#6633CC,1,2,A seal on my magic? How petty"
  },
  {
   "id": "niko:00B877",
@@ -70971,7 +70971,7 @@
    "niko:00B877"
   ],
   "jp": "#6633CC,1,2,ヒトニナド、惑ワサレルモノカ！",
-  "en": "#6633CC,1,2,i will not be led astray... by humans...!"
+  "en": "#6633CC,1,2,I shall not be led astray by humans!"
  },
  {
   "id": "niko:00B8A5",
@@ -70981,7 +70981,7 @@
    "niko:00B8A5"
   ],
   "jp": "#6633CC,1,2,痺レナドキカヌ！",
-  "en": "#6633CC,1,2,numbness... does not work on me...!"
+  "en": "#6633CC,1,2,Numbness does not work on me!"
  },
  {
   "id": "niko:00B8C5",
@@ -71041,7 +71041,7 @@
    "niko0049:00B4C0"
   ],
   "jp": "#6633CC,1,2,…体ガ…重イ……",
-  "en": "#6633CC,1,2,...my body... is heavy......"
+  "en": "#6633CC,1,2,...My body... is heavy......"
  },
  {
   "id": "niko:00B8E5",
@@ -71051,7 +71051,7 @@
    "niko:00B8E5"
   ],
   "jp": "#6633CC,1,2,暗闇ナド蹴散ラシテヤル！",
-  "en": "#6633CC,1,2,darkness...? i will scatter it...!"
+  "en": "#6633CC,1,2,Darkness? I shall scatter it!"
  },
  {
   "id": "niko:00B90D",
@@ -71061,7 +71061,7 @@
    "niko:00B90D"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1毒ヲ%H9クラエ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... can %H1eat poison%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1taste poison%H9!"
  },
  {
   "id": "niko:00B93D",
@@ -71071,7 +71071,7 @@
    "niko:00B93D"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1眠ッテシ%H9マエ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... can %H1go to sleep%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1go to sleep%H9!"
  },
  {
   "id": "niko:00B96F",
@@ -71081,7 +71081,7 @@
    "niko:00B96F"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1呪ッテ%H9ヤロウ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... i will %H1curse%H9...!"
+  "en": "#6633CC,1,2,I shall %H1curse%H9 the likes of %H2%NT1%H9!"
  },
  {
   "id": "niko:00B9A1",
@@ -71091,7 +71091,7 @@
    "niko:00B9A1"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1黙レ%H9！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... %H1be silent%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1be silent%H9!"
  },
  {
   "id": "niko:00B9CB",
@@ -71101,7 +71101,7 @@
    "niko:00B9CB"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1混乱スルガ%H9イイ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... can %H1be confused%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1fall into confusion%H9!"
  },
  {
   "id": "niko:00B9FF",
@@ -71111,7 +71111,7 @@
    "niko:00B9FF"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1痺レテイ%H9レバイイ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... can %H1stay numb%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1stay numb%H9!"
  },
  {
   "id": "niko:00BA35",
@@ -71121,7 +71121,7 @@
    "niko:00BA35"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1石ニシテ%H9ヤル！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... i will turn %H1to stone%H9...!"
+  "en": "#6633CC,1,2,I shall turn the likes of %H2%NT1%H9 %H1to stone%H9!"
  },
  {
   "id": "niko:00BA67",
@@ -71131,7 +71131,7 @@
    "niko:00BA67"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1見ル必要%H9ナシ！！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... have %H1no need to see%H9...!!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 have %H1no need to see%H9!!"
  },
  {
   "id": "niko:00BA9B",
@@ -71141,7 +71141,7 @@
    "niko:00BA9B"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ガ、ワタシ、穢シタ、者カ",
-  "en": "#6633CC,1,2,%H2%NT1%H9... is the one... who tainted... me"
+  "en": "#6633CC,1,2,%H2%NT1%H9... was it you... who tainted me...?"
  },
  {
   "id": "niko:00BACD",
@@ -71151,7 +71151,7 @@
    "niko:00BACD"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ヨ、コレデモ、クラエ！",
-  "en": "#6633CC,1,2,%H2%NT1%H9... take this, too...!"
+  "en": "#6633CC,1,2,%H2%NT1%H9, take this!"
  },
  {
   "id": "niko:00BAFD",
@@ -71161,7 +71161,7 @@
    "niko:00BAFD"
   ],
   "jp": "#6633CC,1,2,ワタシ、穢シタ、者、オボレテシマエ",
-  "en": "#6633CC,1,2,you... who tainted... me... drown and be gone"
+  "en": "#6633CC,1,2,You... who tainted me... drown!"
  },
  {
   "id": "niko:00BB2F",
@@ -71171,7 +71171,7 @@
    "niko:00BB2F"
   ],
   "jp": "#6633CC,1,2,イヤダ、元ノ樹ニ、モドリタイ",
-  "en": "#6633CC,1,2,no... to my old tree... i want to go back"
+  "en": "#6633CC,1,2,No... I want to go back... to the tree I came from..."
  },
  {
   "id": "niko:00BB5B",
@@ -71231,7 +71231,7 @@
    "niko0049:00B6E4"
   ],
   "jp": "#6633CC,1,2,ダイチヨ！",
-  "en": "#6633CC,1,2,o earth...!"
+  "en": "#6633CC,1,2,O earth!"
  },
  {
   "id": "niko:00BB75",
@@ -71291,7 +71291,7 @@
    "niko0049:00B6FE"
   ],
   "jp": "#6633CC,1,2,イヤダ",
-  "en": "#6633CC,1,2,no..."
+  "en": "#6633CC,1,2,No"
  },
  {
   "id": "niko:00BC0D",
@@ -71471,7 +71471,7 @@
    "niko0049:00B8E0"
   ],
   "jp": "#6633CC,1,2,革命万歳革命万歳革命万歳",
-  "en": "#6633CC,1,2,Long live the revolution, long live the revolution!"
+  "en": "#6633CC,1,2,Long live revolution! Long live revolution! Long live revolution!"
  },
  {
   "id": "niko:00BD25",
@@ -71621,7 +71621,7 @@
    "niko:00BEA1"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9は%H1固まるが%H9いい！",
-  "en": "#6633CC,1,2,%H2%NT1%H9, you can %H1turn stiff%H9!"
+  "en": "#6633CC,1,2,%H2%NT1%H9, %H1turn to stone%H9!"
  },
  {
   "id": "niko:00BED1",
@@ -72022,7 +72022,7 @@
    "niko:00C37B"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9封鎖、封鎖！",
-  "en": "#6633CC,1,2,LOCKDOWN %H2%NT1%H9, LOCKDOWN!"
+  "en": "#6633CC,1,2,LOCK DOWN %H2%NT1%H9, LOCK DOWN!"
  },
  {
   "id": "niko:00C3A1",
@@ -72152,7 +72152,7 @@
    "niko:00C4ED"
   ],
   "jp": "#6633CC,1,2,除外せよ除外せよ除外せよ除外せよ除外せよ除外せよ",
-  "en": "#6633CC,1,2,EXCLUDE THEM EXCLUDE THEM EXCLUDE THEM EXCLUDE THEM"
+  "en": "#6633CC,1,2,KEEP THEM OUT! KEEP THEM OUT! KEEP THEM OUT! KEEP THEM OUT!"
  },
  {
   "id": "niko:00C52D",
@@ -72462,7 +72462,7 @@
    "niko:00C956"
   ],
   "jp": "#6633CC,1,2,火の巫女カミラ様、私に力を！",
-  "en": "#6633CC,1,2,Camilla-sama, oracle of fire, lend your priestess strength!"
+  "en": "#6633CC,1,2,Camilla-sama, lend your fire priestess strength!"
  },
  {
   "id": "niko:00C982",
@@ -73452,7 +73452,7 @@
    "niko:00D20E"
   ],
   "jp": "#6633CC,1,2,取リ戻セ、アノ実ハ俺ノ物ダ、取リ戻セ、アノ実ハ俺ノ物ダ",
-  "en": "#6633CC,1,2,take it back... that fruit is mine... take it back... it is mine"
+  "en": "#6633CC,1,2,Take it back, that fruit is mine, take it back, that fruit is mine"
  },
  {
   "id": "niko:00D254",
@@ -73462,7 +73462,7 @@
    "niko:00D254"
   ],
   "jp": "#6633CC,1,2,愚カ者ガ、ヒトガ俺ニ逆ラウ気カ！",
-  "en": "#6633CC,1,2,fools... you humans... dare defy me...!"
+  "en": "#6633CC,1,2,Fools! You humans dare defy me!"
  },
  {
   "id": "niko:00D284",
@@ -73522,7 +73522,7 @@
    "niko0049:00CD1D"
   ],
   "jp": "#6633CC,1,2,毒ナド、蹴散ラシテヤル",
-  "en": "#6633CC,1,2,poison...? i will scatter it...!"
+  "en": "#6633CC,1,2,Poison? I shall scatter it!"
  },
  {
   "id": "niko:00D2AA",
@@ -73532,7 +73532,7 @@
    "niko:00D2AA"
   ],
   "jp": "#6633CC,1,2,…ネムイ…ナゼダ…",
-  "en": "#6633CC,1,2,...so sleepy... but why..."
+  "en": "#6633CC,1,2,...So sleepy... But why..."
  },
  {
   "id": "niko:00D2CC",
@@ -73592,7 +73592,7 @@
    "niko0049:00CD61"
   ],
   "jp": "#6633CC,1,2,呪イナド、蹴散ラシテヤル",
-  "en": "#6633CC,1,2,curses...? i will scatter them...!"
+  "en": "#6633CC,1,2,Curses? I shall scatter them!"
  },
  {
   "id": "niko:00D2F4",
@@ -73602,7 +73602,7 @@
    "niko:00D2F4"
   ],
   "jp": "#6633CC,1,2,魔封ジナド、コザカシイ",
-  "en": "#6633CC,1,2,sealing my magic...? what a petty trick...!"
+  "en": "#6633CC,1,2,A seal on my magic? How petty"
  },
  {
   "id": "niko:00D31A",
@@ -73662,7 +73662,7 @@
    "niko0049:00CDAF"
   ],
   "jp": "#6633CC,1,2,ヒトニナド、惑ワサレルモノカ！",
-  "en": "#6633CC,1,2,i will not be led astray... by humans...!"
+  "en": "#6633CC,1,2,I shall not be led astray by humans!"
  },
  {
   "id": "niko:00D348",
@@ -73722,7 +73722,7 @@
    "niko0049:00CDDD"
   ],
   "jp": "#6633CC,1,2,痺レナドキカヌ！",
-  "en": "#6633CC,1,2,numbness... does not work on me...!"
+  "en": "#6633CC,1,2,Numbness does not work on me!"
  },
  {
   "id": "niko:00D368",
@@ -73782,7 +73782,7 @@
    "niko0049:00CDFD"
   ],
   "jp": "#6633CC,1,2,…体ガ…重イ……",
-  "en": "#6633CC,1,2,...my body... is heavy......"
+  "en": "#6633CC,1,2,...My body... is heavy......"
  },
  {
   "id": "niko:00D388",
@@ -73842,7 +73842,7 @@
    "niko0049:00CE1D"
   ],
   "jp": "#6633CC,1,2,暗闇ナド蹴散ラシテヤル！",
-  "en": "#6633CC,1,2,darkness...? i will scatter it...!"
+  "en": "#6633CC,1,2,Darkness? I shall scatter it!"
  },
  {
   "id": "niko:00D3B0",
@@ -73852,7 +73852,7 @@
    "niko:00D3B0"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1毒ヲ%H9クラエ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... can %H1eat poison%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1taste poison%H9!"
  },
  {
   "id": "niko:00D3E0",
@@ -73862,7 +73862,7 @@
    "niko:00D3E0"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1眠ッテシ%H9マエ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... can %H1go to sleep%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1go to sleep%H9!"
  },
  {
   "id": "niko:00D412",
@@ -73872,7 +73872,7 @@
    "niko:00D412"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1呪ッテ%H9ヤロウ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... i will %H1curse%H9...!"
+  "en": "#6633CC,1,2,I shall %H1curse%H9 the likes of %H2%NT1%H9!"
  },
  {
   "id": "niko:00D444",
@@ -73882,7 +73882,7 @@
    "niko:00D444"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1黙レ%H9！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... %H1be silent%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1be silent%H9!"
  },
  {
   "id": "niko:00D46E",
@@ -73892,7 +73892,7 @@
    "niko:00D46E"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1混乱スルガ%H9イイ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... can %H1be confused%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1fall into confusion%H9!"
  },
  {
   "id": "niko:00D4A2",
@@ -73902,7 +73902,7 @@
    "niko:00D4A2"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1痺レテイ%H9レバイイ！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... can %H1stay numb%H9...!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 shall %H1stay numb%H9!"
  },
  {
   "id": "niko:00D4D8",
@@ -73962,7 +73962,7 @@
    "niko0049:00CEFB"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1石ニシテ%H9ヤル！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... i will turn %H1to stone%H9...!"
+  "en": "#6633CC,1,2,I shall turn the likes of %H2%NT1%H9 %H1to stone%H9!"
  },
  {
   "id": "niko:00D50A",
@@ -73972,7 +73972,7 @@
    "niko:00D50A"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1見ル必要%H9ナシ！！",
-  "en": "#6633CC,1,2,the likes of %H2%NT1%H9... have %H1no need to see%H9...!!"
+  "en": "#6633CC,1,2,The likes of %H2%NT1%H9 have %H1no need to see%H9!!"
  },
  {
   "id": "niko:00D53E",
@@ -73982,7 +73982,7 @@
    "niko:00D53E"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ヲ狙ッテヤル！",
-  "en": "#6633CC,1,2,i will hunt... %H2%NT1%H9...!"
+  "en": "#6633CC,1,2,I shall hunt down %H2%NT1%H9!"
  },
  {
   "id": "niko:00D566",
@@ -73992,7 +73992,7 @@
    "niko:00D566"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9ナゾ%H1%NA%H9ホネマデ、ハイニシテヤル…！",
-  "en": "#6633CC,1,2,%H2%NT1%H9... %H1%NA%H9... i will burn even your bones to ash...!"
+  "en": "#6633CC,1,2,%H2%NT1%H9, %H1%NA%H9 shall burn you to ash, down to the bone...!"
  },
  {
   "id": "niko:00D5A9",
@@ -74002,7 +74002,7 @@
    "niko:00D5A9"
   ],
   "jp": "#6633CC,1,2,焦ルナ、オレ！",
-  "en": "#6633CC,1,2,steady... steady, me...!"
+  "en": "#6633CC,1,2,Stay calm, me!"
  },
  {
   "id": "niko:00D5C7",
@@ -74012,7 +74012,7 @@
    "niko:00D5C7"
   ],
   "jp": "#6633CC,1,2,ヒトノ分際デェェェ！",
-  "en": "#6633CC,1,2,you mere humaaans...!"
+  "en": "#6633CC,1,2,You mere humaaans!"
  },
  {
   "id": "niko:00D5EB",
@@ -74072,7 +74072,7 @@
    "niko0049:00CFF5"
   ],
   "jp": "#6633CC,1,2,ヒトノクセニ！",
-  "en": "#6633CC,1,2,and you only... a human...!"
+  "en": "#6633CC,1,2,How dare you, mere human!"
  },
  {
   "id": "niko:00D609",
@@ -74082,7 +74082,7 @@
    "niko:00D609"
   ],
   "jp": "#6633CC,1,2,愚カナ、愚カナ、愚カナ、愚カナ、愚カナ、愚カナ、愚カナ、愚カナ",
-  "en": "#6633CC,1,2,fools, fools, fools, fools, fools, fools, fools, fools..."
+  "en": "#6633CC,1,2,Fools, fools, fools, fools, fools, fools, fools, fools"
  },
  {
   "id": "niko:00D657",
@@ -74092,7 +74092,7 @@
    "niko:00D657"
   ],
   "jp": "#6633CC,1,2,ヒトノ分際デェェェェェェェ",
-  "en": "#6633CC,1,2,you mere humaaaaaaaaans...!"
+  "en": "#6633CC,1,2,You mere humaaaaaaaaans"
  },
  {
   "id": "niko:00D697",
@@ -74354,7 +74354,7 @@
    "niko:00D809"
   ],
   "jp": "#6633CC,1,2,む、な、何も見えん",
-  "en": "#6633CC,1,2,Mm? I-I cannot see a thing."
+  "en": "#6633CC,1,2,Mm? I-I can't see a thing."
  },
  {
   "id": "niko:00D82B",
@@ -74424,7 +74424,7 @@
    "niko:00D949"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9め、%H1固まるが%H9いい！",
-  "en": "#6633CC,1,2,Curse you, %H2%NT1%H9! You can %H1turn stiff%H9!"
+  "en": "#6633CC,1,2,Curse you, %H2%NT1%H9! %H1Turn to stone%H9!"
  },
  {
   "id": "niko:00D97B",
@@ -74894,7 +74894,7 @@
    "niko:00DDD9"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9は、%H1固ま%H9ってなさい！",
-  "en": "#6633CC,1,2,%H2%NT1%H9, kindly %H1turn stiff%H9!"
+  "en": "#6633CC,1,2,%H2%NT1%H9, kindly %H1turn to stone%H9!"
  },
  {
   "id": "niko:00DE0D",
@@ -74924,7 +74924,7 @@
    "niko:00DE73"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9よ、さあいらっしゃい",
-  "en": "#6633CC,1,2,%H2%NT1%H9, come, let us have you."
+  "en": "#6633CC,1,2,%H2%NT1%H9, come at me, if you please."
  },
  {
   "id": "niko:00DEA1",
@@ -75352,7 +75352,7 @@
    "niko:00E409"
   ],
   "jp": "#6633CC,1,2,はぁ、おなかすいちゃったヨ",
-  "en": "#6633CC,1,2,Haaah, I got hungry."
+  "en": "#6633CC,1,2,Haaah, I'm huuungry."
  },
  {
   "id": "niko:00E433",
@@ -75748,7 +75748,7 @@
    "niko:00E8FF"
   ],
   "jp": "#6633CC,1,2,はぁ、おなかすいちゃったヨ",
-  "en": "#6633CC,1,2,Haaah, I got hungry."
+  "en": "#6633CC,1,2,Haaah, I'm huuungry."
  },
  {
   "id": "niko:00E929",
@@ -76156,7 +76156,7 @@
    "niko:00EE3D"
   ],
   "jp": "#6633CC,1,2,はぁ、おなかすいちゃったヨ",
-  "en": "#6633CC,1,2,Haaah, I got hungry."
+  "en": "#6633CC,1,2,Haaah, I'm huuungry."
  },
  {
   "id": "niko:00EE67",
@@ -76543,7 +76543,7 @@
    "niko:00F39F"
   ],
   "jp": "#6633CC,1,2,はぁ、おなかすいちゃったヨ",
-  "en": "#6633CC,1,2,Haaah, I got hungry."
+  "en": "#6633CC,1,2,Haaah, I'm huuungry."
  },
  {
   "id": "niko:00F3C9",
@@ -76606,7 +76606,7 @@
    "niko:00F439"
   ],
   "jp": "#6633CC,1,2,忘れないで、忘れないで、忘れないで、忘れないで、忘れないで、忘れないで",
-  "en": "#6633CC,1,2,Don't forget me, don't forget me, don't forget me, don't forget..."
+  "en": "#6633CC,1,2,Don't forget, don't forget, don't forget, don't forget me..."
  },
  {
   "id": "niko:00F4A5",
@@ -76806,7 +76806,7 @@
    "niko:00F6B5"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9は、、%H1黙り%H9なさい！",
-  "en": "#6633CC,1,2,%H2%NT1%H9, you will %H1be silent%H9!"
+  "en": "#6633CC,1,2,%H2%NT1%H9, kindly %H1be silent%H9!"
  },
  {
   "id": "niko:00F6E7",

@@ -1507,7 +1507,7 @@
    "sol05:09C8F4"
   ],
   "jp": "世界樹の実は厳重に護っていた",
-  "en": "We guarded the World Tree fruit well. The only",
+  "en": "We guarded the fruit well.",
   "dup": "sol05:09C8F4"
  },
  {
@@ -1518,7 +1518,7 @@
    "sol05:09C914"
   ],
   "jp": "フォリア以外が実に何かをする機会と言えば",
-  "en": "chance anyone but Folia had to do a thing",
+  "en": "Only during an oracle's blessing could",
   "dup": "sol05:09C8F4"
  },
  {
@@ -1529,7 +1529,7 @@
    "sol05:09C940"
   ],
   "jp": "神女が祝福を与えたとき以外にない\\E",
-  "en": "to it was when an oracle gave her blessing.\\E",
+  "en": "anyone but Folia have tampered with it.\\E",
   "dup": "sol05:09C8F4"
  },
  {
@@ -3576,7 +3576,7 @@
    "sol05:09F33F"
   ],
   "jp": "穢れた世界樹の実を集めていたのは",
-  "en": "The tainted World Tree fruit...",
+  "en": "Were you collecting the tainted World",
   "dup": "sol05:09F33F"
  },
  {
@@ -3587,7 +3587,7 @@
    "sol05:09F363"
   ],
   "jp": "あなただったのですか？\\E",
-  "en": "Was it you who had been collecting it?\\E",
+  "en": "Tree fruit? Was it you all along?\\E",
   "dup": "sol05:09F33F"
  },
  {
@@ -3618,7 +3618,7 @@
    "sol05:09F436"
   ],
   "jp": "穢れた世界樹の実を集めていたのは",
-  "en": "The tainted World Tree fruit...",
+  "en": "Were you collecting the tainted",
   "dup": "sol05:09F436"
  },
  {
@@ -3629,7 +3629,7 @@
    "sol05:09F45A"
   ],
   "jp": "あなただったの？\\E",
-  "en": "You were the one collecting it?\\E",
+  "en": "World Tree fruit? It was you?\\E",
   "dup": "sol05:09F436"
  },
  {
@@ -3640,7 +3640,7 @@
    "sol05:09F52B"
   ],
   "jp": "穢れた世界樹の実を集めていたのは",
-  "en": "The tainted World Tree fruit...",
+  "en": "Were you collecting the tainted World",
   "dup": "sol05:09F52B"
  },
  {
@@ -3651,7 +3651,7 @@
    "sol05:09F54F"
   ],
   "jp": "風の神官だったのか？\\E",
-  "en": "So its collector was the priest of wind?\\E",
+  "en": "Tree fruit? The priest of wind himself?\\E",
   "dup": "sol05:09F52B"
  },
  {
@@ -3662,7 +3662,7 @@
    "sol05:09F628"
   ],
   "jp": "穢れた世界樹の実を集めていたのは",
-  "en": "Lord Priest, were you the one",
+  "en": "Were you collecting the tainted",
   "dup": "sol05:09F628"
  },
  {
@@ -3673,7 +3673,7 @@
    "sol05:09F64C"
   ],
   "jp": "神官様だったのですか？\\E",
-  "en": "collecting the tainted World Tree fruit?\\E",
+  "en": "World Tree fruit, Lord Priest?\\E",
   "dup": "sol05:09F628"
  },
  {
@@ -7297,7 +7297,7 @@
    "sol05:0A40C7"
   ],
   "jp": "皆さんの未来に、世界樹の加護があらんことを…",
-  "en": "May the World Tree watch over the future",
+  "en": "May the World Tree watch over you all",
   "dup": "sol05:0A40C7"
  },
  {
@@ -7308,7 +7308,7 @@
    "sol05:0A40F7"
   ],
   "jp": "私が………\\E",
-  "en": "of each of you... And I.........\\E",
+  "en": "in the days to come... And I.........\\E",
   "dup": "sol05:0A40C7"
  },
  {
@@ -7404,7 +7404,7 @@
    "sol05:0A5820"
   ],
   "jp": "%S世界樹の転生が終われば…",
-  "en": "%SOnce the rebirth is done"
+  "en": "%SOnce the World Tree's..."
  },
  {
   "id": "sol05:0A42B6",
@@ -7561,7 +7561,7 @@
    "sol05:0A4532"
   ],
   "jp": "%S儀式なんて関係ないわ！",
-  "en": "%SWho cares about ceremony!"
+  "en": "%SWho needs the ceremony?"
  },
  {
   "id": "sol05:0A4568",
@@ -7639,7 +7639,7 @@
    "sol05:0A467A"
   ],
   "jp": "儀式なんて関係ないわ！",
-  "en": "Who cares about the ceremony! Come away with",
+  "en": "Who needs the ceremony? Come away with us,",
   "dup": "sol05:0A467A"
  },
  {
@@ -7650,7 +7650,7 @@
    "sol05:0A4694"
   ],
   "jp": "私たちと一緒に、どこか遠くへ逃げよう！\\E",
-  "en": "us, Folia! Let's run, somewhere far, far away!\\E",
+  "en": "Folia! Let's run somewhere far, far away!\\E",
   "dup": "sol05:0A467A"
  },
  {
@@ -7784,7 +7784,7 @@
    "sol05:0A5394"
   ],
   "jp": "%S儀式なんて関係ありません！",
-  "en": "%SThe ceremony is nothing!"
+  "en": "%SNever mind the ceremony!"
  },
  {
   "id": "sol05:0A4A18",
@@ -7857,7 +7857,7 @@
    "sol05:0A4B48"
   ],
   "jp": "儀式なんて関係ありません！",
-  "en": "The ceremony is nothing! Please, come with us!",
+  "en": "Never mind the ceremony! Please, come with us!",
   "dup": "sol05:0A4B48"
  },
  {
@@ -7868,7 +7868,7 @@
    "sol05:0A4B66"
   ],
   "jp": "ボクたちと一緒に、どこか遠くへ逃げましょう！\\E",
-  "en": "Let's run away, somewhere far from here!\\E",
+  "en": "Let's run away somewhere far from here!\\E",
   "dup": "sol05:0A4B48"
  },
  {
@@ -7900,7 +7900,7 @@
    "sol05:0A536C"
   ],
   "jp": "%Sフォリア様！　死ぬときは一緒です！",
-  "en": "%SFolia-sama, we die too!"
+  "en": "%SFolia-sama! If you die..."
  },
  {
   "id": "sol05:0A4C9C",
@@ -7930,7 +7930,7 @@
    "sol05:0A4D06"
   ],
   "jp": "世界樹の転生が終われば、",
-  "en": "I was sure that once the World Tree's rebirth",
+  "en": "Once the World Tree's rebirth was done,",
   "dup": "sol05:0A4D06"
  },
  {
@@ -7941,7 +7941,7 @@
    "sol05:0A4D22"
   ],
   "jp": "フォリア様は使命から解放されるとばかり…",
-  "en": "was done, you would be free from your mission,",
+  "en": "your duty would end, Folia-sama.",
   "dup": "sol05:0A4D06"
  },
  {
@@ -7952,7 +7952,7 @@
    "sol05:0A4D4E"
   ],
   "jp": "神はなんと残酷なのだ…！\\E",
-  "en": "Folia-sama... How cruel the gods are...!\\E",
+  "en": "I was certain... How cruel the gods are!\\E",
   "dup": "sol05:0A4D06"
  },
  {
@@ -7964,7 +7964,7 @@
    "sol05:0A54B2"
   ],
   "jp": "フォリア様！　死ぬときは一緒です！\\E",
-  "en": "Folia-sama, we die too!\nIf it must be, then together!\\E"
+  "en": "Folia-sama! If you die, we shall die with you!\\E"
  },
  {
   "id": "sol05:0A4DB8",
@@ -7974,7 +7974,7 @@
    "sol05:0A4DB8"
   ],
   "jp": "儀式なんて関係ありません！",
-  "en": "The ceremony is nothing! Come with us,",
+  "en": "Never mind the ceremony! Come with us,",
   "dup": "sol05:0A4DB8"
  },
  {
@@ -8091,7 +8091,7 @@
    "sol05:0A50FC"
   ],
   "jp": "%Sフォリア様！　死ぬときは一緒よ！",
-  "en": "%SFolia-sama, I'd die too!"
+  "en": "%SFolia-sama! If you die..."
  },
  {
   "id": "sol05:0A51BA",
@@ -8134,7 +8134,7 @@
    "sol05:0A5248"
   ],
   "jp": "フォリア様！　死ぬときは一緒よ！\\E",
-  "en": "Folia-sama, I'd die too!\nIf you die, we die together!\\E"
+  "en": "Folia-sama! If you die, I'm going with you!\\E"
  },
  {
   "id": "sol05:0A5280",
@@ -8206,7 +8206,7 @@
    "sol05:0A543C"
   ],
   "jp": "世界樹の転生が終われば、",
-  "en": "I was so sure that once the World Tree's",
+  "en": "Once the World Tree's rebirth was done,",
   "dup": "sol05:0A543C"
  },
  {
@@ -8217,7 +8217,7 @@
    "sol05:0A5458"
   ],
   "jp": "フォリア様は使命から解放されるものとばかり…",
-  "en": "rebirth was done, you would be free from your",
+  "en": "I was so sure you'd be free of your duties,",
   "dup": "sol05:0A543C"
  },
  {
@@ -8228,7 +8228,7 @@
    "sol05:0A5488"
   ],
   "jp": "あんまりですよ…！\\E",
-  "en": "mission, Folia-sama... This is too much...!\\E",
+  "en": "Folia-sama... This is too much...!\\E",
   "dup": "sol05:0A543C"
  },
  {
@@ -8239,7 +8239,7 @@
    "sol05:0A54EC"
   ],
   "jp": "儀式なんて関係ありません！",
-  "en": "The ceremony is nothing! You ought to run",
+  "en": "Never mind the ceremony! You ought to run",
   "dup": "sol05:0A54EC"
  },
  {
@@ -8261,7 +8261,7 @@
    "sol05:0A569E"
   ],
   "jp": "世界樹の転生が終われば、",
-  "en": "I took it for granted that the World Tree's",
+  "en": "Once the World Tree's rebirth was over,",
   "dup": "sol05:0A569E"
  },
  {
@@ -8272,7 +8272,7 @@
    "sol05:0A56BA"
   ],
   "jp": "フォリアは使命から解放されるものとばかり…",
-  "en": "rebirth would free Folia from her mission...",
+  "en": "your duty would end, Folia. I took it for",
   "dup": "sol05:0A569E"
  },
  {
@@ -8283,7 +8283,7 @@
    "sol05:0A56E8"
   ],
   "jp": "こんな無力感を味わったのは初めてだ…！\\E",
-  "en": "Never before have I felt so powerless...!\\E",
+  "en": "granted... I've never felt so helpless!\\E",
   "dup": "sol05:0A569E"
  },
  {
@@ -8760,7 +8760,7 @@
    "sol05:0A6379"
   ],
   "jp": "我らが世界樹と歩む先に、",
-  "en": "Where we walk on beside the World Tree,",
+  "en": "May a future full of hope await us",
   "dup": "sol05:0A6379"
  },
  {
@@ -8771,7 +8771,7 @@
    "sol05:0A6395"
   ],
   "jp": "希望の未来があらんことを…\\E",
-  "en": "may there be a future full of hope...\\E",
+  "en": "as we walk beside the World Tree...\\E",
   "dup": "sol05:0A6379"
  },
  {
@@ -9159,7 +9159,7 @@
    "sol05:0A7D4C"
   ],
   "jp": "%Sこの世界は私が守るわ！",
-  "en": "%SI'm protecting the world!"
+  "en": "%SI'll defend this world!"
  },
  {
   "id": "sol05:0A6EA1",
@@ -9169,7 +9169,7 @@
    "sol05:0A6EA1"
   ],
   "jp": "%S世界樹、世界樹ってうるさいわね！",
-  "en": "%SWorld Tree, World Tree!"
+  "en": "%S'World Tree' this..."
  },
  {
   "id": "sol05:0A6F1F",
@@ -9201,7 +9201,7 @@
    "sol05:0A6F69"
   ],
   "jp": "この世界は私が守るわ！",
-  "en": "I'm protecting the world!",
+  "en": "I'll defend this world!",
   "dup": "sol05:0A6F69"
  },
  {
@@ -9223,7 +9223,7 @@
    "sol05:0A6FC1"
   ],
   "jp": "世界樹、世界樹ってうるさいわね！",
-  "en": "World Tree, World Tree! You never",
+  "en": "'World Tree' this, 'World Tree' that!",
   "dup": "sol05:0A6FC1"
  },
  {
@@ -9234,7 +9234,7 @@
    "sol05:0A6FE5"
   ],
   "jp": "あんた、しつこいのよ！",
-  "en": "shut up about it! You just don't quit!",
+  "en": "You just won't shut up!",
   "dup": "sol05:0A6FC1"
  },
  {
@@ -9287,7 +9287,7 @@
    "sol05:0A70B6"
   ],
   "jp": "%S昔のあなたは世界を救おうとしていたんでしょう？",
-  "en": "%SYou once tried to save us"
+  "en": "%SYou tried to save the..."
  },
  {
   "id": "sol05:0A7108",
@@ -9351,7 +9351,7 @@
    "sol05:0A71F2"
   ],
   "jp": "昔のあなたは世界を救おうとしていたんでしょう？",
-  "en": "You once tried to save us, didn't you?",
+  "en": "You tried to save the world once, didn't you?",
   "dup": "sol05:0A71F2"
  },
  {
@@ -9362,7 +9362,7 @@
    "sol05:0A7224"
   ],
   "jp": "それがなぜこんなことになってしまったんです！",
-  "en": "To save the world! How did it ever",
+  "en": "How did it ever come to this!?",
   "dup": "sol05:0A71F2"
  },
  {
@@ -9373,7 +9373,7 @@
    "sol05:0A7254"
   ],
   "jp": "ボクがあなたに引導を渡します！\\E",
-  "en": "come to this!? I will put you to rest!\\E",
+  "en": "I will put you to rest!\\E",
   "dup": "sol05:0A71F2"
  },
  {
@@ -9511,7 +9511,7 @@
    "sol05:0A751A"
   ],
   "jp": "%Sそんなに世界樹を憎んで何になるってんだ！",
-  "en": "%SWhat's hating it get you!"
+  "en": "%SWhat do you get out of..."
  },
  {
   "id": "sol05:0A7566",
@@ -9575,7 +9575,7 @@
    "sol05:0A7634"
   ],
   "jp": "そんなに世界樹を憎んで何になるってんだ！",
-  "en": "What's hating the World Tree that much",
+  "en": "What do you get out of hating the World",
   "dup": "sol05:0A7634"
  },
  {
@@ -9586,7 +9586,7 @@
    "sol05:0A7660"
   ],
   "jp": "俺があんたに引導を渡してやるぜ！\\E",
-  "en": "gonna get you! I'll put you to rest myself!\\E",
+  "en": "Tree so much? I'll put you to rest myself!\\E",
   "dup": "sol05:0A7634"
  },
  {
@@ -9927,7 +9927,7 @@
    "sol05:0A7E2E"
   ],
   "jp": "この世界は私が守るわ！",
-  "en": "I'm protecting the world!",
+  "en": "I'll defend this world!",
   "dup": "sol05:0A7E2E"
  },
  {
@@ -9938,7 +9938,7 @@
    "sol05:0A7E48"
   ],
   "jp": "そして、私は英雄になるのよ！\\E",
-  "en": "And I'm going to become a hero!\\E",
+  "en": "And I shall become a hero!\\E",
   "dup": "sol05:0A7E2E"
  },
  {
@@ -10048,7 +10048,7 @@
    "sol05:0A7FF7"
   ],
   "jp": "何が世界樹だ！　何が精霊だ！",
-  "en": "World Tree, you say! Spirits, you say!",
+  "en": "Damn the World Tree! Damn the Spirit!",
   "dup": "sol05:0A7FF7"
  },
  {
@@ -10059,7 +10059,7 @@
    "sol05:0A8017"
   ],
   "jp": "何が神女だ！　何が勇者だ！",
-  "en": "Oracles, you say! Heroes, you say!",
+  "en": "Damn the oracles! Damn the heroes!",
   "dup": "sol05:0A7FF7"
  },
  {
@@ -10070,7 +10070,7 @@
    "sol05:0A8035"
   ],
   "jp": "全て灰にしてくれる！\\E",
-  "en": "I will turn it all to ash!\\E",
+  "en": "I'll burn it all to ash!\\E",
   "dup": "sol05:0A7FF7"
  },
  {
@@ -10103,7 +10103,7 @@
    "sol05:0A818D"
   ],
   "jp": "世界樹は滅ぶべき存在なのだ…！",
-  "en": "The World Tree was meant to perish...!",
+  "en": "The World Tree deserves to perish...!",
   "dup": "sol05:0A818D"
  },
  {
@@ -10303,7 +10303,7 @@
    "sol05:0A9AE7"
   ],
   "jp": "クッ…　ボクたちにはただ見ていることしか",
-  "en": "Ngh... Is that it?",
+  "en": "All we can do is watch...? Ngh...",
   "dup": "sol05:0A86F9"
  },
  {
@@ -10316,7 +10316,7 @@
    "sol05:0A9B13"
   ],
   "jp": "できないのか…\\E",
-  "en": "All we can do is watch...?\\E",
+  "en": "Is that really all we can do...?\\E",
   "dup": "sol05:0A86F9"
  },
  {
@@ -10466,7 +10466,7 @@
    "sol05:0A9D67"
   ],
   "jp": "クッ…　私たちにはただ見ていることしか",
-  "en": "Ngh... Is that it?",
+  "en": "All we can do is watch...? Ngh...",
   "dup": "sol05:0A8959"
  },
  {
@@ -10480,7 +10480,7 @@
    "sol05:0A9D91"
   ],
   "jp": "できないの…\\E",
-  "en": "All we can do is watch...?\\E",
+  "en": "Is that really all we can do...?\\E",
   "dup": "sol05:0A8959"
  },
  {
@@ -10513,7 +10513,7 @@
    "sol05:0A8A65"
   ],
   "jp": "%Sお願い、世界樹！",
-  "en": "%SI'm begging, World Tree!"
+  "en": "%SI beg you, World Tree!"
  },
  {
   "id": "sol05:0A8AA7",
@@ -10555,7 +10555,7 @@
    "sol05:0A8B6D"
   ],
   "jp": "お願い、世界樹！",
-  "en": "I'm begging, World Tree!",
+  "en": "I beg you, World Tree!",
   "dup": "sol05:0A8B6D"
  },
  {
@@ -10577,7 +10577,7 @@
    "sol05:0A8C07"
   ],
   "jp": "ああ…！　フォリア、死んじゃダメ！",
-  "en": "Ahh...! Folia, you can't die!",
+  "en": "Ahh! Folia, you can't die!",
   "dup": "sol05:0A8C07"
  },
  {
@@ -10588,7 +10588,7 @@
    "sol05:0A8C2D"
   ],
   "jp": "儀式なんて、もういいよ！\\E",
-  "en": "Who needs a ceremony anyway! Just quit it!\\E",
+  "en": "Who cares about the stupid ceremony anymore!\\E",
   "dup": "sol05:0A8C07"
  },
  {
@@ -10695,7 +10695,7 @@
    "sol05:0A8EAB"
   ],
   "jp": "ああ…！　フォリアさん、死なないでください！",
-  "en": "Ahh...! Please live, Folia-san! Please",
+  "en": "Please live, Folia-san!",
   "dup": "sol05:0A8EAB"
  },
  {
@@ -10706,7 +10706,7 @@
    "sol05:0A8EDB"
   ],
   "jp": "儀式なんて、もうやめましょう！\\E",
-  "en": "don't die! Let's just stop the ceremony!\\E",
+  "en": "Let's stop the ceremony, please!\\E",
   "dup": "sol05:0A8EAB"
  },
  {
@@ -10811,7 +10811,7 @@
    "sol05:0A90E5"
   ],
   "jp": "クッ…　我々にはただ見ていることしか",
-  "en": "Ngh... Is that so?",
+  "en": "All we can do is watch...? Ngh...",
   "dup": "sol05:0A90E5"
  },
  {
@@ -10822,7 +10822,7 @@
    "sol05:0A910D"
   ],
   "jp": "できないのか…\\E",
-  "en": "All we can do is watch...?\\E",
+  "en": "Are we truly so helpless...?\\E",
   "dup": "sol05:0A90E5"
  },
  {
@@ -10833,7 +10833,7 @@
    "sol05:0A9139"
   ],
   "jp": "ああ…！　フォリア様、死なないでください！",
-  "en": "Ahh...! Do not die, Folia-sama! They",
+  "en": "Do not die, Folia-sama!",
   "dup": "sol05:0A9139"
  },
  {
@@ -10844,7 +10844,7 @@
    "sol05:0A9167"
   ],
   "jp": "儀式など、もう中止すればいいのです！\\E",
-  "en": "should put a stop to this ceremony at once!\\E",
+  "en": "The ceremony must be halted at once!\\E",
   "dup": "sol05:0A9139"
  },
  {
@@ -10939,7 +10939,7 @@
    "sol05:0A9355"
   ],
   "jp": "クッ…　俺たちにはただ見ていることしか",
-  "en": "Ngh... Is that it?",
+  "en": "All we can do is watch...?",
   "dup": "sol05:0A9355"
  },
  {
@@ -10950,7 +10950,7 @@
    "sol05:0A937F"
   ],
   "jp": "できないのか…\\E",
-  "en": "All we can do is watch...?\\E",
+  "en": "Ngh... Is that it?\\E",
   "dup": "sol05:0A9355"
  },
  {
@@ -11183,7 +11183,7 @@
    "sol05:0A985F"
   ],
   "jp": "クッ…　私たちにはただ見ていることしか",
-  "en": "Ngh... Is there truly nothing",
+  "en": "All we can do is watch...? Ngh...",
   "dup": "sol05:0A985F"
  },
  {
@@ -11194,7 +11194,7 @@
    "sol05:0A9889"
   ],
   "jp": "できないのか…\\E",
-  "en": "we can do but watch...?\\E",
+  "en": "Is there truly nothing else?\\E",
   "dup": "sol05:0A985F"
  },
  {
@@ -14535,7 +14535,7 @@
    "sol05:0AE71B"
   ],
   "jp": "%S呆れた…　少しは自立したらどうなの？",
-  "en": "%SHonestly... Do grow up!"
+  "en": "%SHonestly... Can't you"
  },
  {
   "id": "sol05:0AE763",
@@ -14545,7 +14545,7 @@
    "sol05:0AE763"
   ],
   "jp": "ええ！　私もフォリアと一緒に行きたいわ！\\E",
-  "en": "Yes! I'd love to, Folia!\nI want to go with you, too!\\E"
+  "en": "Yes! I'd love to, Folia!\\E"
  },
  {
   "id": "sol05:0AE7A9",
@@ -14577,7 +14577,7 @@
    "sol05:0AE841"
   ],
   "jp": "呆れた…　少しは自立したらどうなの？",
-  "en": "Honestly... Do grow up! Can't you stand",
+  "en": "Honestly... Can't you stand on your",
   "dup": "sol05:0AE841"
  },
  {
@@ -14588,7 +14588,7 @@
    "sol05:0AE869"
   ],
   "jp": "連れて行ってあげるけど、",
-  "en": "on your own two feet? I'll take you along,",
+  "en": "own two feet? I'll take you along,",
   "dup": "sol05:0AE841"
  },
  {
@@ -14760,7 +14760,7 @@
    "sol05:0AEF31"
   ],
   "jp": "面倒くさい方向に考えるからな…",
-  "en": "his head, it always turns into a hassle...",
+  "en": "his head, he always assumes the worst...",
   "dup": "sol05:0AEF03"
  },
  {
@@ -14771,7 +14771,7 @@
    "sol05:0AEF53"
   ],
   "jp": "さっさと見つけて、早く帰ろう…\\K",
-  "en": "I'll find him quick, so we can go home...\\K",
+  "en": "I'd better find him so we can go home...\\K",
   "dup": "sol05:0AEF03"
  },
  {
@@ -15220,7 +15220,7 @@
    "sol05:0AFE03"
   ],
   "jp": "『無垢なる世界樹の実』が見つかったとか？",
-  "en": "You found the 'Pure World Tree Fruit'? Then",
+  "en": "You found the 'Pure World Tree Fruit'?",
   "dup": "sol05:0AFDEF"
  },
  {
@@ -15231,7 +15231,7 @@
    "sol05:0AFE2F"
   ],
   "jp": "こんな生活も、あと少しなんだな…！",
-  "en": "it's just a little longer living like this...!",
+  "en": "Then we won't have to live like this much",
   "dup": "sol05:0AFDEF"
  },
  {
@@ -15242,7 +15242,7 @@
    "sol05:0AFE55"
   ],
   "jp": "ああ、世界樹の加護、あらんことを…！\\E",
-  "en": "Ahh, may the World Tree protect us...!\\E",
+  "en": "longer! May the World Tree protect us...!\\E",
   "dup": "sol05:0AFDEF"
  },
  {
@@ -15922,7 +15922,7 @@
    "sol05:0B0D62"
   ],
   "jp": "イザという時、体力がなくて動けない…",
-  "en": "When it counts, you're out of strength and",
+  "en": "Too worn out to move when it counts?",
   "dup": "sol05:0B0D62"
  },
  {
@@ -15933,7 +15933,7 @@
    "sol05:0B0D8A"
   ],
   "jp": "そんなヘマをする前に！",
-  "en": "can't move... Before you pull a blunder like",
+  "en": "Don't make that mistake!",
   "dup": "sol05:0B0D62"
  },
  {
@@ -15944,7 +15944,7 @@
    "sol05:0B0DA4"
   ],
   "jp": "しっかり準備をしてくれ！　さあさあ！\\E",
-  "en": "that, get properly prepared! Come on, come on!\\E",
+  "en": "Stock up while you can! Come on, come on!\\E",
   "dup": "sol05:0B0D62"
  },
  {
@@ -16505,7 +16505,7 @@
    "sol05:0B1F5D"
   ],
   "jp": "これは、フォリア様でしたか…！",
-  "en": "Oh, it's you, Folia-sama...! Forgive me,",
+  "en": "Oh, it's you, Folia-sama...!",
   "dup": "sol05:0B1F4F"
  },
  {
@@ -16516,7 +16516,7 @@
    "sol05:0B1F7F"
   ],
   "jp": "失礼しました、どうぞお通りください！",
-  "en": "please go right in! I will go and tell",
+  "en": "Forgive me! Please go right in!",
   "dup": "sol05:0B1F4F"
  },
  {
@@ -16527,7 +16527,7 @@
    "sol05:0B1FA7"
   ],
   "jp": "私は皆様のお戻りを神官様へお伝えしてきます\\E",
-  "en": "the priest that you have all returned.\\E",
+  "en": "I'll tell the priest that you've all returned.\\E",
   "dup": "sol05:0B1F4F"
  },
  {
@@ -16659,7 +16659,7 @@
    "sol05:0B2213"
   ],
   "jp": "影ながら皆さんを応援してきましたが",
-  "en": "I've been cheering you on from the shadows,",
+  "en": "I've quietly been cheering you on,",
   "dup": "sol05:0B21FF"
  },
  {
@@ -16982,7 +16982,7 @@
    "sol05:0B282F"
   ],
   "jp": "%S私たちが火の神官をやっつけたの！",
-  "en": "%SWe took down that priest!"
+  "en": "%SWe took down that priest"
  },
  {
   "id": "sol05:0B2855",
@@ -17102,7 +17102,7 @@
    "sol05:0B2A4A"
   ],
   "jp": "%S私たちが火の神官をやっつけたのよ！",
-  "en": "%SWe crushed that priest!"
+  "en": "%SWe crushed that priest"
  },
  {
   "id": "sol05:0B2A72",
@@ -17231,7 +17231,7 @@
    "sol05:0B2C87"
   ],
   "jp": "%Sボクたちが火の神官様をやっつけたんです！",
-  "en": "%SWe defeated the priest!"
+  "en": "%SWe defeated the priest"
  },
  {
   "id": "sol05:0B2CB5",
@@ -17401,7 +17401,7 @@
    "sol05:0B2F3C"
   ],
   "jp": "火の神官様は『無垢なる世界樹の実』を欲し",
-  "en": "The priest assailed us.",
+  "en": "The priest assailed us. He sought to claim",
   "dup": "sol05:0B2F3C"
  },
  {
@@ -17412,7 +17412,7 @@
    "sol05:0B2F68"
   ],
   "jp": "我々に攻撃を仕掛けてきました\\E",
-  "en": "The priest of fire desired the 'Pure\nWorld Tree Fruit' for himself.\\E",
+  "en": "the 'Pure World Tree Fruit' for himself.\\E",
   "dup": "sol05:0B2F3C"
  },
  {
@@ -17586,7 +17586,7 @@
    "sol05:0B3249"
   ],
   "jp": "火の神官に後悔させてやったのさ\\E",
-  "en": "regrets he ever picked a fight with us.\\E",
+  "en": "sure regretted picking a fight with us.\\E",
   "dup": "sol05:0B3221"
  },
  {
@@ -17629,7 +17629,7 @@
    "sol05:0B333E"
   ],
   "jp": "%S私たちが火の神官をやっつけたんだぁ！",
-  "en": "%SWe beat the priest, yay!"
+  "en": "%SWe beat the fire priest!"
  },
  {
   "id": "sol05:0B3368",
@@ -17704,7 +17704,7 @@
    "sol05:0B3476"
   ],
   "jp": "私たちが火の神官をやっつけたんだぁ！",
-  "en": "We beat the priest, yay!",
+  "en": "We beat the fire priest!",
   "dup": "sol05:0B3476"
  },
  {
@@ -17715,7 +17715,7 @@
    "sol05:0B349E"
   ],
   "jp": "もう、楽勝よ～！\\E",
-  "en": "The fire one! It was super easyyy!\\E",
+  "en": "Yay! It was super easyyy!\\E",
   "dup": "sol05:0B3476"
  },
  {
@@ -17929,7 +17929,7 @@
    "sol05:0B386A"
   ],
   "jp": "火の神官は我々から『無垢なる世界樹の実』を",
-  "en": "The priest meant to steal the 'Pure",
+  "en": "The priest meant to steal the 'Pure World",
   "dup": "sol05:0B386A"
  },
  {
@@ -17940,7 +17940,7 @@
    "sol05:0B3898"
   ],
   "jp": "強奪しようと襲いかかってきたんだ\\E",
-  "en": "World Tree Fruit' from us. The fire\npriest attacked us to take it by force.\\E",
+  "en": "Tree Fruit' from us. Hence his attack.\\E",
   "dup": "sol05:0B386A"
  },
  {
@@ -18040,7 +18040,7 @@
    "sol05:0B3C8E"
   ],
   "jp": "火の神官様が世界樹の実を奪おうと",
-  "en": "The fire priest attacked us to take the World",
+  "en": "The fire priest attacked us for",
   "dup": "sol05:0B3A8C"
  },
  {
@@ -18052,7 +18052,7 @@
    "sol05:0B3CB2"
   ],
   "jp": "私たちを襲ってきたのです　そしておそらく、",
-  "en": "Tree fruit. And most likely, someone who",
+  "en": "the World Tree fruit. Most likely,",
   "dup": "sol05:0B3A8C"
  },
  {
@@ -18064,7 +18064,7 @@
    "sol05:0B3CE0"
   ],
   "jp": "神官様に協力していた人間が口封じのために…\\E",
-  "en": "had been helping him wanted him silenced...\\E",
+  "en": "his accomplice did it to silence him...\\E",
   "dup": "sol05:0B3A8C"
  },
  {
@@ -18119,7 +18119,7 @@
    "sol05:0B3BCA"
   ],
   "jp": "奪おうと私たちを襲ってきたのです",
-  "en": "us to take the World Tree fruit. Most likely,",
+  "en": "us for the World Tree fruit. I think",
   "dup": "sol05:0B3B9E"
  },
  {
@@ -18130,7 +18130,7 @@
    "sol05:0B3BEE"
   ],
   "jp": "おそらく、協力者が口封じのために神官様を…\\E",
-  "en": "his accomplice wanted him silenced...\\E",
+  "en": "his accomplice did it to silence him...\\E",
   "dup": "sol05:0B3B9E"
  },
  {
@@ -18936,7 +18936,7 @@
    "sol05:0B4956"
   ],
   "jp": "前からステキな女性だと思っていたが、",
-  "en": "You always were lovely, Lady Oracle,",
+  "en": "You always were lovely,",
   "dup": "sol05:0B4956"
  },
  {
@@ -18947,7 +18947,7 @@
    "sol05:0B497E"
   ],
   "jp": "神女様、あんた最高だな\\E",
-  "en": "but now I know it. You're the best there is.\\E",
+  "en": "Lady Oracle, but you've really\noutdone yourself. You're the best!\\E",
   "dup": "sol05:0B4956"
  },
  {
@@ -19608,7 +19608,7 @@
    "sol05:0B5499"
   ],
   "jp": "って言うのに、戦争だなんて……！",
-  "en": "again, and now there's a war......!",
+  "en": "again, and now there's talk of war......!",
   "dup": "sol05:0B5467"
  },
  {
@@ -19619,7 +19619,7 @@
    "sol05:0B54BD"
   ],
   "jp": "誰か、この子を助けて！\\E",
-  "en": "Somebody, please save this child!\\E",
+  "en": "Somebody, please save my little girl!\\E",
   "dup": "sol05:0B5467"
  },
  {
@@ -19684,7 +19684,7 @@
    "sol05:0B55A6"
   ],
   "jp": "……、…い……や……",
-  "en": "......, ...N......no......",
+  "en": "......N......no......",
   "dup": "sol05:0B5592"
  },
  {
@@ -19749,7 +19749,7 @@
    "sol05:0B5673"
   ],
   "jp": "人は愚かです…",
-  "en": "People are foolish... They must learn",
+  "en": "People are foolish... Unless they",
   "dup": "sol05:0B5661"
  },
  {
@@ -19760,7 +19760,7 @@
    "sol05:0B5685"
   ],
   "jp": "本当に何が大切なのか、ちゃんと見極めなければ",
-  "en": "to see what truly matters, for the road",
+  "en": "learn to see what truly matters,",
   "dup": "sol05:0B5661"
  },
  {
@@ -19771,7 +19771,7 @@
    "sol05:0B56B5"
   ],
   "jp": "自らが向かうのも、破滅への道だというのに…\\E",
-  "en": "they are on leads only to ruin...\\E",
+  "en": "they'll bring about their own ruin...\\E",
   "dup": "sol05:0B5661"
  },
  {
@@ -20385,7 +20385,7 @@
    "sol05:0B5FC8"
   ],
   "jp": "先日、火の兵士たちがやってきました…",
-  "en": "The other day, soldiers of fire came here...",
+  "en": "Soldiers from the Land of Fire came",
   "dup": "sol05:0B5FB8"
  },
  {
@@ -20396,7 +20396,7 @@
    "sol05:0B5FF0"
   ],
   "jp": "我ら一般人に被害はありませんでしたが……",
-  "en": "None of us common folk were harmed, but......",
+  "en": "here recently... None of us were hurt,",
   "dup": "sol05:0B5FB8"
  },
  {
@@ -20407,7 +20407,7 @@
    "sol05:0B601C"
   ],
   "jp": "い、一体何が起こっているというのです！？\\E",
-  "en": "Wh-what in the world is going on!?\\E",
+  "en": "but...... Wh-what's going on!?\\E",
   "dup": "sol05:0B5FB8"
  },
  {
@@ -20550,7 +20550,7 @@
    "sol05:0B6201"
   ],
   "jp": "だからボクの恋も応援してね！",
-  "en": "So you gotta cheer for my love, too!",
+  "en": "So you gotta root for me and my crush, too!",
   "dup": "sol05:0B6201"
  },
  {
@@ -20561,7 +20561,7 @@
    "sol05:0B6221"
   ],
   "jp": "あの花壇の前にいる女の子…",
-  "en": "That girl in front of the flower bed...",
+  "en": "That girl by the flower bed...",
   "dup": "sol05:0B6201"
  },
  {
@@ -20989,7 +20989,7 @@
    "sol05:0B6B5E"
   ],
   "jp": "……ま、まあ、俺様がいれば",
-  "en": "......W-well, as long as I'm around,",
+  "en": "......W-well, with me around,",
   "dup": "sol05:0B6B5E"
  },
  {
@@ -21176,7 +21176,7 @@
    "sol05:0B6D90"
   ],
   "jp": "ったく、あのうっかり者",
-  "en": "Honestly, that sloppy fool!",
+  "en": "Geez, that scatterbrain!",
   "dup": "sol05:0B6D90"
  },
  {
@@ -21187,7 +21187,7 @@
    "sol05:0B6DAA"
   ],
   "jp": "どこをほっつきあるいんてるんだか！\\E",
-  "en": "Where on earth is he wandering around!?\\E",
+  "en": "Where the heck did he wander off to!?\\E",
   "dup": "sol05:0B6D90"
  },
  {
@@ -21549,7 +21549,7 @@
    "sol05:0B77CA"
   ],
   "jp": "%L03000001泊　120 SOLです、",
-  "en": "%L0300000One night is 120 SOL. I raised",
+  "en": "%L0300000It's 120 SOL a night. I had",
   "dup": "sol05:0B77CA"
  },
  {
@@ -21560,7 +21560,7 @@
    "sol05:0B77E9"
   ],
   "jp": "最近値上げしたのよ、ごめんね",
-  "en": "the price a little while ago, sorry.",
+  "en": "to raise the price recently. Sorry!",
   "dup": "sol05:0B77CA"
  },
  {
@@ -21956,7 +21956,7 @@
    "sol05:0B801C"
   ],
   "jp": "%PN02！　巫女様の護衛だなんて",
-  "en": "%PN02! Guardin' the priestess, eh? You've",
+  "en": "%PN02! Guardin' the priestess, eh?",
   "dup": "sol05:0B800A"
  },
  {
@@ -21967,7 +21967,7 @@
    "sol05:0B803D"
   ],
   "jp": "本当に出世したなあ！　だが、もう旅も終わりか…",
-  "en": "really moved up in the world! But the trip's",
+  "en": "You've really moved up! Journey's nearly",
   "dup": "sol05:0B800A"
  },
  {
@@ -21978,7 +21978,7 @@
    "sol05:0B806F"
   ],
   "jp": "全部終わったら、ゆっくり飲みにきてくれよ！\\E",
-  "en": "almost over... Come drink your fill after!\\E",
+  "en": "over... Come unwind over a drink afterward!\\E",
   "dup": "sol05:0B800A"
  },
  {
@@ -22066,7 +22066,7 @@
    "sol05:0B818E"
   ],
   "jp": "ああ、この間ガリアリアが攻めてきて",
-  "en": "Ahh, Galiaria attacked us the other day,",
+  "en": "Galiaria attacked us the other day,",
   "dup": "sol05:0B817C"
  },
  {
@@ -22077,7 +22077,7 @@
    "sol05:0B81B4"
   ],
   "jp": "またマスターが落ち込んじゃったわ…",
-  "en": "and now the master's all down again...",
+  "en": "and now the boss is all down again...",
   "dup": "sol05:0B817C"
  },
  {
@@ -22198,7 +22198,7 @@
    "sol05:0B832B"
   ],
   "jp": "あなたたち、世界樹の転生がすんだら",
-  "en": "When the World Tree's rebirth is over,",
+  "en": "Once the World Tree's rebirth is over,",
   "dup": "sol05:0B8319"
  },
  {
@@ -22209,7 +22209,7 @@
    "sol05:0B8351"
   ],
   "jp": "おごってあげるわ！　私のスペシャルメニュー！",
-  "en": "it's on me! My special menu!",
+  "en": "I'll treat you all to my specials!",
   "dup": "sol05:0B8319"
  },
  {
@@ -22220,7 +22220,7 @@
    "sol05:0B8381"
   ],
   "jp": "世界樹の実をよろしくね\\E",
-  "en": "Take good care of that World Tree fruit.\\E",
+  "en": "Take good care of that World Tree fruit!\\E",
   "dup": "sol05:0B8319"
  },
  {
@@ -22242,7 +22242,7 @@
    "sol05:0B83B5"
   ],
   "jp": "マスター、ずいぶん元気になったみたい",
-  "en": "The master seems to have cheered up a lot.",
+  "en": "The boss seems to have cheered up a lot.",
   "dup": "sol05:0B83A3"
  },
  {
@@ -22264,7 +22264,7 @@
    "sol05:0B842A"
   ],
   "jp": "ワシの命も…　あとわずかじゃの…",
-  "en": "My life... ain't got long left in it...",
+  "en": "This old man's days are numbered,",
   "dup": "sol05:0B842A"
  },
  {
@@ -22275,7 +22275,7 @@
    "sol05:0B844E"
   ],
   "jp": "戦争が起こって、生き残れる自信など",
-  "en": "If war breaks out, I've not the least",
+  "en": "I'm afraid... If war breaks out,",
   "dup": "sol05:0B842A"
  },
  {
@@ -22286,7 +22286,7 @@
    "sol05:0B8474"
   ],
   "jp": "これっぽっちもないわい\\E",
-  "en": "bit of confidence I'd survive.\\E",
+  "en": "I haven't the slightest hope of surviving.\\E",
   "dup": "sol05:0B842A"
  },
  {
@@ -22385,7 +22385,7 @@
    "sol05:0B8629"
   ],
   "jp": "ガリアリアの兵は完全に撤退したらしい！",
-  "en": "Word is Galiaria's soldiers have pulled",
+  "en": "Word is Galiaria's troops have all pulled out!",
   "dup": "sol05:0B8629"
  },
  {
@@ -22396,7 +22396,7 @@
    "sol05:0B8653"
   ],
   "jp": "情報がまわったとたん、いきなり",
-  "en": "out for good! Soon as the news got around,",
+  "en": "Soon as the news got around,",
   "dup": "sol05:0B8629"
  },
  {
@@ -22616,7 +22616,7 @@
    "sol05:0B8B6B"
   ],
   "jp": "冒険者の塔あらわる！",
-  "en": "The Adventure Tower has appeared!",
+  "en": "The Adventure Tower has appeared! Another sign",
   "dup": "sol05:0B8B61"
  },
  {
@@ -22627,7 +22627,7 @@
    "sol05:0B8B83"
   ],
   "jp": "これも世界樹の異変か！\\E",
-  "en": "Is this the World Tree's doing, too!?\\E",
+  "en": "that something's wrong with the World Tree!?\\E",
   "dup": "sol05:0B8B61"
  },
  {
@@ -22726,7 +22726,7 @@
    "sol05:0B8DCC"
   ],
   "jp": "今までの世界樹は、しゃなりさん！",
-  "en": "The World Tree we've had till now is",
+  "en": "I called the old World Tree Willowy-san!",
   "dup": "sol05:0B8DCC"
  },
  {
@@ -22737,7 +22737,7 @@
    "sol05:0B8DF0"
   ],
   "jp": "しっかり立ってるけど、しなっとしてて",
-  "en": "Miss Willowy! 'Cause it stands up tall,",
+  "en": "It stood up tall but bent so",
   "dup": "sol05:0B8DCC"
  },
  {
@@ -22748,7 +22748,7 @@
    "sol05:0B8E18"
   ],
   "jp": "キレイだったからさ～！\\K",
-  "en": "but it's kinda bendy, and it's so pretty!\\K",
+  "en": "gracefully, and it was sooo pretty!\\K",
   "dup": "sol05:0B8DCC"
  },
  {
@@ -22813,7 +22813,7 @@
    "sol05:0B8F19"
   ],
   "jp": "状況は傾いていくばかり……\\E",
-  "en": "keep tilting from bad to worse......\\E",
+  "en": "keep going from bad to worse......\\E",
   "dup": "sol05:0B8F01"
  },
  {
@@ -23164,7 +23164,7 @@
    "sol05:0B94B8"
   ],
   "jp": "やっぱり英雄の名前は伊達じゃありませんね！\\E",
-  "en": "You really do live up to the name of hero!\\E",
+  "en": "You really do live up to your title!\\E",
   "dup": "sol05:0B9476"
  },
  {
@@ -23582,7 +23582,7 @@
    "sol05:0B9A6D"
   ],
   "jp": "えっ…　英雄様……",
-  "en": "Oh... Great hero...... I am moved",
+  "en": "Oh... Great hero...... Why, to have",
   "dup": "sol05:0B9A5B"
  },
  {
@@ -23593,7 +23593,7 @@
    "sol05:0B9A83"
   ],
   "jp": "ワシは心から感動しております",
-  "en": "to the bottom of my heart, to have someone",
+  "en": "someone as magnificent as you before me...",
   "dup": "sol05:0B9A5B"
  },
  {
@@ -23604,7 +23604,7 @@
    "sol05:0B9AA3"
   ],
   "jp": "あなたのような偉大な方が目の前にいること…！\\K",
-  "en": "as magnificent as you before my very eyes...!\\K",
+  "en": "It moves this old man deeply!\\K",
   "dup": "sol05:0B9A5B"
  },
  {
@@ -23768,7 +23768,7 @@
    "sol05:0B9CB5"
   ],
   "jp": "…う～ん、やはりダリアディルの方が",
-  "en": "...Hmm, or would Dahliadil be the better",
+  "en": "...Hmm, would Dahliadil be better,",
   "dup": "sol05:0B9CB5"
  },
  {
@@ -23779,7 +23779,7 @@
    "sol05:0B9CDB"
   ],
   "jp": "いいですかのう……　いやいや",
-  "en": "place, eh......? No, no, in that case,",
+  "en": "eh......? No, no, why not",
   "dup": "sol05:0B9CB5"
  },
  {
@@ -23790,7 +23790,7 @@
    "sol05:0B9CFB"
   ],
   "jp": "ならばいっそ、両方に作って…！\\E",
-  "en": "why not build them in both...!\\E",
+  "en": "put up one in each place...!\\E",
   "dup": "sol05:0B9CB5"
  },
  {
@@ -24846,7 +24846,7 @@
    "sol05:0BAC3C"
   ],
   "jp": "巫女様、本当にお疲れ様です",
-  "en": "Priestess, you must be very tired indeed.",
+  "en": "Priestess, thank you for all your hard work.",
   "dup": "sol05:0BAC2E"
  },
  {
@@ -24857,7 +24857,7 @@
    "sol05:0BAC5A"
   ],
   "jp": "まだ、儀式の途中なのでしょう？",
-  "en": "You are still in the middle of the rite,",
+  "en": "The rite is still underway, isn't it?",
   "dup": "sol05:0BAC2E"
  },
  {
@@ -24868,7 +24868,7 @@
    "sol05:0BAC7C"
   ],
   "jp": "さあ、気をつけていってください\\E",
-  "en": "are you not? Do be careful on your way.\\E",
+  "en": "Do take care on your way.\\E",
   "dup": "sol05:0BAC2E"
  },
  {
@@ -25499,7 +25499,7 @@
    "sol05:0BBF2B"
   ],
   "jp": "%S協力ってどういうこと？",
-  "en": "%SHelp us? What's THAT mean"
+  "en": "%SHelp? What's THAT mean?"
  },
  {
   "id": "sol05:0BBF47",
@@ -25539,7 +25539,7 @@
    "sol05:0BBFED"
   ],
   "jp": "協力ってどういうこと？",
-  "en": "Help us? What's THAT mean?",
+  "en": "Help? What's THAT mean?",
   "dup": "sol05:0BBFED"
  },
  {
@@ -25773,7 +25773,7 @@
    "sol05:0BC3E2"
   ],
   "jp": "%S我々に手段を選んでいるひまはない",
-  "en": "%SWe cannot be choosy now."
+  "en": "%SNo time for scruples!"
  },
  {
   "id": "sol05:0BC426",
@@ -25837,7 +25837,7 @@
    "sol05:0BC4FA"
   ],
   "jp": "我々に手段を選んでいるひまはない",
-  "en": "We cannot be choosy now. There is no time.",
+  "en": "No time for scruples! All of you,",
   "dup": "sol05:0BC4FA"
  },
  {
@@ -25848,7 +25848,7 @@
    "sol05:0BC51E"
   ],
   "jp": "全員、火の巫女様をとらえよ！",
-  "en": "All of you, seize the priestess of fire!",
+  "en": "seize the priestess of fire!",
   "dup": "sol05:0BC4FA"
  },
  {
@@ -25859,7 +25859,7 @@
    "sol05:0BC53E"
   ],
   "jp": "人質作戦を決行する！\\E",
-  "en": "We shall carry out a hostage operation!\\E",
+  "en": "We shall take her hostage!\\E",
   "dup": "sol05:0BC4FA"
  },
  {
@@ -26027,7 +26027,7 @@
    "sol05:0BC7F4"
   ],
   "jp": "%Sみんなぁ！　多少手荒でもいいから",
-  "en": "%SEveryone! Be a bit rough"
+  "en": "%SA little rough is okay!"
  },
  {
   "id": "sol05:0BC838",
@@ -26091,7 +26091,7 @@
    "sol05:0BC922"
   ],
   "jp": "みんなぁ！　多少手荒でもいいから",
-  "en": "Everyone! Be a bit rough if you have to,",
+  "en": "A little rough is okay!",
   "dup": "sol05:0BC922"
  },
  {
@@ -26102,7 +26102,7 @@
    "sol05:0BC946"
   ],
   "jp": "%PN09様をつかまえて～！！",
-  "en": "just catch %PN09-sama!! We'll take",
+  "en": "Everyone, caaatch %PN09-sama!!",
   "dup": "sol05:0BC922"
  },
  {
@@ -26113,7 +26113,7 @@
    "sol05:0BC963"
   ],
   "jp": "人質にして中へ入れてもらいましょ～！\\E",
-  "en": "her hostage and get them to let us iiin!\\E",
+  "en": "Let's take her hostage so they'll let us iiin!\\E",
   "dup": "sol05:0BC922"
  },
  {
@@ -26262,7 +26262,7 @@
    "sol05:0BCC05"
   ],
   "jp": "%Sなぜボクたちに協力する？",
-  "en": "%SWhy, exactly, help us?"
+  "en": "%SWhy help us, pray tell?"
  },
  {
   "id": "sol05:0BCC23",
@@ -26302,7 +26302,7 @@
    "sol05:0BCCA9"
   ],
   "jp": "なぜボクたちに協力する？\\E",
-  "en": "Why, exactly, help us?\\E"
+  "en": "Why help us, pray tell?\\E"
  },
  {
   "id": "sol05:0BCCDF",
@@ -27084,7 +27084,7 @@
    "sol05:0BD9D6"
   ],
   "jp": "頼む！　その服、俺にも着させてくれ！\\E",
-  "en": "Please! Let me wear it!\nI wanna try that outfit on, too!\\E"
+  "en": "Please! Let me wear it!\\E"
  },
  {
   "id": "sol05:0BDA64",
@@ -27262,7 +27262,7 @@
    "sol05:0BDD54"
   ],
   "jp": "ねぇ、お願い",
-  "en": "Hey, pretty please,",
+  "en": "Hey, pretty please...",
   "dup": "sol05:0BDD54"
  },
  {
@@ -27273,7 +27273,7 @@
    "sol05:0BDD64"
   ],
   "jp": "その服、私にも着させてよ！\\E",
-  "en": "let me wear that outfit, too!\\E",
+  "en": "Let me wear that outfit, too!\\E",
   "dup": "sol05:0BDD54"
  },
  {
@@ -27741,7 +27741,7 @@
    "sol05:0BE53F"
   ],
   "jp": "%Sフォリア様は何を着ても似合う",
-  "en": "%SFolia-sama, how well you"
+  "en": "%SFolia-sama, you look fine"
  },
  {
   "id": "sol05:0BE561",
@@ -27834,7 +27834,7 @@
    "sol05:0BE6BE"
   ],
   "jp": "フォリア様は何を着ても似合う",
-  "en": "Folia-sama, how well you wear",
+  "en": "Folia-sama, you look fine in",
   "dup": "sol05:0BE6BE"
  },
  {
@@ -27845,7 +27845,7 @@
    "sol05:0BE6DE"
   ],
   "jp": "うらやましいものだ…\\E",
-  "en": "anything at all. I do envy you...\\E",
+  "en": "anything. I do envy you...\\E",
   "dup": "sol05:0BE6BE"
  },
  {
@@ -28166,7 +28166,7 @@
    "sol05:0BEBC3"
   ],
   "jp": "君の美しさに俺は負けたんだ…",
-  "en": "Your beauty has beaten me...",
+  "en": "I'm no match for your beauty...",
   "dup": "sol05:0BEBAB"
  },
  {
@@ -28282,7 +28282,7 @@
    "sol05:0BEDC4"
   ],
   "jp": "%S突然魔物が出ました～",
-  "en": "%SEeek, a sudden monster!"
+  "en": "%SA monster popped uuup!"
  },
  {
   "id": "sol05:0BEDDE",
@@ -28400,7 +28400,7 @@
    "sol05:0BEFB9"
   ],
   "jp": "突然魔物が出ました～",
-  "en": "Eeek, a sudden monster!",
+  "en": "A monster popped uuup!",
   "dup": "sol05:0BEFB9"
  },
  {
@@ -28454,7 +28454,7 @@
    "sol05:0BF097"
   ],
   "jp": "%Sほほう、これは見物料をとりたいほど",
-  "en": "%SOho! Worth an admission"
+  "en": "%SOho! I could charge"
  },
  {
   "id": "sol05:0BF0BF",
@@ -28536,7 +28536,7 @@
    "sol05:0BF23E"
   ],
   "jp": "ほほう、これは見物料をとりたいほど",
-  "en": "Oho! Worth an admission fee, that is!",
+  "en": "Oho! I could charge admission just to see",
   "dup": "sol05:0BF23E"
  },
  {
@@ -28547,7 +28547,7 @@
    "sol05:0BF264"
   ],
   "jp": "似合っておりますな\\E",
-  "en": "It suits you splendidly.\\E",
+  "en": "you in that! It suits you splendidly.\\E",
   "dup": "sol05:0BF23E"
  },
  {
@@ -28782,7 +28782,7 @@
    "sol05:0BF6B4"
   ],
   "jp": "ふむ、これはボクの見立てた事実だが",
-  "en": "Hm. In my expert opinion, which is to say,",
+  "en": "Hm. In my expert opinion, which you may",
   "dup": "sol05:0BF6B4"
  },
  {
@@ -28793,7 +28793,7 @@
    "sol05:0BF6DA"
   ],
   "jp": "%PN09の方が似合っているな…\\E",
-  "en": "in fact, it suits %PN09 better...\\E",
+  "en": "take as fact, it suits %PN09 better...\\E",
   "dup": "sol05:0BF6B4"
  },
  {
@@ -28881,7 +28881,7 @@
    "sol05:0BF817"
   ],
   "jp": "興味がわいてきたぞ…",
-  "en": "How intriguing... That outfit.",
+  "en": "How intriguing... Go on, then.",
   "dup": "sol05:0BF817"
  },
  {
@@ -28892,7 +28892,7 @@
    "sol05:0BF82F"
   ],
   "jp": "その服、ボクに着せてみたまえ！\\E",
-  "en": "Kindly let me try it on!\\E",
+  "en": "Dress me in that outfit!\\E",
   "dup": "sol05:0BF817"
  },
  {
@@ -30157,7 +30157,7 @@
    "sol05:0C100D"
   ],
   "jp": "ずっと祈りを捧げていたせいか",
-  "en": "Perhaps it's because I've been praying all",
+  "en": "Must be all that praying I've been doing.",
   "dup": "sol05:0C100D"
  },
  {
@@ -30168,7 +30168,7 @@
    "sol05:0C102D"
   ],
   "jp": "最近調子が良いのですじゃ！\\K",
-  "en": "this time, but I've been feeling well lately!\\K",
+  "en": "This old man's been feeling quite spry lately!\\K",
   "dup": "sol05:0C100D"
  },
  {
@@ -36379,7 +36379,7 @@
    "sol05:0C9CF0"
   ],
   "jp": "%Sフォリア様に穢れは似合いません…",
-  "en": "%SNo taint for Folia-sama!"
+  "en": "%SFolia-sama, stay pure..."
  },
  {
   "id": "sol05:0C9D2C",
@@ -36433,7 +36433,7 @@
    "sol05:0C9DD4"
   ],
   "jp": "フォリア様に穢れは似合いません…",
-  "en": "Taint ill becomes you... Folia-sama, I pray",
+  "en": "Folia-sama, stay pure...",
   "dup": "sol05:0C9DD4"
  },
  {
@@ -36444,7 +36444,7 @@
    "sol05:0C9DF8"
   ],
   "jp": "ずっと、穢れを知らない身でいてください\\E",
-  "en": "that you remain a stranger to it always.\\E",
+  "en": "Taint ill becomes you. I pray that\nyou remain a stranger to it always.\\E",
   "dup": "sol05:0C9DD4"
  },
  {
@@ -36465,7 +36465,7 @@
    "sol05:0C9E8C"
   ],
   "jp": "%S勝手ですが、フォリア様には",
-  "en": "%SSelfishly, Folia-sama..."
+  "en": "%SIf I may, Folia-sama..."
  },
  {
   "id": "sol05:0C9EC2",
@@ -36530,7 +36530,7 @@
    "sol05:0C9F84"
   ],
   "jp": "勝手ですが、フォリア様には",
-  "en": "If I may be selfish... Folia-sama, I should",
+  "en": "If I may, Folia-sama... Selfish as it is,",
   "dup": "sol05:0C9F84"
  },
  {
@@ -36541,7 +36541,7 @@
    "sol05:0C9FA2"
   ],
   "jp": "穢れないままでいて欲しいですね…\\E",
-  "en": "very much like you to remain untainted.\\E",
+  "en": "I should like you to remain untainted.\\E",
   "dup": "sol05:0C9F84"
  },
  {
@@ -37318,7 +37318,7 @@
    "sol05:0CC243"
   ],
   "jp": "…世界樹の実を守れ！",
-  "en": "...Protect the World",
+  "en": "...Protect the fruit!",
   "dup": "sol05:0CAC73"
  },
  {
@@ -37331,7 +37331,7 @@
    "sol05:0CC25B"
   ],
   "jp": "%PN11！\\E",
-  "en": "Tree fruit! %PN11!\\E",
+  "en": "%PN11!\\E",
   "dup": "sol05:0CAC73"
  },
  {
@@ -37440,7 +37440,7 @@
    "sol05:0CB1D5"
   ],
   "jp": "…世界樹の実を守って！",
-  "en": "...Keep the World Tree",
+  "en": "...Keep the fruit safe!",
   "dup": "sol05:0CAF1C"
  },
  {
@@ -37452,7 +37452,7 @@
    "sol05:0CB1EF"
   ],
   "jp": "%PN11！\\E",
-  "en": "fruit safe! %PN11!\\E",
+  "en": "%PN11!\\E",
   "dup": "sol05:0CAF1C"
  },
  {
@@ -37658,7 +37658,7 @@
    "sol05:0CBF84"
   ],
   "jp": "…世界樹の実を守ってください！",
-  "en": "Please protect the World",
+  "en": "Please protect the fruit!",
   "dup": "sol05:0CB4B0"
  },
  {
@@ -37670,7 +37670,7 @@
    "sol05:0CBFA6"
   ],
   "jp": "%PN11！\\E",
-  "en": "Tree fruit! %PN11!\\E",
+  "en": "%PN11!\\E",
   "dup": "sol05:0CB4B0"
  },
  {
@@ -37787,7 +37787,7 @@
    "sol05:0CB781"
   ],
   "jp": "…世界樹の実を守るのだ！",
-  "en": "...Defend the World",
+  "en": "...Defend the fruit!",
   "dup": "sol05:0CB781"
  },
  {
@@ -37798,7 +37798,7 @@
    "sol05:0CB79D"
   ],
   "jp": "%PN11！\\E",
-  "en": "Tree fruit! %PN11!\\E",
+  "en": "%PN11!\\E",
   "dup": "sol05:0CB781"
  },
  {
@@ -37967,7 +37967,7 @@
    "sol05:0CBCC9"
   ],
   "jp": "…世界樹の実を守って！！",
-  "en": "...Protect the World",
+  "en": "...Protect the fruit!!",
   "dup": "sol05:0CBCC9"
  },
  {
@@ -37978,7 +37978,7 @@
    "sol05:0CBCE5"
   ],
   "jp": "%PN11！\\E",
-  "en": "Tree fruit!! %PN11!\\E",
+  "en": "%PN11!\\E",
   "dup": "sol05:0CBCC9"
  },
  {
@@ -38205,7 +38205,7 @@
    "sol05:0CC514"
   ],
   "jp": "…世界樹の実を守りなさい！",
-  "en": "...Protect that World",
+  "en": "...Protect that fruit!",
   "dup": "sol05:0CC514"
  },
  {
@@ -38216,7 +38216,7 @@
    "sol05:0CC532"
   ],
   "jp": "%PN11！\\E",
-  "en": "Tree fruit! %PN11!\\E",
+  "en": "%PN11!\\E",
   "dup": "sol05:0CC514"
  },
  {
@@ -38614,7 +38614,7 @@
    "sol05:0CD25C"
   ],
   "jp": "み、みんな…　ボクを…！\\E",
-  "en": "Please... me...!\\E",
+  "en": "Stop... me...!\\E",
   "dup": "sol05:0CD246"
  },
  {
@@ -38711,7 +38711,7 @@
    "sol05:0CD637"
   ],
   "jp": "これではもう…！\\E",
-  "en": "At this rate...!\\E",
+  "en": "Now it's too late...!\\E",
   "dup": "sol05:0CD629"
  },
  {
@@ -38783,7 +38783,7 @@
    "sol05:0CDBA5"
   ],
   "jp": "君の強さ、確かに受け取りました…",
-  "en": "Your strength... we've received it, truly...",
+  "en": "You've given us your strength...",
   "dup": "sol05:0CD763"
  },
  {
@@ -39107,7 +39107,7 @@
    "sol05:0CE01C"
   ],
   "jp": "%Sいつまで泣いているんだ！",
-  "en": "%SHow long will you cry!?"
+  "en": "%SGonna cry all day!?"
  },
  {
   "id": "sol05:0CE0D8",
@@ -39183,7 +39183,7 @@
    "sol05:0CE1C5"
   ],
   "jp": "いつまで泣いているんだ！",
-  "en": "How long will you cry!?",
+  "en": "Gonna cry all day!?",
   "dup": "sol05:0CE1C5"
  },
  {
@@ -40277,7 +40277,7 @@
    "sol05:0CF592"
   ],
   "jp": "フッ、まさかボクに",
-  "en": "To think there would come to be",
+  "en": "To think there'd be a name",
   "dup": "sol05:0CF585"
  },
  {
@@ -40288,7 +40288,7 @@
    "sol05:0CF5A8"
   ],
   "jp": "忘れられない名前ができるとはね……\\E",
-  "en": "a name even I cannot forget...\\E",
+  "en": "even I could never forget...\\E",
   "dup": "sol05:0CF585"
  },
  {
@@ -40538,7 +40538,7 @@
    "sol05:0CF9BD"
   ],
   "jp": "私もです…",
-  "en": "Nor will I... I will never",
+  "en": "I feel the same way...",
   "dup": "sol05:0CF9BD"
  },
  {
@@ -40549,7 +40549,7 @@
    "sol05:0CF9CB"
   ],
   "jp": "世界のために命を投げ出した小さな英雄のことを",
-  "en": "forget the little hero who",
+  "en": "I will never forget the little hero",
   "dup": "sol05:0CF9BD"
  },
  {
@@ -40560,7 +40560,7 @@
    "sol05:0CF9FB"
   ],
   "jp": "決して忘れません…\\E",
-  "en": "gave his life for the world...\\E",
+  "en": "who gave his life for the world...\\E",
   "dup": "sol05:0CF9BD"
  },
  {
@@ -40837,7 +40837,7 @@
    "sol05:0D0EB5"
   ],
   "jp": "%Sそれより",
-  "en": "%SThat aside, my money..."
+  "en": "%SThat aside..."
  },
  {
   "id": "sol05:0CFE48",
@@ -40913,7 +40913,7 @@
    "sol05:0CFF28"
   ],
   "jp": "それより",
-  "en": "That aside, my money...",
+  "en": "That aside... Pay back",
   "dup": "sol05:0CFF28"
  },
  {
@@ -40924,7 +40924,7 @@
    "sol05:0CFF34"
   ],
   "jp": "前に貸した金を返してくれよ！\\E",
-  "en": "Pay back what I lent you already!\\E",
+  "en": "the money I lent you already!\\E",
   "dup": "sol05:0CFF28"
  },
  {
@@ -40936,7 +40936,7 @@
    "sol05:0D0E69"
   ],
   "jp": "%Sここは…　どこ…？",
-  "en": "%SWhere is... this...?"
+  "en": "%SWhere are we...?"
  },
  {
   "id": "sol05:0CFFBF",
@@ -40956,7 +40956,7 @@
    "sol05:0CFFD9"
   ],
   "jp": "%Sそれよりも",
-  "en": "%SBut what about my money?"
+  "en": "%SAnyway..."
  },
  {
   "id": "sol05:0D0001",
@@ -40966,7 +40966,7 @@
    "sol05:0D0001"
   ],
   "jp": "ここは…　どこ…？",
-  "en": "Where is... this...?",
+  "en": "Where are we...?",
   "dup": "sol05:0D0001"
  },
  {
@@ -41032,7 +41032,7 @@
    "sol05:0D00D1"
   ],
   "jp": "それよりも",
-  "en": "But what about my money?",
+  "en": "Anyway... I'd really like you",
   "dup": "sol05:0D00D1"
  },
  {
@@ -41043,7 +41043,7 @@
    "sol05:0D00DF"
   ],
   "jp": "貸したお金を返してほしいんだけど\\E",
-  "en": "I'd really like back what I lent you.\\E",
+  "en": "to pay back the money I lent you.\\E",
   "dup": "sol05:0D00D1"
  },
  {
@@ -41075,7 +41075,7 @@
    "sol05:0D0CC6"
   ],
   "jp": "%Sそんなことより",
-  "en": "%SMore to the point, pay up"
+  "en": "%SMore to the point..."
  },
  {
   "id": "sol05:0D01BA",
@@ -41151,7 +41151,7 @@
    "sol05:0D0292"
   ],
   "jp": "そんなことより",
-  "en": "More to the point, pay up! Give back",
+  "en": "More to the point... How about paying back",
   "dup": "sol05:0D0292"
  },
  {
@@ -41162,7 +41162,7 @@
    "sol05:0D02A4"
   ],
   "jp": "貸したお金、今のうちに返してくれる？\\E",
-  "en": "the money I lent you, while you still can!\\E",
+  "en": "the money I lent you while you still can?\\E",
   "dup": "sol05:0D0292"
  },
  {
@@ -41204,7 +41204,7 @@
    "sol05:0D0363"
   ],
   "jp": "%Sそんな余裕があるなら",
-  "en": "%SThen please pay me back!"
+  "en": "%SIf you can do all that..."
  },
  {
   "id": "sol05:0D0395",
@@ -41280,7 +41280,7 @@
    "sol05:0D0481"
   ],
   "jp": "そんな余裕があるなら",
-  "en": "Then please pay me back!",
+  "en": "If you can do all that... could you",
   "dup": "sol05:0D0481"
  },
  {
@@ -41291,7 +41291,7 @@
    "sol05:0D0499"
   ],
   "jp": "貸したお金を返してくださいよ\\E",
-  "en": "If you have energy to spare for this,\nyou can return the money I lent you.\\E",
+  "en": "please pay back the money I lent you?\\E",
   "dup": "sol05:0D0481"
  },
  {
@@ -41391,7 +41391,7 @@
    "sol05:0D065C"
   ],
   "jp": "それより",
-  "en": "That aside, my money...",
+  "en": "That aside... I would have",
   "dup": "sol05:0D065C"
  },
  {
@@ -41402,7 +41402,7 @@
    "sol05:0D0668"
   ],
   "jp": "私から借用した金について",
-  "en": "I would have you repay what",
+  "en": "you repay the money you",
   "dup": "sol05:0D065C"
  },
  {
@@ -41413,7 +41413,7 @@
    "sol05:0D0684"
   ],
   "jp": "早く返してほしいものだな\\E",
-  "en": "you borrowed from me, and soon.\\E",
+  "en": "borrowed from me, and soon.\\E",
   "dup": "sol05:0D065C"
  },
  {
@@ -41434,7 +41434,7 @@
    "sol05:0D0729"
   ],
   "jp": "%Sそれは別として",
-  "en": "%SThat aside, about my cash"
+  "en": "%SSetting that aside..."
  },
  {
   "id": "sol05:0D0755",
@@ -41476,7 +41476,7 @@
    "sol05:0D07D5"
   ],
   "jp": "水の神殿へ戻してくれ",
-  "en": "Back to the Water Temple. I'd like",
+  "en": "Back to the Water Temple. I'd like one more",
   "dup": "sol05:0D07D5"
  },
  {
@@ -41487,7 +41487,7 @@
    "sol05:0D07ED"
   ],
   "jp": "もう一度、水の神女様の顔が見たい\\E",
-  "en": "one more look at that oracle's face.\\E",
+  "en": "look at the water oracle's lovely face.\\E",
   "dup": "sol05:0D07D5"
  },
  {
@@ -41498,7 +41498,7 @@
    "sol05:0D0825"
   ],
   "jp": "それは別として",
-  "en": "That aside, about my cash...",
+  "en": "Setting that aside...",
   "dup": "sol05:0D0825"
  },
  {
@@ -41561,7 +41561,7 @@
    "sol05:0D0902"
   ],
   "jp": "%Sそれより～",
-  "en": "%SBut what about my moneyyy"
+  "en": "%SBut anywayyy..."
  },
  {
   "id": "sol05:0D092A",
@@ -41637,7 +41637,7 @@
    "sol05:0D09F8"
   ],
   "jp": "それより～",
-  "en": "But what about my moneyyy?",
+  "en": "But anywayyy... I lent you",
   "dup": "sol05:0D09F8"
  },
  {
@@ -41648,7 +41648,7 @@
    "sol05:0D0A06"
   ],
   "jp": "前に、お金貸したよねぇ？",
-  "en": "I lent you some before, didn't I?",
+  "en": "some money before, didn't I?",
   "dup": "sol05:0D09F8"
  },
  {
@@ -41659,7 +41659,7 @@
    "sol05:0D0A22"
   ],
   "jp": "か・え・し・て・よ～！！\\E",
-  "en": "G-i-v-e i-t b-a-c-k!!\\E",
+  "en": "Give. It. Baaack!!\\E",
   "dup": "sol05:0D09F8"
  },
  {
@@ -41799,7 +41799,7 @@
    "sol05:0D0D0A"
   ],
   "jp": "いや、すでに予想はしているが",
-  "en": "No, I have already worked it out,",
+  "en": "I already have a theory, of course,",
   "dup": "sol05:0D0CF2"
  },
  {
@@ -41810,7 +41810,7 @@
    "sol05:0D0D2A"
   ],
   "jp": "念のために聞いておこう\\E",
-  "en": "but I shall ask, just to be sure.\\E",
+  "en": "but I shall ask just to be sure.\\E",
   "dup": "sol05:0D0CF2"
  },
  {
@@ -41876,7 +41876,7 @@
    "sol05:0D0DF0"
   ],
   "jp": "そんなことより",
-  "en": "More to the point, pay up.",
+  "en": "More to the point...",
   "dup": "sol05:0D0DF0"
  },
  {
@@ -41887,7 +41887,7 @@
    "sol05:0D0E02"
   ],
   "jp": "君はボクに借金がある",
-  "en": "You are in my debt.",
+  "en": "You owe me money.",
   "dup": "sol05:0D0DF0"
  },
  {
@@ -41898,7 +41898,7 @@
    "sol05:0D0E1A"
   ],
   "jp": "すぐに返してくれ\\E",
-  "en": "Repay me immediately.\\E",
+  "en": "I expect immediate repayment.\\E",
   "dup": "sol05:0D0DF0"
  },
  {
@@ -41919,7 +41919,7 @@
    "sol05:0D0EDB"
   ],
   "jp": "ここは…　どこ…？",
-  "en": "Where is... this...?",
+  "en": "Where are we...? The priests",
   "dup": "sol05:0D0EDB"
  },
  {
@@ -41930,7 +41930,7 @@
    "sol05:0D0EF1"
   ],
   "jp": "神官さまたちもいないし…！\\E",
-  "en": "The priests aren't here, either...!\\E",
+  "en": "aren't here, either...!\\E",
   "dup": "sol05:0D0EDB"
  },
  {
@@ -41985,7 +41985,7 @@
    "sol05:0D0FBB"
   ],
   "jp": "それより",
-  "en": "That aside, my money... When are you",
+  "en": "That aside... When are you going",
   "dup": "sol05:0D0FBB"
  },
  {
@@ -41996,7 +41996,7 @@
    "sol05:0D0FC7"
   ],
   "jp": "貸したお金、いつ返してくれるの？",
-  "en": "going to pay back what I lent you?",
+  "en": "to pay back the money I lent you?",
   "dup": "sol05:0D0FBB"
  },
  {
@@ -42368,7 +42368,7 @@
    "sol05:0D1723"
   ],
   "jp": "樹の神官様、それに神女様まで…！",
-  "en": "The priest of the Tree, and even",
+  "en": "Lord Priest of the Tree! And even you,",
   "dup": "sol05:0D1723"
  },
  {
@@ -42379,7 +42379,7 @@
    "sol05:0D1747"
   ],
   "jp": "どうしてここに…？\\E",
-  "en": "the oracle...! What brings you here...?\\E",
+  "en": "Lady Oracle...! What brings you here...?\\E",
   "dup": "sol05:0D1723"
  },
  {
@@ -42863,7 +42863,7 @@
    "sol05:0D1F5C"
   ],
   "jp": "世界樹の実を見つけたのは私たちよ！",
-  "en": "We found that fruit! The World Tree fruit is",
+  "en": "We found that fruit! You can't just",
   "dup": "sol05:0D1F5C"
  },
  {
@@ -42874,7 +42874,7 @@
    "sol05:0D1F82"
   ],
   "jp": "勝手に話をすすめないでよ！\\E",
-  "en": "our find! Don't go moving ahead without us!\\E",
+  "en": "decide what to do with the World\nTree fruit without asking us!\\E",
   "dup": "sol05:0D1F5C"
  },
  {
@@ -43120,7 +43120,7 @@
    "sol05:0D231A"
   ],
   "jp": "%S新しい世界樹が生まれるんですね",
-  "en": "%SA new World Tree is born"
+  "en": "%SA new World Tree's coming"
  },
  {
   "id": "sol05:0D233E",
@@ -43140,7 +43140,7 @@
    "sol05:0D2368"
   ],
   "jp": "%S水の神官様のおっしゃることに",
-  "en": "%SThe Lord Priest is right"
+  "en": "%SThe water priest is right"
  },
  {
   "id": "sol05:0D23AA",
@@ -43205,7 +43205,7 @@
    "sol05:0D2484"
   ],
   "jp": "新しい世界樹が生まれるんですね",
-  "en": "A new World Tree is born at last, then.",
+  "en": "A new World Tree's coming, then? I feel like",
   "dup": "sol05:0D2484"
  },
  {
@@ -43216,7 +43216,7 @@
    "sol05:0D24A6"
   ],
   "jp": "肩の荷がおりた気分です…\\E",
-  "en": "I feel like a weight's been\nlifted off my shoulders...\\E",
+  "en": "a weight's been lifted off my shoulders...\\E",
   "dup": "sol05:0D2484"
  },
  {
@@ -43260,7 +43260,7 @@
    "sol05:0D2564"
   ],
   "jp": "水の神官様のおっしゃることに",
-  "en": "The Lord Priest is right, without",
+  "en": "The water priest is right, without",
   "dup": "sol05:0D2564"
  },
  {
@@ -43496,7 +43496,7 @@
    "sol05:0D2910"
   ],
   "jp": "%Sついに世界樹が転生するんだな",
-  "en": "%SThe Tree's finally reborn"
+  "en": "%SThe World Tree's finally"
  },
  {
   "id": "sol05:0D2932",
@@ -43709,7 +43709,7 @@
    "sol05:0D2C4E"
   ],
   "jp": "%S私、水の神女様が一番",
-  "en": "%SThe oracle's the best!"
+  "en": "%SI adore the water oracle!"
  },
  {
   "id": "sol05:0D2C88",
@@ -43829,7 +43829,7 @@
    "sol05:0D2E12"
   ],
   "jp": "私、水の神女様が一番",
-  "en": "The oracle's the best! The water one!",
+  "en": "I adore the water oracle! I've always",
   "dup": "sol05:0D2E12"
  },
  {
@@ -43840,7 +43840,7 @@
    "sol05:0D2E2A"
   ],
   "jp": "素敵だと思ってたんですよね～",
-  "en": "I always thought she was the loveliest",
+  "en": "thought she was the loveliest of aaall!",
   "dup": "sol05:0D2E12"
  },
  {
@@ -43851,7 +43851,7 @@
    "sol05:0D2E4A"
   ],
   "jp": "お側においてください～！\\E",
-  "en": "of aaall! Pleeease let me stay by her side!\\E",
+  "en": "Pleeease let me stay by her side!\\E",
   "dup": "sol05:0D2E12"
  },
  {
@@ -43989,7 +43989,7 @@
    "sol05:0D30A8"
   ],
   "jp": "世界樹の実を見つけたのは私たちです",
-  "en": "That fruit was our find. The World Tree",
+  "en": "That fruit was our find. Cutting us out",
   "dup": "sol05:0D30A8"
  },
  {
@@ -44000,7 +44000,7 @@
    "sol05:0D30CE"
   ],
   "jp": "勝手に話を進めるなんて",
-  "en": "fruit, I mean. To go ahead without us",
+  "en": "of the deal with the World Tree fruit",
   "dup": "sol05:0D30A8"
  },
  {
@@ -44011,7 +44011,7 @@
    "sol05:0D30E8"
   ],
   "jp": "商売を横取りするようなものですぞ！\\E",
-  "en": "is like snatching away a man's business!\\E",
+  "en": "is like stealing a man's business!\\E",
   "dup": "sol05:0D30A8"
  },
  {
@@ -44085,7 +44085,7 @@
    "sol05:0D3220"
   ],
   "jp": "%Sこれだから愚か者は…",
-  "en": "%SThis is why fools..."
+  "en": "%STypical of fools..."
  },
  {
   "id": "sol05:0D323A",
@@ -44095,7 +44095,7 @@
    "sol05:0D323A"
   ],
   "jp": "%Sボクのこの天才的な頭脳を",
-  "en": "%SThis genius brain of mine"
+  "en": "%SMy brilliant intellect"
  },
  {
   "id": "sol05:0D3278",
@@ -44193,7 +44193,7 @@
    "sol05:0D33BC"
   ],
   "jp": "これだから愚か者は…",
-  "en": "This is why fools... It was we who",
+  "en": "Typical of fools... It was we who found",
   "dup": "sol05:0D33BC"
  },
  {
@@ -44204,7 +44204,7 @@
    "sol05:0D33D4"
   ],
   "jp": "ボクたちが世界樹の実を見つけたのだ",
-  "en": "found the World Tree fruit. We have no",
+  "en": "the World Tree fruit. We have no intention",
   "dup": "sol05:0D33BC"
  },
  {
@@ -44215,7 +44215,7 @@
    "sol05:0D33FA"
   ],
   "jp": "君たちの勝手な話に付き合うつもりはない\\E",
-  "en": "intention of indulging your little fancies.\\E",
+  "en": "of indulging your little fancies.\\E",
   "dup": "sol05:0D33BC"
  },
  {
@@ -44226,7 +44226,7 @@
    "sol05:0D343E"
   ],
   "jp": "ボクのこの天才的な頭脳を",
-  "en": "This genius brain of mine could be",
+  "en": "My brilliant intellect could be",
   "dup": "sol05:0D343E"
  },
  {
@@ -44237,7 +44237,7 @@
    "sol05:0D345A"
   ],
   "jp": "新たな月の神女のために",
-  "en": "put to use for the new Moon oracle,",
+  "en": "of service to the new Moon oracle.",
   "dup": "sol05:0D343E"
  },
  {
@@ -44248,7 +44248,7 @@
    "sol05:0D3474"
   ],
   "jp": "使ってやってもいいが、どうだ？\\E",
-  "en": "if you like. What do you say?\\E",
+  "en": "Shall I grant her that honor?\\E",
   "dup": "sol05:0D343E"
  },
  {
@@ -44299,7 +44299,7 @@
    "sol05:0D3556"
   ],
   "jp": "%S私、実は火の巫女よりも",
-  "en": "%SHonestly, water's better."
+  "en": "%SI'd rather serve water"
  },
  {
   "id": "sol05:0D3592",
@@ -44408,7 +44408,7 @@
    "sol05:0D3720"
   ],
   "jp": "私、実は火の巫女よりも",
-  "en": "Honestly, water's better. I always wanted",
+  "en": "I'd rather serve water than fire, actually.",
   "dup": "sol05:0D3720"
  },
  {
@@ -44419,7 +44419,7 @@
    "sol05:0D373A"
   ],
   "jp": "水の巫女になりたかったのよねぇ",
-  "en": "to be a priestess of water, not fire.",
+  "en": "I've always wanted to be a water priestess.",
   "dup": "sol05:0D3720"
  },
  {
@@ -44430,7 +44430,7 @@
    "sol05:0D375C"
   ],
   "jp": "ねえ神官様、私じゃダメ？\\E",
-  "en": "Say, Lord Priest, wouldn't I do?\\E",
+  "en": "Well, Lord Priest, wouldn't I do?\\E",
   "dup": "sol05:0D3720"
  },
  {
@@ -44474,7 +44474,7 @@
    "sol05:0D381E"
   ],
   "jp": "『月光の宝玉』とは月の神女としての証！",
-  "en": "The 'Moonlight Orb' is the proof of a Moon",
+  "en": "The 'Moonlight Orb' is the mark of the Moon",
   "dup": "sol05:0D381E"
  },
  {
@@ -44485,7 +44485,7 @@
    "sol05:0D3848"
   ],
   "jp": "水の神女様に送ってきたということは",
-  "en": "oracle! Sending it to our water oracle means",
+  "en": "oracle! They sent it to our water oracle,",
   "dup": "sol05:0D381E"
  },
  {
@@ -44496,7 +44496,7 @@
    "sol05:0D386E"
   ],
   "jp": "次の月の神女として認めたことになります！\\E",
-  "en": "they recognize her as the next Moon oracle!\\E",
+  "en": "so they accept her as the next!\\E",
   "dup": "sol05:0D381E"
  },
  {
@@ -44540,7 +44540,7 @@
    "sol05:0D3924"
   ],
   "jp": "心配しなくてもいいですよ",
-  "en": "You needn't worry. After our water",
+  "en": "Have no fear. Once our water oracle",
   "dup": "sol05:0D3924"
  },
  {
@@ -44551,7 +44551,7 @@
    "sol05:0D3940"
   ],
   "jp": "水の神女様が世界樹を転生させた後、",
-  "en": "oracle has seen the World Tree reborn,",
+  "en": "brings about the World Tree's rebirth,",
   "dup": "sol05:0D3924"
  },
  {
@@ -44562,7 +44562,7 @@
    "sol05:0D3966"
   ],
   "jp": "たっぷりと褒美を取らせましょう\\E",
-  "en": "I will see that you are richly rewarded.\\E",
+  "en": "I'll see that you're richly rewarded.\\E",
   "dup": "sol05:0D3924"
  },
  {
@@ -45512,7 +45512,7 @@
    "sol05:0D4872"
   ],
   "jp": "あやしい人が入ってきました",
-  "en": "A suspicious person has come in.",
+  "en": "I shall pay a handsome bounty",
   "dup": "sol05:0D4866"
  },
  {
@@ -45523,7 +45523,7 @@
    "sol05:0D4890"
   ],
   "jp": "捕まえた方には賞金を出しましょう\\E",
-  "en": "I shall pay a bounty to whoever catches him.\\E",
+  "en": "to whoever catches him.\\E",
   "dup": "sol05:0D4866"
  },
  {
@@ -45662,7 +45662,7 @@
    "sol05:0D4AB0"
   ],
   "jp": "%S神殿兵、侵入者よ",
-  "en": "%SGuards, an intruder!"
+  "en": "%STemple guards! Intruder!"
  },
  {
   "id": "sol05:0D4AE2",
@@ -45716,7 +45716,7 @@
    "sol05:0D4B8A"
   ],
   "jp": "神殿兵、侵入者よ",
-  "en": "Guards, an intruder!",
+  "en": "Temple guards!",
   "dup": "sol05:0D4B8A"
  },
  {
@@ -45727,7 +45727,7 @@
    "sol05:0D4B9E"
   ],
   "jp": "捕まえなさい！\\E",
-  "en": "Temple guards, seize him!\\E",
+  "en": "Intruder! Seize him!\\E",
   "dup": "sol05:0D4B8A"
  },
  {
@@ -47423,7 +47423,7 @@
    "sol05:0D6578"
   ],
   "jp": "%S悪いのはこのグラハムよ",
-  "en": "%SIt's this Graham's fault."
+  "en": "%SGraham here is to blame."
  },
  {
   "id": "sol05:0D65B2",
@@ -47433,7 +47433,7 @@
    "sol05:0D65B2"
   ],
   "jp": "水の神官って、人の話も聞けないの？",
-  "en": "Can't you even listen, water priest?",
+  "en": "Can't you even listen? Water priest or",
   "dup": "sol05:0D65B2"
  },
  {
@@ -47444,7 +47444,7 @@
    "sol05:0D65D8"
   ],
   "jp": "儀式をやったら全部おしまいになるって",
-  "en": "We were just told that the ceremony",
+  "en": "not, you were just told the ceremony",
   "dup": "sol05:0D65B2"
  },
  {
@@ -47532,7 +47532,7 @@
    "sol05:0D6712"
   ],
   "jp": "悪いのはこのグラハムよ",
-  "en": "It's this Graham's fault. He barges in",
+  "en": "Graham here is to blame. He barges in",
   "dup": "sol05:0D6712"
  },
  {
@@ -47554,7 +47554,7 @@
    "sol05:0D6754"
   ],
   "jp": "あやしいったらないわ！\\E",
-  "en": "What could be more suspicious!\\E",
+  "en": "What could be more suspicious!?\\E",
   "dup": "sol05:0D6712"
  },
  {
@@ -47708,7 +47708,7 @@
    "sol05:0D69AE"
   ],
   "jp": "あくまで未来の月の神官たる私の邪魔を",
-  "en": "So you still intend to stand in the way",
+  "en": "So you still intend to defy me,",
   "dup": "sol05:0D69AE"
  },
  {
@@ -47719,7 +47719,7 @@
    "sol05:0D69D6"
   ],
   "jp": "するつもりですね…\\E",
-  "en": "of me, the future priest of the moon...\\E",
+  "en": "the future priest of the moon...\\E",
   "dup": "sol05:0D69AE"
  },
  {
@@ -47846,7 +47846,7 @@
    "sol05:0D6C82"
   ],
   "jp": "じゃ、邪魔はさせん！",
-  "en": "I-I won't let you interfere! In the name...",
+  "en": "I-I won't let you interfere! I swear it...",
   "dup": "sol05:0D6C82"
  },
  {
@@ -47857,7 +47857,7 @@
    "sol05:0D6C9A"
   ],
   "jp": "月の神官の…　名に…　かけて…\\E",
-  "en": "of the priest... of the moon...\\E",
+  "en": "on my honor... as priest of the moon...\\E",
   "dup": "sol05:0D6C82"
  },
  {
@@ -47923,7 +47923,7 @@
    "sol05:0D6E5F"
   ],
   "jp": "月の神殿から『月光の宝玉』が届いたとき",
-  "en": "When the Moon Temple sent the 'Moonlight Orb',",
+  "en": "When the 'Moonlight Orb' came from",
   "dup": "sol05:0D6E33"
  },
  {
@@ -47934,7 +47934,7 @@
    "sol05:0D6E89"
   ],
   "jp": "その夢が叶うと思ったのです…\\E",
-  "en": "I thought that dream had come true...\\E",
+  "en": "the Moon Temple, I thought I'd succeed...\\E",
   "dup": "sol05:0D6E33"
  },
  {
@@ -48063,7 +48063,7 @@
    "sol05:0D70AE"
   ],
   "jp": "%Sそうとは限らないぜ",
-  "en": "%SThat's not for sure."
+  "en": "%SMaybe, maybe not."
  },
  {
   "id": "sol05:0D70C6",
@@ -48105,7 +48105,7 @@
    "sol05:0D7150"
   ],
   "jp": "そうとは限らないぜ",
-  "en": "That's not for sure. There could",
+  "en": "Maybe, maybe not. There could",
   "dup": "sol05:0D7150"
  },
  {
@@ -48740,7 +48740,7 @@
    "sol05:0D7ACA"
   ],
   "jp": "%S相手が誰だろうと、やっつけちゃおう！",
-  "en": "%SWhoever it is, beat 'em!"
+  "en": "%SLet's get whoever it is!"
  },
  {
   "id": "sol05:0D7B10",
@@ -48816,7 +48816,7 @@
    "sol05:0D7C12"
   ],
   "jp": "相手が誰だろうと、やっつけちゃおう！",
-  "en": "Whoever it is, beat 'em!",
+  "en": "Let's get whoever it is!",
   "dup": "sol05:0D7C12"
  },
  {
@@ -48827,7 +48827,7 @@
    "sol05:0D7C3A"
   ],
   "jp": "それが、フォリア様を守るためなんだから！\\E",
-  "en": "It's all to protect Folia-sama!\\E",
+  "en": "We've gotta protect Folia-sama!\\E",
   "dup": "sol05:0D7C12"
  },
  {
@@ -49812,7 +49812,7 @@
    "sol05:0D8DEB"
   ],
   "jp": "や、約束だったな…",
-  "en": "W-we had a promise... Once I'd atoned,",
+  "en": "I-I promised you, didn't I...? Once I'd",
   "dup": "sol05:0D8DEB"
  },
  {
@@ -49823,7 +49823,7 @@
    "sol05:0D8E01"
   ],
   "jp": "俺の償いが終わった時、命を委ねると…\\E",
-  "en": "I'd put my life in your hands...\\E",
+  "en": "atoned, I'd put my life in your hands...\\E",
   "dup": "sol05:0D8DEB"
  },
  {
@@ -49895,7 +49895,7 @@
    "sol05:0D8F08"
   ],
   "jp": "何があったにしろ、あんたが兄妹の両親を",
-  "en": "They'd never forgive you, I bet.",
+  "en": "They'd never forgive you.",
   "dup": "sol05:0D8F08"
  },
  {
@@ -50238,7 +50238,7 @@
    "sol05:0D94D3"
   ],
   "jp": "あんたはずっとその罪を背負って、",
-  "en": "They'll forgive you. You carried that guilt",
+  "en": "They'll forgive you. You've carried",
   "dup": "sol05:0D94D3"
  },
  {
@@ -50249,7 +50249,7 @@
    "sol05:0D94F7"
   ],
   "jp": "疫病の治療法まで見つけ出したんだ",
-  "en": "all this time, and you even found a cure",
+  "en": "that guilt all this time, and you",
   "dup": "sol05:0D94D3"
  },
  {
@@ -50260,7 +50260,7 @@
    "sol05:0D951B"
   ],
   "jp": "あの二人もきっと許すはずさ\\E",
-  "en": "for the plague. I'm sure those two will.\\E",
+  "en": "even found a cure for the plague.\\E",
   "dup": "sol05:0D94D3"
  },
  {
@@ -50377,7 +50377,7 @@
    "sol05:0D9753"
   ],
   "jp": "彼らにも、あなたとご両親の気持ちが",
-  "en": "They'd surely understand. Your feelings,",
+  "en": "They'd surely understand how",
   "dup": "sol05:0D9753"
  },
  {
@@ -50388,7 +50388,7 @@
    "sol05:0D9779"
   ],
   "jp": "伝わるはずです",
-  "en": "and those of their parents, will reach them.",
+  "en": "you and their parents felt.",
   "dup": "sol05:0D9753"
  },
  {
@@ -50399,7 +50399,7 @@
    "sol05:0D978B"
   ],
   "jp": "きっと、許してくれますよ\\E",
-  "en": "I'm certain they'll forgive you.\\E",
+  "en": "I'm quite certain they'll forgive you.\\E",
   "dup": "sol05:0D9753"
  },
  {
@@ -50410,7 +50410,7 @@
    "sol05:0D97C1"
   ],
   "jp": "しかし、あなたが二人の両親を",
-  "en": "But it was by your hand. You killed",
+  "en": "But it was by your hand that their",
   "dup": "sol05:0D97C1"
  },
  {
@@ -50421,7 +50421,7 @@
    "sol05:0D97E1"
   ],
   "jp": "手にかけてしまったんです",
-  "en": "their parents. Their forgiveness will",
+  "en": "parents died. Their forgiveness will",
   "dup": "sol05:0D97C1"
  },
  {
@@ -50453,7 +50453,7 @@
    "sol05:0D986C"
   ],
   "jp": "%Sうーん、でも",
-  "en": "%SHmmm, but they might not."
+  "en": "%SHmmm, but..."
  },
  {
   "id": "sol05:0D9898",
@@ -50485,7 +50485,7 @@
    "sol05:0D98F0"
   ],
   "jp": "うーん、でも",
-  "en": "Hmmm, but they might not. I think it'd",
+  "en": "Hmmm, but... I think it'd be",
   "dup": "sol05:0D98F0"
  },
  {
@@ -50496,7 +50496,7 @@
    "sol05:0D9900"
   ],
   "jp": "許してもらうの難しいと思う…\\E",
-  "en": "be haaard for them to forgive you...\\E",
+  "en": "haaard for them to forgive you...\\E",
   "dup": "sol05:0D98F0"
  },
  {
@@ -50507,7 +50507,7 @@
    "sol05:0D9951"
   ],
   "jp": "%S今の話を聞けば、あの兄妹といえども、",
-  "en": "%SEven they would forgive."
+  "en": "%SIf they heard all that,"
  },
  {
   "id": "sol05:0D997B",
@@ -50517,7 +50517,7 @@
    "sol05:0D997B"
   ],
   "jp": "%Sあの二人の理性が納得しても、",
-  "en": "%STheir hearts would not."
+  "en": "%SEven if reason prevails,"
  },
  {
   "id": "sol05:0D99B7",
@@ -50527,7 +50527,7 @@
    "sol05:0D99B7"
   ],
   "jp": "今の話を聞けば、あの兄妹といえども、",
-  "en": "Even they would forgive. Had they",
+  "en": "If they heard all that, even those two",
   "dup": "sol05:0D99B7"
  },
  {
@@ -50538,7 +50538,7 @@
    "sol05:0D99DF"
   ],
   "jp": "あなたを許そうとするだろう\\E",
-  "en": "heard that story, even that brother\nand sister would try to forgive you.\\E",
+  "en": "would make an effort to forgive you.\\E",
   "dup": "sol05:0D99B7"
  },
  {
@@ -50549,7 +50549,7 @@
    "sol05:0D9A17"
   ],
   "jp": "あの二人の理性が納得しても、",
-  "en": "Their hearts would not.",
+  "en": "Even if reason prevails, I doubt their",
   "dup": "sol05:0D9A17"
  },
  {
@@ -50560,7 +50560,7 @@
    "sol05:0D9A37"
   ],
   "jp": "感情が許しはしないだろう\\E",
-  "en": "Reason may persuade those two, but their\nemotions will not let them forgive you.\\E",
+  "en": "hearts will allow them to forgive you.\\E",
   "dup": "sol05:0D9A17"
  },
  {
@@ -50658,7 +50658,7 @@
    "sol05:0D9C64"
   ],
   "jp": "お前たちまで、罪を背負うことはない…\\E",
-  "en": "You don't need to carry a sin too...\\E",
+  "en": "You don't have to bear that guilt too...\\E",
   "dup": "sol05:0D9BE2"
  },
  {
@@ -50669,7 +50669,7 @@
    "sol05:0D9CA4"
   ],
   "jp": "どのみち、俺はこれまでだ…",
-  "en": "Either way, this is as far as I go...",
+  "en": "Either way, this is as far as I go... Those",
   "dup": "sol05:0D9CA4"
  },
  {
@@ -50680,7 +50680,7 @@
    "sol05:0D9CC2"
   ],
   "jp": "あの二人まで、罪を背負うことはない…\\E",
-  "en": "Those two don't need to carry a sin too...\\E",
+  "en": "two don't have to bear that guilt as well...\\E",
   "dup": "sol05:0D9CA4"
  },
  {
@@ -52348,7 +52348,7 @@
    "sol05:0DBB93"
   ],
   "jp": "これで祝福を受けるための旅も",
-  "en": "So our trip to get blessed",
+  "en": "So our journey to collect",
   "dup": "sol05:0DBB75"
  },
  {
@@ -52359,7 +52359,7 @@
    "sol05:0DBBB3"
   ],
   "jp": "終わりに来たわね！\\E",
-  "en": "is finally coming to an end!\\E",
+  "en": "the blessings is finally almost over!\\E",
   "dup": "sol05:0DBB75"
  },
  {
@@ -52392,7 +52392,7 @@
    "sol05:0DBC2D"
   ],
   "jp": "祝福を授けてもらおうぜ\\E",
-  "en": "and get ourselves blessed, quick.\\E",
+  "en": "and get that blessing right away.\\E",
   "dup": "sol05:0DBBED"
  },
  {
@@ -53108,7 +53108,7 @@
    "sol05:0DC759"
   ],
   "jp": "私の遠い親戚に、巫女様になるために",
-  "en": "A distant relative of mine has a child",
+  "en": "A young relative of mine was sent",
   "dup": "sol05:0DC759"
  },
  {
@@ -53119,7 +53119,7 @@
    "sol05:0DC77F"
   ],
   "jp": "預けられた子がいるのだけど…",
-  "en": "who was sent away to become a priestess...",
+  "en": "away to become a priestess...",
   "dup": "sol05:0DC759"
  },
  {
@@ -53273,7 +53273,7 @@
    "sol05:0DC95B"
   ],
   "jp": "世界樹の転生の前祝に来たぜ！\\E",
-  "en": "I'm here for some early drinks\nto the World Tree's rebirth!\\E"
+  "en": "I'm here to get a head start on\ncelebrating the World Tree's rebirth!\\E"
  },
  {
   "id": "sol05:0DC9E7",
@@ -54382,7 +54382,7 @@
    "sol05:0DE2B2"
   ],
   "jp": "世界樹が転生する前に、",
-  "en": "Before the World Tree's reborn,",
+  "en": "Ah, I'd have liked to see",
   "dup": "sol05:0DE2A2"
  },
  {
@@ -54393,7 +54393,7 @@
    "sol05:0DE2CC"
   ],
   "jp": "一度、もっと近くで世界樹をみて",
-  "en": "I'd have liked to see it",
+  "en": "the World Tree up close just",
   "dup": "sol05:0DE2A2"
  },
  {
@@ -54404,7 +54404,7 @@
    "sol05:0DE2EE"
   ],
   "jp": "みたかったのう…\\K",
-  "en": "up close, just once, eh...\\K",
+  "en": "once before it's reborn...\\K",
   "dup": "sol05:0DE2A2"
  },
  {
@@ -54579,7 +54579,7 @@
    "sol05:0DE6D6"
   ],
   "jp": "その下で浮かれている女がいるだろ？",
-  "en": "See that woman bein' all giddy down there?",
+  "en": "See that woman bein' all giddy down there? I",
   "dup": "sol05:0DE6D6"
  },
  {
@@ -54590,7 +54590,7 @@
    "sol05:0DE6FC"
   ],
   "jp": "なんだかほっとけなくてな…　ははっ\\K",
-  "en": "I just can't seem to leave her be... Haha.\\K",
+  "en": "just couldn't leave her in the lurch... Haha.\\K",
   "dup": "sol05:0DE6D6"
  },
  {
@@ -55998,7 +55998,7 @@
    "sol05:0E00C8"
   ],
   "jp": "%Sフォリア、大丈夫か！",
-  "en": "%SFolia, are you all right!"
+  "en": "%SFolia, you all right!?"
  },
  {
   "id": "sol05:0E00E2",
@@ -56038,7 +56038,7 @@
    "sol05:0E015E"
   ],
   "jp": "フォリア、大丈夫か！",
-  "en": "Folia, are you all right!",
+  "en": "Folia, you all right!?",
   "dup": "sol05:0E015E"
  },
  {
@@ -56329,7 +56329,7 @@
    "sol05:0E0550"
   ],
   "jp": "誰かお医者様を連れてきて！",
-  "en": "Somebody, bring one here!",
+  "en": "Hurry, somebody!",
   "dup": "sol05:0E0544"
  },
  {
@@ -56447,7 +56447,7 @@
    "sol05:0E06DB"
   ],
   "jp": "%Sここで寝たら風邪ひきそうですよ",
-  "en": "%SYou might catch cold here"
+  "en": "%SYou might catch a cold."
  },
  {
   "id": "sol05:0E06FF",
@@ -56511,7 +56511,7 @@
    "sol05:0E07DB"
   ],
   "jp": "ここで寝たら風邪ひきそうですよ",
-  "en": "You might catch cold here, if you sleep.",
+  "en": "You might catch a cold. I wouldn't",
   "dup": "sol05:0E07DB"
  },
  {
@@ -56522,7 +56522,7 @@
    "sol05:0E07FD"
   ],
   "jp": "あまりオススメはしませんけど…\\E",
-  "en": "I wouldn't really recommend it, but...\\E",
+  "en": "really recommend sleeping here...\\E",
   "dup": "sol05:0E07DB"
  },
  {
@@ -57029,7 +57029,7 @@
    "sol05:0E0F1C"
   ],
   "jp": "早く起きてください",
-  "en": "Please wake up soon. I just know",
+  "en": "I just know you can",
   "dup": "sol05:0E0F0C"
  },
  {
@@ -57040,7 +57040,7 @@
    "sol05:0E0F32"
   ],
   "jp": "フォリア様ならできるはず～！！\\E",
-  "en": "you can do iiit, Folia-sama!!\\E",
+  "en": "do iiit, Folia-sama!!\\E",
   "dup": "sol05:0E0F0C"
  },
  {
@@ -57061,7 +57061,7 @@
    "sol05:0E0FD3"
   ],
   "jp": "%S…確かにここで寝れば",
-  "en": "%S...It does save on inns."
+  "en": "%S...True, sleeping here..."
  },
  {
   "id": "sol05:0E0FED",
@@ -57092,7 +57092,7 @@
    "sol05:0E1033"
   ],
   "jp": "しっかりしてください！\\E",
-  "en": "Please, pull yourself together!\\E",
+  "en": "Please, stay with us!\\E",
   "dup": "sol05:0E1015"
  },
  {
@@ -57136,7 +57136,7 @@
    "sol05:0E10DD"
   ],
   "jp": "…確かにここで寝れば",
-  "en": "...It does save on inns,",
+  "en": "...True, sleeping here would",
   "dup": "sol05:0E10DD"
  },
  {
@@ -57147,7 +57147,7 @@
    "sol05:0E10F5"
   ],
   "jp": "宿代の節約になるでしょう",
-  "en": "sleeping here, I grant you.",
+  "en": "save you the cost of a room.",
   "dup": "sol05:0E10DD"
  },
  {
@@ -57158,7 +57158,7 @@
    "sol05:0E1111"
   ],
   "jp": "ですが風邪をひいてしまいますよ？\\E",
-  "en": "But won't you catch a cold?\\E",
+  "en": "But wouldn't you catch a cold?\\E",
   "dup": "sol05:0E10DD"
  },
  {
@@ -57799,7 +57799,7 @@
    "sol05:0E1B81"
   ],
   "jp": "革命軍の…　カティア様の事件の時は",
-  "en": "We caused you so much trouble during",
+  "en": "We're so sorry for all the trouble",
   "dup": "sol05:0E1B81"
  },
  {
@@ -57810,7 +57810,7 @@
    "sol05:0E1BA7"
   ],
   "jp": "大変ご迷惑をおかけしました",
-  "en": "the rebel... during Katia-sama's affair.",
+  "en": "with the rebels... with Katia-sama.",
   "dup": "sol05:0E1B81"
  },
  {
@@ -57832,7 +57832,7 @@
    "sol05:0E1BF3"
   ],
   "jp": "いよいよ、世界樹の転生ですね",
-  "en": "It's finally time for the World Tree's",
+  "en": "It's finally time for the World",
   "dup": "sol05:0E1BF3"
  },
  {
@@ -57843,7 +57843,7 @@
    "sol05:0E1C13"
   ],
   "jp": "巫女として、私の気持ちも",
-  "en": "rebirth. As a priestess, I'd be glad if you",
+  "en": "Tree's rebirth. As a fellow priestess,",
   "dup": "sol05:0E1BF3"
  },
  {
@@ -57854,7 +57854,7 @@
    "sol05:0E1C2F"
   ],
   "jp": "一緒に連れていって下されば幸いです…\\E",
-  "en": "would take my feelings along with you...\\E",
+  "en": "I hope you'll let me join you in spirit...\\E",
   "dup": "sol05:0E1BF3"
  },
  {
@@ -59051,7 +59051,7 @@
    "sol05:0E3C95"
   ],
   "jp": "今日はいくらでも飲めそうだ！\\E",
-  "en": "Today I could drink all I want!\\E",
+  "en": "I could drink all day today!\\E",
   "dup": "sol05:0E3C45"
  },
  {
@@ -59205,7 +59205,7 @@
    "sol05:0E3FC3"
   ],
   "jp": "キャラクターグッズを作成しても",
-  "en": "if we made character",
+  "en": "if we made merchandise",
   "dup": "sol05:0E3F95"
  },
  {
@@ -59216,7 +59216,7 @@
    "sol05:0E3FE5"
   ],
   "jp": "よろしいですかな？\\K",
-  "en": "goods modeled on you?\\K",
+  "en": "featuring you?\\K",
   "dup": "sol05:0E3F95"
  },
  {
@@ -59304,7 +59304,7 @@
    "sol05:0E40B9"
   ],
   "jp": "あなた方のキャラクターグッズを発売した際には…",
-  "en": "When your character goods go on sale...",
+  "en": "When your merchandise goes on sale...",
   "dup": "sol05:0E40B9"
  },
  {
@@ -59315,7 +59315,7 @@
    "sol05:0E40EB"
   ],
   "jp": "……おお、ご心配なされるな",
-  "en": "...Oh, have no fear. Naturally,",
+  "en": "Oh, have no fear. Naturally,",
   "dup": "sol05:0E40B9"
  },
  {
@@ -59590,7 +59590,7 @@
    "sol05:0E445E"
   ],
   "jp": "って………あっ！！！\\E",
-  "en": "And then... aaah!!!\\E"
+  "en": "Wait... Aaah!!!\\E"
  },
  {
   "id": "sol05:0E4482",
@@ -59917,7 +59917,7 @@
    "sol05:0E485F"
   ],
   "jp": "実は、あんまり興味なかったんだが",
-  "en": "To be honest, I wasn't that interested,",
+  "en": "I wasn't that interested, but now that",
   "dup": "sol05:0E483D"
  },
  {
@@ -59928,7 +59928,7 @@
    "sol05:0E4883"
   ],
   "jp": "いざ見つかると、なんだか嬉しくなってきたよ\\E",
-  "en": "but now that it's been found, I'm kinda happy.\\E",
+  "en": "they've found the fruit, I'm kinda happy.\\E",
   "dup": "sol05:0E483D"
  },
  {
@@ -60279,7 +60279,7 @@
    "sol05:0E5058"
   ],
   "jp": "だから、ボクも一緒に",
-  "en": "And so, will you not take me",
+  "en": "And so, will you not take me along?",
   "dup": "sol05:0E5058"
  },
  {
@@ -60290,7 +60290,7 @@
    "sol05:0E5070"
   ],
   "jp": "連れて行ってくれないか？",
-  "en": "along with you? By all means,",
+  "en": "I simply must be allowed",
   "dup": "sol05:0E5058"
  },
  {
@@ -60301,7 +60301,7 @@
    "sol05:0E508C"
   ],
   "jp": "是非とも、ボクに研究をさせてくれ！\\E",
-  "en": "let me do my research!\\E",
+  "en": "to conduct my research!\\E",
   "dup": "sol05:0E5058"
  },
  {
@@ -61312,7 +61312,7 @@
    "sol05:0E694C"
   ],
   "jp": "どうも、笑顔が足りない気がするんだよな",
-  "en": "but I feel like she doesn't smile enough.",
+  "en": "but she hardly ever smiles. I'm gonna grow",
   "dup": "sol05:0E6916"
  },
  {
@@ -61323,7 +61323,7 @@
    "sol05:0E6976"
   ],
   "jp": "もっと花を育てて、いつか贈るつもりなんだぜ！\\E",
-  "en": "I'm gonna grow more flowers for her someday!\\E",
+  "en": "more flowers and give her some someday!\\E",
   "dup": "sol05:0E6916"
  },
  {
@@ -61345,7 +61345,7 @@
    "sol05:0E6B15"
   ],
   "jp": "はぁ………………",
-  "en": "Haah... The World Tree has",
+  "en": "Haah... They've found the World",
   "dup": "sol05:0E6B01"
  },
  {
@@ -61356,7 +61356,7 @@
    "sol05:0E6B29"
   ],
   "jp": "世界樹がみつかって、",
-  "en": "been found, and we ought",
+  "en": "Tree fruit, and we ought",
   "dup": "sol05:0E6B01"
  },
  {
@@ -61389,7 +61389,7 @@
    "sol05:0E6B75"
   ],
   "jp": "このシャダミ村一同",
-  "en": "All of us in Shadami Village are cheering",
+  "en": "Everyone in Shadami Village is",
   "dup": "sol05:0E6B61"
  },
  {
@@ -61400,7 +61400,7 @@
    "sol05:0E6B8B"
   ],
   "jp": "巫女フォリアとその護衛冒険者一行を",
-  "en": "from our hearts for the priestess Folia",
+  "en": "rooting wholeheartedly for Folia and",
   "dup": "sol05:0E6B61"
  },
  {
@@ -61411,7 +61411,7 @@
    "sol05:0E6BB1"
   ],
   "jp": "心より応援しています…！\\E",
-  "en": "and the adventurers who guard her...!\\E",
+  "en": "the adventurers who guard her...!\\E",
   "dup": "sol05:0E6B61"
  },
  {
@@ -61477,7 +61477,7 @@
    "sol05:0E6D10"
   ],
   "jp": "大きなことを成すには犠牲が必要\\E",
-  "en": "Great deeds demand sacrifice.\\E",
+  "en": "Great deeds come at a great price.\\E",
   "dup": "sol05:0E6CFC"
  },
  {
@@ -61521,7 +61521,7 @@
    "sol05:0E6E2C"
   ],
   "jp": "月の神女様………",
-  "en": "The oracle of the moon...",
+  "en": "The Moon oracle...",
   "dup": "sol05:0E6E18"
  },
  {
@@ -61598,7 +61598,7 @@
    "sol05:0E6F0B"
   ],
   "jp": "月の神女様が………？",
-  "en": "The oracle of the moon is...?",
+  "en": "The Moon oracle is...? No!",
   "dup": "sol05:0E6EFB"
  },
  {
@@ -61609,7 +61609,7 @@
    "sol05:0E6F23"
   ],
   "jp": "いや！　聞きたくないです…！\\E",
-  "en": "No! I don't want to hear it...!\\E",
+  "en": "I don't want to hear it...!\\E",
   "dup": "sol05:0E6EFB"
  },
  {
@@ -61631,7 +61631,7 @@
    "sol05:0E6F5B"
   ],
   "jp": "世界樹が生まれ変わろうとしている",
-  "en": "The World Tree is about to be reborn.",
+  "en": "The World Tree's about to be reborn.",
   "dup": "sol05:0E6F4B"
  },
  {
@@ -61642,7 +61642,7 @@
    "sol05:0E6F7F"
   ],
   "jp": "その時に、こんなウジウジしてたら",
-  "en": "If I keep moping like this at a time like",
+  "en": "If I keep moping at a time like this,",
   "dup": "sol05:0E6F4B"
  },
  {
@@ -61653,7 +61653,7 @@
    "sol05:0E6FA3"
   ],
   "jp": "巫女になんか、なれませんね…\\K",
-  "en": "that, I'll never become a priestess...\\K",
+  "en": "I'll never become a priestess...\\K",
   "dup": "sol05:0E6F4B"
  },
  {
@@ -62464,7 +62464,7 @@
    "sol05:0E7D08"
   ],
   "jp": "薬など…　本当に存在するのか……\\E",
-  "en": "Medicine... Does it really exist...?\\E",
+  "en": "A cure... Is there really such a thing...?\\E",
   "dup": "sol05:0E7CFE"
  },
  {
@@ -62519,7 +62519,7 @@
    "sol05:0E7F11"
   ],
   "jp": "……、……にくい……\\E",
-  "en": "..., ...I hate it all...\\E",
+  "en": "...I hate... I hate...\\E",
   "dup": "sol05:0E7F07"
  },
  {

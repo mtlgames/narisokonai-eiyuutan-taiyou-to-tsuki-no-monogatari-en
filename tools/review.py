@@ -7,6 +7,7 @@
     python -X utf8 tools/review.py draft b052 ...             fix_<group>.tsv from the report's suggestions, with old, new and check
     python -X utf8 tools/review.py apply [b052 ...]           the same, written at once where the check accepts it and the
                                                   line is unchanged since (no names: every report without a fix file)
+    python -X utf8 tools/review.py settle CHAPTER ...         write what the story reports suggest; prints what it can't
     python -X utf8 tools/review.py open [b052+b053 ...]       Critical and Important findings not dealt with yet
     python -X utf8 tools/review.py check                      exit 1 unless every batch has a report and no open finding
 
@@ -21,6 +22,7 @@ from functools import lru_cache
 from pathlib import Path
 
 import batches
+import units
 from skill import SCRIPTS
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -81,15 +83,16 @@ def findings(report, sections="Critical|Important"):
         if line.startswith("#"):
             on = bool(re.match(rf"#+\s*\**({sections})", line))
         elif on and ID.match(key := re.sub(r"^(?:[-*]|\d+\.)\s+", "", line.strip()).split(" - ")[0].strip("`* ")):
-            ids = re.split(r",\s*|\s+and\s+", key)  # one finding may name several lines, the file on the first only
+            ids = re.split(r",\s*|\s+and\s+|\s*/\s*", key)  # one finding may name several lines, the file on the first only
             for i in ids:
                 found[i if ":" in i else f"{ids[0].split(':')[0]}:{i}"] = line.strip()
     return found
 
 
 def suggestions(group):
-    """(id, wording) of every finding in the group's report."""
-    for key, line in findings(OUT / f"{group}.md", "Critical|Important|Minor").items():
+    """(id, wording) of every finding in the group's report (a batch group's name, or a report's path)."""
+    report = group if isinstance(group, Path) else OUT / f"{group}.md"
+    for key, line in findings(report, "Critical|Important|Minor").items():
         parts = re.sub(r"^(?:[-*]|\d+\.)\s+", "", line).split(" - ", 3)
         if len(parts) < 4:
             print(f"?? {line}")
@@ -143,6 +146,31 @@ def reported():
                   and "Assessment" in p.read_text(encoding="utf-8"))
 
 
+def settle(names):
+    """Write what the chapters' story reports suggest, Minor included, where the check accepts it and the line still
+    reads as the reviewer saw it. Prints the rest: refused ones, and findings whose wording is the line as it stands
+    (a wrong speaker label: tbl/voice-fixes.tsv). Drops the settled Minors from docs/polish.md."""
+    terms, now, new = batches.glossary(), english(), {}
+    for name in names:
+        lines = (STORY / "chapters" / f"{name}.txt").read_text(encoding="utf-8").splitlines()
+        seen = {a[3:].split(" | ")[0]: b.strip() for a, b in zip(lines, lines[1:]) if a.startswith(">> ")}
+        for key, text in suggestions(STORY / "reports" / f"{name}.md"):
+            entry = everything().get(key)
+            if not entry or batches.SPAN.sub(" ", seen.get(key, "?")) != batches.SPAN.sub(" ", now[key]).replace(units.SEP, " "):
+                print(f"?? {key}: {text}\n   now {now.get(key)}")
+            elif text == now[key]:
+                print(f"== {key} | {entry.get('speaker')} | {entry['jp']}\n   {text}")
+            elif bad := batches.problems(entry, text, terms):
+                print(f"!! {key} | {entry['jp']}\n   {now[key]}\n-> {text}\n   {bad}")
+            else:
+                new[key] = text
+    batches.merge(new, True)
+    polish = ROOT / "docs/polish.md"
+    kept = [line for line in polish.read_text(encoding="utf-8").splitlines()
+            if not (line.startswith("- [ ] ") and line[6:].split(" - ")[0].strip("`* ") in new)]
+    polish.write_text("\n".join(kept) + "\n", encoding="utf-8", newline="\n")
+
+
 def main(args):
     jobs = int(args.pop(args.index("--jobs") + 1)) if "--jobs" in args else 3
     args = [a for a in args if a != "--jobs"]
@@ -154,6 +182,8 @@ def main(args):
             names = [p.stem for p in sorted((STORY / "chapters").glob("*.txt")) if not (STORY / "verdicts" / f"{p.stem}.tsv").exists()]
         with ThreadPoolExecutor(jobs) as pool:
             return 0 if all(list(pool.map(review if kind == "batch" else tell, names))) else 1
+    if kind == "settle":
+        return settle(names)
     if kind == "draft":
         for name in names:
             draft(name)

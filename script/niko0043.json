@@ -574,7 +574,7 @@
    "niko0049:00DA01"
   ],
   "jp": "#6633CC,1,2,ナーシャ様こそ月の神女に相応しいのです",
-  "en": "#6633CC,1,2,It is Nasha-sama who is worthy to be oracle of the moon."
+  "en": "#6633CC,1,2,Nasha-sama alone is worthy to be the Moon oracle."
  },
  {
   "id": "niko0043:00DB44",
@@ -590,7 +590,7 @@
    "niko0049:00DA37"
   ],
   "jp": "#6633CC,1,2,ナーシャ様…こそ…月…神女に…なるべき…お方……",
-  "en": "#6633CC,1,2,Nasha-sama... is the one... who should be... moon... oracle......"
+  "en": "#6633CC,1,2,Nasha-sama... should be... the one... the Moon... oracle......"
  },
  {
   "id": "niko0043:00DB9A",
@@ -739,7 +739,7 @@
    "niko0049:00DBDB"
   ],
   "jp": "#6633CC,1,2,ミンナガ見エナイヨ…",
-  "en": "#6633CC,1,2,i can't see everyone..."
+  "en": "#6633CC,1,2,i can't see any of you..."
  },
  {
   "id": "niko0043:00DD0C",
@@ -1072,7 +1072,7 @@
    "niko0049:00E06F"
   ],
   "jp": "#6633CC,1,2,ミンナガ見エナイヨ…",
-  "en": "#6633CC,1,2,i can't see everyone..."
+  "en": "#6633CC,1,2,i can't see any of you..."
  },
  {
   "id": "niko0043:00E1A0",
@@ -1405,7 +1405,7 @@
    "niko0049:00E519"
   ],
   "jp": "#6633CC,1,2,ミンナガ見エナイヨ…",
-  "en": "#6633CC,1,2,i can't see everyone..."
+  "en": "#6633CC,1,2,i can't see any of you..."
  },
  {
   "id": "niko0043:00E64A",
@@ -1493,7 +1493,7 @@
    "niko0049:00E6ED"
   ],
   "jp": "#6633CC,1,2,ミンナト…戦イタクナイヨ……",
-  "en": "#6633CC,1,2,i don't want... to fight everyone......"
+  "en": "#6633CC,1,2,i don't wanna... fight any of you......"
  },
  {
   "id": "niko0043:00E85C",
@@ -1738,7 +1738,7 @@
    "niko0049:00E9C5"
   ],
   "jp": "#6633CC,1,2,ミンナガ見エナイヨ…",
-  "en": "#6633CC,1,2,i can't see everyone..."
+  "en": "#6633CC,1,2,i can't see any of you..."
  },
  {
   "id": "niko0043:00EAF6",
@@ -2026,7 +2026,7 @@
    "niko0049:00EEFD"
   ],
   "jp": "#6633CC,1,2,私の心の声も聞こえているのでしょう？",
-  "en": "#6633CC,1,2,You can hear the voice of my heart too, can you not?"
+  "en": "#6633CC,1,2,You can hear the voice of the heart in me as well, can you not?"
  },
  {
   "id": "niko0043:00F03E",
@@ -2098,7 +2098,7 @@
    "niko0049:00F111"
   ],
   "jp": "#6633CC,1,2,%NT0さん、あなたの心の声が聞こえますよ",
-  "en": "#6633CC,1,2,%NT0-san, I can hear the voice of your heart."
+  "en": "#6633CC,1,2,%NT0-san, I can hear the voice of the heart within you."
  },
  {
   "id": "niko0043:00F1EE",
@@ -2377,7 +2377,7 @@
    "niko0049:00F621"
   ],
   "jp": "#6633CC,1,2,%NT1よ　心の声を聞きながら、なぜ私の思いが解らぬ？",
-  "en": "#6633CC,1,2,%NT1, you hear the voice of the heart. Why can't you see mine?"
+  "en": "#6633CC,1,2,%NT1! You hear the voice of the heart, yet not how I feel?"
  },
  {
   "id": "niko0043:00F6F6",
@@ -2393,7 +2393,7 @@
    "niko0049:00F5E9"
   ],
   "jp": "#6633CC,1,2,他人の心の声など、私は聞きたくなかった！",
-  "en": "#6633CC,1,2,I never wanted to hear the voice of anyone else's heart!"
+  "en": "#6633CC,1,2,I never wanted to hear the voice of the heart in others!"
  },
  {
   "id": "niko0043:00F770",
@@ -2544,7 +2544,7 @@
    "niko0049:00F7FD"
   ],
   "jp": "#6633CC,1,2,毒など、この身に何の意味があろう",
-  "en": "#6633CC,1,2,What could poison mean to this body?"
+  "en": "#6633CC,1,2,What power has poison over this body?"
  },
  {
   "id": "niko0043:00F93A",
@@ -2576,7 +2576,7 @@
    "niko0049:00F861"
   ],
   "jp": "#6633CC,1,2,呪いなど、この身に何の意味があろう",
-  "en": "#6633CC,1,2,What could a curse mean to this body?"
+  "en": "#6633CC,1,2,What power has a curse over this body?"
  },
  {
   "id": "niko0043:00F9A0",
@@ -2592,7 +2592,7 @@
    "niko0049:00F893"
   ],
   "jp": "#6633CC,1,2,封呪など、この身に何の意味があろう",
-  "en": "#6633CC,1,2,What could a spell seal mean to this body?"
+  "en": "#6633CC,1,2,What use is sealing my spells?"
  },
  {
   "id": "niko0043:00F9D2",
@@ -2624,7 +2624,7 @@
    "niko0049:00F8F1"
   ],
   "jp": "#6633CC,1,2,痺れなど、この身に何の意味があろう",
-  "en": "#6633CC,1,2,What could numbness mean to this body?"
+  "en": "#6633CC,1,2,What power has numbness over this body?"
  },
  {
   "id": "niko0043:00FA30",
@@ -2912,7 +2912,7 @@
    "niko0049:00FBF7"
   ],
   "jp": "#6633CC,1,2,我が民よ～、安らかに共に眠ろうぅぅぅぅ",
-  "en": "#6633CC,1,2,O my peeeople, let us sleep together in peeeeeace..."
+  "en": "#6633CC,1,2,O my people... Let us rest together in peace..."
  },
  {
   "id": "niko0043:00FD54",
@@ -3040,7 +3040,7 @@
    "niko0049:00FD85"
   ],
   "jp": "#6633CC,1,2,ダ、ダメだ　どんどん体がしびれて…",
-  "en": "#6633CC,1,2,I-it's no good. My body's going number and number..."
+  "en": "#6633CC,1,2,I-it's no good! My whole body's going numb..."
  },
  {
   "id": "niko0043:00FEC4",
@@ -3200,7 +3200,7 @@
    "niko0049:00FF3F"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9は%H1暗闇を%H9見てろ！！",
-  "en": "#6633CC,1,2,%H2%NT1%H9, go stare at the %H1dark%H9!!"
+  "en": "#6633CC,1,2,%H2%NT1%H9, get a good look at the %H1darkness%H9!!"
  },
  {
   "id": "niko0043:01007E",
@@ -3616,7 +3616,7 @@
    "niko0049:0103E3"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9は%H1暗闇を%H9見てください！！",
-  "en": "#6633CC,1,2,%H2%NT1%H9, please look at the %H1dark%H9!!"
+  "en": "#6633CC,1,2,%H2%NT1%H9, please gaze into the %H1darkness%H9!!"
  },
  {
   "id": "niko0043:010528",
@@ -3904,7 +3904,7 @@
    "niko0049:010703"
   ],
   "jp": "#6633CC,1,2,クッ　覚えとけよぉ",
-  "en": "#6633CC,1,2,Ngh, I won't forget this."
+  "en": "#6633CC,1,2,Ngh, you'll pay for this!"
  },
  {
   "id": "niko0043:010832",
@@ -5024,7 +5024,7 @@
    "niko0049:011469"
   ],
   "jp": "#6633CC,1,2,しつこい人って、嫌われるのよ、わかってる？",
-  "en": "#6633CC,1,2,Nobody likes a person who won't quit. You get that, right?"
+  "en": "#6633CC,1,2,Nobody likes a pest. You get that, right?"
  },
  {
   "id": "niko0043:0115B0",
@@ -5280,7 +5280,7 @@
    "niko0049:011723"
   ],
   "jp": "#6633CC,1,2,%H2%NT1%H9は%H1暗闇を%H9見てて！！",
-  "en": "#6633CC,1,2,%H2%NT1%H9, just look at the %H1dark%H9!!"
+  "en": "#6633CC,1,2,%H2%NT1%H9, enjoy the %H1darkness%H9!!"
  },
  {
   "id": "niko0043:011862",
@@ -5799,7 +5799,7 @@
    "niko0049:011CDB"
   ],
   "jp": "#6633CC,1,2,お父さんとお母さんの仇！お父さんとお母さんの仇！お父さんとお母さんの仇！",
-  "en": "#6633CC,1,2,This is for Mom and Dad! For Mom and Dad! For Mom and Dad!"
+  "en": "#6633CC,1,2,You killed Mom and Dad! You killed them! You killed Mom and Dad!"
  },
  {
   "id": "niko0043:011E40",

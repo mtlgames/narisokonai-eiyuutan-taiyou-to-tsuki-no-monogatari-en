@@ -96,6 +96,12 @@ eboot:08944ACC	水の使い魔を召喚した！	called Water Familiar!	summoned
 eboot:08944CA8	呪いが解けた	broke the curse	is free of the curse
 eboot:08944E2C	%sは%s%dのダメージを受けた	%s, %s, took %d damage	%s was %s and took %d damage as a result.
 eboot:08946FB0	%v書込み禁止です	%vis protected.	%vis write-protected.
+sol00:003A89	邪竜を英雄と共に倒した（？）	Beat evil dragon with a hero (?)	Beat the evil dragon with the hero (?)
+sol00:003AE7	親の仇といわれ命を狙われた	Attacked as 'killer of parents'	Someone tried to kill me for allegedly killing their parents
+sol00:003CE0	世界樹の実が落ちてきた	World Tree fruit came falling	World Tree fruit came falling down
+sol00:003E2E	火の巫女%PN09様と出会った	Met priestess %PN09-sama	Met %PN09-sama, fire priestess
+sol00:004215	巫女カティアの裏切りを暴いた	Exposed traitor priestess Katia	Exposed the priestess Katia's betrayal
+sol00:004279	占いくじの神託を受けた	Fortune Slip gave divine message	Received a divine message from the Fortune Slip
 sol03:0981F0	俺が最後の砦、風の流れをかえさせるものか！	I'm the last bastion! The wind shall not turn!	I'm the last line of defense! I won't let you change which way the wind blows!
 sol03:0986CD	こいつら、馬鹿だ、じっとしていれば、俺に会わずにすんだものを！	Fools! Stand still and we'd never have met!	Fools! If they'd just stood still, they'd never have run into me!
 sol03:098765	音が鳴っても、じっとしていれば、警戒は解除されるのにな、馬鹿な奴らだ	The alarm ends if you just stand still! Fools!	Even if the alarm sounds, the alert clears if you just stand still! Fools!

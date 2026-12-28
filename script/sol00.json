@@ -3512,7 +3512,7 @@
    "sol05:004402"
   ],
   "jp": "準備ができたら、月の神官に話しかけよう",
-  "en": "When ready, talk to the moon priest.",
+  "en": "When we're ready, let's go to the moon priest.",
   "dup": "sol00:0039CB"
  },
  {
@@ -3573,7 +3573,7 @@
    "sol05:0044D4"
   ],
   "jp": "%r親の仇といわれ命を狙われた",
-  "en": "%rAttacked as 'killer of parents'"
+  "en": "%rShe tried to avenge her parents"
  },
  {
   "id": "sol00:003B15",
@@ -7647,7 +7647,7 @@
    "sol05:00700A"
   ],
   "jp": "ふえええええ、薬瓶割ったの",
-  "en": "Waaaaah, they already found out",
+  "en": "Waaaaah! They already found out",
   "dup": "sol00:00660B"
  },
  {
@@ -7663,7 +7663,7 @@
    "sol05:007028"
   ],
   "jp": "バレちゃってましたああああ！",
-  "en": "I broke the medicine bottllle!",
+  "en": "I broke the medicine bottle!",
   "dup": "sol00:00660B"
  },
  {
@@ -8575,7 +8575,7 @@
    "sol05:007841"
   ],
   "jp": "いいですか～？",
-  "en": "Got iiit? A red liiid,",
+  "en": "Got iiit? A red liiid",
   "dup": "sol00:006E42"
  },
  {
@@ -8591,7 +8591,7 @@
    "sol05:007853"
   ],
   "jp": "赤いフタで～、黄色い瓶で～…\\E",
-  "en": "on a yellow bottllle...\\E",
+  "en": "on a yellooow bottle...\\E",
   "dup": "sol00:006E42"
  },
  {
@@ -8639,7 +8639,7 @@
    "sol05:0078AF"
   ],
   "jp": "青い薬瓶で～、白いフタで～",
-  "en": "It's a blue bottllle, with a white",
+  "en": "It's a bluuue bottle with a white",
   "dup": "sol00:006EC2"
  },
  {
@@ -8655,7 +8655,7 @@
    "sol05:0078CD"
   ],
   "jp": "水色のラベルの薬ですよ～？",
-  "en": "liiid, and a light-blue labelll!",
+  "en": "liiid and a light-blue label!",
   "dup": "sol00:006EC2"
  },
  {
@@ -9517,7 +9517,7 @@
    "sol05:008085"
   ],
   "jp": "え～、青い薬瓶で～、白いフタで～、",
-  "en": "Ummm, it's a blue bottllle,",
+  "en": "Ummm, it's a bluuue bottle with",
   "dup": "sol00:007686"
  },
  {
@@ -9533,7 +9533,7 @@
    "sol05:0080AB"
   ],
   "jp": "ラベルは水色なんです",
-  "en": "with a white liiid, and the label",
+  "en": "a white liiid, and the label",
   "dup": "sol00:007686"
  },
  {
@@ -37217,7 +37217,7 @@
    "sol05:0166EE"
   ],
   "jp": "お、おっと失礼！　長くなってしまいましたね\\K",
-  "en": "O-oh, pardon me! I do go on, don't I?\\K",
+  "en": "O-oh, pardon us! We do go on, don't we?\\K",
   "dup": "sol00:015CF3"
  },
  {
@@ -37233,7 +37233,7 @@
    "sol05:01671E"
   ],
   "jp": "コホン",
-  "en": "Ahem. Now then, please",
+  "en": "Ahem. Now then, please bring",
   "dup": "sol00:015D31"
  },
  {
@@ -37249,7 +37249,7 @@
    "sol05:016728"
   ],
   "jp": "では、先ほどお伝えした三品を",
-  "en": "bring us the three items",
+  "en": "us the three ingredients",
   "dup": "sol00:015D31"
  },
  {
@@ -37265,7 +37265,7 @@
    "sol05:016748"
   ],
   "jp": "持って来てください\\E",
-  "en": "I have just told you about.\\E",
+  "en": "we mentioned earlier.\\E",
   "dup": "sol00:015D31"
  },
  {
@@ -38336,7 +38336,7 @@
    "sol05:0172BA"
   ],
   "jp": "…もぐもぐ、ん、うまーい！",
-  "en": "...Munch, munch... Mm, yummy!",
+  "en": "...Munch, munch... Man, this is good!",
   "dup": "sol00:0168CD"
  },
  {
@@ -38352,7 +38352,7 @@
    "sol05:0172D8"
   ],
   "jp": "なあ、この依頼受けてよかったな！",
-  "en": "Man, aren't you glad we took this job?",
+  "en": "Aren't you glad we took this job? You're",
   "dup": "sol00:0168CD"
  },
  {
@@ -38368,7 +38368,7 @@
    "sol05:0172FC"
   ],
   "jp": "オマエ最高！　見る目あるぜっ！！\\E",
-  "en": "You're the best! You've got a great eye!!\\E",
+  "en": "the best! You sure know how to pick 'em!!\\E",
   "dup": "sol00:0168CD"
  },
  {
@@ -40203,7 +40203,7 @@
    "sol05:018587"
   ],
   "jp": "食材げ～～っと！\\E",
-  "en": "Ingredient? GOT iiiit!\\E"
+  "en": "Another ingredient! GOT iiiit!\\E"
  },
  {
   "id": "sol00:017AB9",
@@ -40275,7 +40275,7 @@
    "sol05:0186C0"
   ],
   "jp": "ひとまず、食材げ～～～っと！\\E",
-  "en": "For now... Ingredient? GOT iiiiiit!\\E"
+  "en": "For now... Another ingredient! GOT iiiiiit!\\E"
  },
  {
   "id": "sol00:017D06",
@@ -40401,7 +40401,7 @@
    "sol05:018811"
   ],
   "jp": "やったぁ！　食材、げ～～っと！\\E",
-  "en": "We did it! Ingredient? GOT iiiit!\\E"
+  "en": "We did it! Another ingredient! GOT iiiit!\\E"
  },
  {
   "id": "sol00:017ED3",
@@ -40816,7 +40816,7 @@
    "sol05:018B94"
   ],
   "jp": "……って言いたいところだけど",
-  "en": "...is what I'd like to say, but that's",
+  "en": "...Or so I'd like to say! But that's too",
   "dup": "sol00:0181A7"
  },
  {
@@ -40832,7 +40832,7 @@
    "sol05:018BB4"
   ],
   "jp": "さすがに私もあなた達も危ないから",
-  "en": "too dangerous for you and me both,",
+  "en": "dangerous for all of us, so I'll sketch",
   "dup": "sol00:0181A7"
  },
  {
@@ -40848,7 +40848,7 @@
    "sol05:018BD8"
   ],
   "jp": "中腹の温泉で写生することにするわ\\E",
-  "en": "so I'll sketch at the hot spring halfway up.\\E",
+  "en": "at the hot spring halfway up instead.\\E",
   "dup": "sol00:0181A7"
  },
  {
@@ -51119,7 +51119,7 @@
    "sol05:01F0B3"
   ],
   "jp": "何か事情があるみたいね",
-  "en": "There seems to be some story behind this.",
+  "en": "There's more to this little story,",
   "dup": "sol00:01E6C6"
  },
  {
@@ -51135,7 +51135,7 @@
    "sol05:01F0CD"
   ],
   "jp": "ま、なんとなく想像はつくわ\\E",
-  "en": "Well, I can imagine what it is.\\E",
+  "en": "isn't there? Well, I can\ncertainly imagine what it is.\\E",
   "dup": "sol00:01E6C6"
  },
  {
@@ -55507,7 +55507,7 @@
    "sol05:022CDD"
   ],
   "jp": "……なんだ、お前たちか…",
-  "en": "......Oh, it's you lot...",
+  "en": "...Oh, it's you.",
   "dup": "sol00:0222F0"
  },
  {
@@ -55523,7 +55523,7 @@
    "sol05:022CF9"
   ],
   "jp": "俺に何か用か？\\E",
-  "en": "You want something from me?\\E",
+  "en": "Need something?\\E",
   "dup": "sol00:0222F0"
  },
  {
@@ -60596,7 +60596,7 @@
    "sol05:02624F"
   ],
   "jp": "どうもこの人、根本的に",
-  "en": "I get the feeling this guy's got",
+  "en": "I've got a feeling this guy's",
   "dup": "sol00:025862"
  },
  {
@@ -60612,7 +60612,7 @@
    "sol05:026269"
   ],
   "jp": "なんか間違っている気がする…\\E",
-  "en": "something wrong at a really basic level...\\E",
+  "en": "kinda missing the whole point...\\E",
   "dup": "sol00:025862"
  },
  {
@@ -68800,7 +68800,7 @@
    "sol05:02BAEC"
   ],
   "jp": "…でも、これはトカゲというより",
-  "en": "...But is that a lizard?",
+  "en": "...A False Mimic Lizard? That looks",
   "dup": "sol00:02B0FF"
  },
  {
@@ -68816,7 +68816,7 @@
    "sol05:02BB0E"
   ],
   "jp": "どう見てもクラゲ……\\E",
-  "en": "It's a jellyfish, from top to gizzard...\\E",
+  "en": "like a real live jellyfish to me...\\E",
   "dup": "sol00:02B0FF"
  },
  {
@@ -68960,7 +68960,7 @@
    "sol05:02BE99"
   ],
   "jp": "もう、勝手な行動をしちゃだめだゾ！！",
-  "en": "Now, no more running off on your own,",
+  "en": "No more running off on your own,",
   "dup": "sol00:02B4AC"
  },
  {
@@ -68976,7 +68976,7 @@
    "sol05:02BEC1"
   ],
   "jp": "さあ、擬態をといて、元の姿にお戻り\\E",
-  "en": "you naughty thing!! Come, drop the disguise\nand turn back to your true form!\\E",
+  "en": "you naughty thing!! Now, drop\nthe mimicry and turn back into yourself!\\E",
   "dup": "sol00:02B4AC"
  },
  {
@@ -71585,7 +71585,7 @@
    "sol05:02DA7F"
   ],
   "jp": "%S真面目で、火の神官みたいな人",
-  "en": "%SSerious as Fire's priest"
+  "en": "%SSerious like Holto-sama"
  },
  {
   "id": "sol00:02D0B4",
@@ -97180,7 +97180,7 @@
    "sol05:043B1B"
   ],
   "jp": "これがホントの、水もしたたる…\\K",
-  "en": "Talk about a man who's dripping with good l...\\K"
+  "en": "Talk about a man who's\ndripping with good loo...\\K"
  },
  {
   "id": "sol00:043157",
@@ -99716,7 +99716,7 @@
    "sol05:0454C5"
   ],
   "jp": "犯人は『怪盗クッツ』なんて名乗って",
-  "en": "The culprit is a dreadful nuisance,",
+  "en": "The culprit is a dreadful nuisance",
   "dup": "sol00:044AD8"
  },
  {
@@ -99732,7 +99732,7 @@
    "sol05:0454EB"
   ],
   "jp": "調子に乗ってる困った奴です\\K",
-  "en": "so full of himself that he goes\nby the name 'Phantom Thief Kutts.'\\K",
+  "en": "with quite an opinion of themselves,\ngoing by the name 'Phantom Thief Kutts.'\\K",
   "dup": "sol00:044AD8"
  },
  {
@@ -99764,7 +99764,7 @@
    "sol05:045523"
   ],
   "jp": "捕獲を試みたのですが…、まんまと",
-  "en": "turned out to capture him, but...",
+  "en": "turned out to catch the thief, but...",
   "dup": "sol00:044B1E"
  },
  {
@@ -99780,7 +99780,7 @@
    "sol05:045547"
   ],
   "jp": "逃げられてしまったんですわ！\\E",
-  "en": "he slipped right through our fingers!\\E",
+  "en": "Kutts slipped right through our fingers!\\E",
   "dup": "sol00:044B1E"
  },
  {
@@ -99844,7 +99844,7 @@
    "sol05:0455CB"
   ],
   "jp": "とはいえ、",
-  "en": "That said, he can't have",
+  "en": "That said, the culprit can't",
   "dup": "sol00:044BDE"
  },
  {
@@ -99860,7 +99860,7 @@
    "sol05:0455D9"
   ],
   "jp": "まだそう遠くへは行っていないでしょう\\E",
-  "en": "gotten very far yet.\\E",
+  "en": "have gotten very far yet.\\E",
   "dup": "sol00:044BDE"
  },
  {
@@ -99956,7 +99956,7 @@
    "sol05:045694"
   ],
   "jp": "犯人は怪しまれないように、つねに",
-  "en": "To avoid suspicion, the culprit has always",
+  "en": "To avoid suspicion, the culprit always",
   "dup": "sol00:044C9D"
  },
  {
@@ -99972,7 +99972,7 @@
    "sol05:0456B8"
   ],
   "jp": "変装して犯行に及んでいました\\K",
-  "en": "worn a disguise when committing his crimes.\\K",
+  "en": "wears a disguise when committing a theft.\\K",
   "dup": "sol00:044C9D"
  },
  {
@@ -100004,7 +100004,7 @@
    "sol05:0456F6"
   ],
   "jp": "兵士の格好をしていたそうです\\E",
-  "en": "he was dressed as a soldier.\\E",
+  "en": "the culprit was dressed as a soldier.\\E",
   "dup": "sol00:044CED"
  },
  {
@@ -100148,7 +100148,7 @@
    "sol05:045865"
   ],
   "jp": "そうしたら、た～っぷり",
-  "en": "And when you do, I'll teach him a lesson",
+  "en": "And when you do, I'll teach Kutts",
   "dup": "sol00:044E78"
  },
  {
@@ -100164,7 +100164,7 @@
    "sol05:04587F"
   ],
   "jp": "こらしめてやりますからね……　フフフ",
-  "en": "he'll never fooorget! Heh heh heh...",
+  "en": "a lesson to remeeember! Heh heh heh...",
   "dup": "sol00:044E78"
  },
  {
@@ -100340,7 +100340,7 @@
    "sol05:045A58"
   ],
   "jp": "フランソニアの外にいる兵士さんが怪しい",
-  "en": "So the soldier outside Fransonia",
+  "en": "So we're looking for someone dressed",
   "dup": "sol00:045047"
  },
  {
@@ -100356,7 +100356,7 @@
    "sol05:045A82"
   ],
   "jp": "っていう話だったけど……\\E",
-  "en": "is the suspicious one, but...\\E",
+  "en": "as a soldier outside Fransonia...\\E",
   "dup": "sol00:045047"
  },
  {
@@ -102428,7 +102428,7 @@
    "sol05:046ECD"
   ],
   "jp": "ち、ちがう…！！",
-  "en": "Y-you're wrong...!! I-I'm not",
+  "en": "Y-you're wrong...!!",
   "dup": "sol00:0464E0"
  },
  {
@@ -102444,7 +102444,7 @@
    "sol05:046EE1"
   ],
   "jp": "お、おれは、怪盗クッツみたいな",
-  "en": "into some weird shoe-collecting",
+  "en": "I-I'm not into collecting shoes like",
   "dup": "sol00:0464E0"
  },
  {
@@ -102460,7 +102460,7 @@
    "sol05:046F03"
   ],
   "jp": "変な靴集めの趣味はない～\\E",
-  "en": "hobby like Phantom Thief Kutts!\\E",
+  "en": "that weirdo Phantom Thief Kutts!\\E",
   "dup": "sol00:0464E0"
  },
  {
@@ -102713,7 +102713,7 @@
    "sol05:047172"
   ],
   "jp": "ラッキーハキモノ情報げ～～～～っと！",
-  "en": "GOT some lucky footwear newwws!!",
+  "en": "A hot tip on footwear! GOT iiiit!!",
   "dup": "sol00:046751"
  },
  {
@@ -111872,7 +111872,7 @@
    "sol05:04D78F"
   ],
   "jp": "……おねえちゃんたち",
-  "en": "...Who are you and",
+  "en": "...Who are you and your",
   "dup": "sol00:04CD94"
  },
  {
@@ -111888,7 +111888,7 @@
    "sol05:04D7A7"
   ],
   "jp": "だぁれ？\\E",
-  "en": "your friends, big sis?\\E",
+  "en": "friends, big sister?\\E",
   "dup": "sol00:04CD94"
  },
  {
@@ -112047,7 +112047,7 @@
    "sol05:04D91E"
   ],
   "jp": "くすりをくれた、おねえちゃん\\E",
-  "en": "Big Sis! The one who gave me my medicine.\\E",
+  "en": "Big Sister! The one who gave me my medicine.\\E",
   "dup": "sol00:04CF23"
  },
  {
@@ -112491,7 +112491,7 @@
    "sol05:04DCC5"
   ],
   "jp": "わーい、ありがとう",
-  "en": "Yaaay! Thank you,",
+  "en": "Yaaay! Thank you, big sister!",
   "dup": "sol00:04D2CA"
  },
  {
@@ -112507,7 +112507,7 @@
    "sol05:04DCDB"
   ],
   "jp": "おねえちゃんたち\\E",
-  "en": "big sis and everybody!\\E",
+  "en": "And everybody else, too!\\E",
   "dup": "sol00:04D2CA"
  },
  {
@@ -113079,7 +113079,7 @@
    "sol05:04E30E"
   ],
   "jp": "『おねえさんへ』と書かれた手紙がある\\E",
-  "en": "with 'To Big Sis' written on it.\\E",
+  "en": "with 'To Big Sister' written on it.\\E",
   "dup": "sol00:04D856"
  },
  {
@@ -113806,7 +113806,7 @@
    "sol05:04EA1A"
   ],
   "jp": "……ふふふ、あの子",
-  "en": "...Hee hee,",
+  "en": "...Oh, I'm so glad",
   "dup": "sol00:04E025"
  },
  {
@@ -113822,7 +113822,7 @@
    "sol05:04EA30"
   ],
   "jp": "元気になってくれたんですね\\E",
-  "en": "so she's gotten better.\\E",
+  "en": "she's feeling better.\\E",
   "dup": "sol00:04E025"
  },
  {
@@ -114414,7 +114414,7 @@
    "sol05:04EFF4"
   ],
   "jp": "……心の準備をしたらね\\E",
-  "en": "...Once I'm emotionally ready.\\E",
+  "en": "...Once I work up the neeerve.\\E",
   "dup": "sol00:04E5CB"
  },
  {
@@ -114859,7 +114859,7 @@
    "sol05:04F536"
   ],
   "jp": "そのまま、なかなか帰ってこないんだ",
-  "en": "And she still hasn't come home.",
+  "en": "And she still hasn't come home. I hope she's",
   "dup": "sol00:04EB49"
  },
  {
@@ -114875,7 +114875,7 @@
    "sol05:04F55C"
   ],
   "jp": "無事だといいけど…　%PN07ちゃん、",
-  "en": "I hope she's safe... %PN07-chan,",
+  "en": "safe... %PN07-chan, why don't you look",
   "dup": "sol00:04EB49"
  },
  {
@@ -114891,7 +114891,7 @@
    "sol05:04F581"
   ],
   "jp": "心当たりのある場所を探してみたら？\\E",
-  "en": "any idea where she might've gone?\\E",
+  "en": "in the places you think she might've gone?\\E",
   "dup": "sol00:04EB49"
  },
  {
@@ -115989,7 +115989,7 @@
    "sol05:0501FA"
   ],
   "jp": "うぅ……　\\E",
-  "en": "Uuugh...\\E"
+  "en": "Uuuh...\\E"
  },
  {
   "id": "sol00:04F841",
@@ -117991,7 +117991,7 @@
    "sol05:051755"
   ],
   "jp": "でもあなたが歩いた道を、私も旅をしてみて",
-  "en": "But as I traveled the same road you walked,",
+  "en": "But then I traveled the same road you did,",
   "dup": "sol00:050D68"
  },
  {
@@ -118007,7 +118007,7 @@
    "sol05:051781"
   ],
   "jp": "思ったわ　あなたは私が知らない",
-  "en": "I thought: you've been through all sorts",
+  "en": "and I realized... You've been through",
   "dup": "sol00:050D68"
  },
  {
@@ -118023,7 +118023,7 @@
    "sol05:0517A3"
   ],
   "jp": "色んな事を経験しているんだなって\\E",
-  "en": "of things that I know nothing about.\\E",
+  "en": "so many things I never even knew about.\\E",
   "dup": "sol00:050D68"
  },
  {
@@ -118070,7 +118070,7 @@
    "sol05:051800"
   ],
   "jp": "あなたが冒険者になりたいのなら",
-  "en": "If you want to be an adventurer,",
+  "en": "If you want to be an adventurer, I won't",
   "dup": "sol00:050E07"
  },
  {
@@ -118086,7 +118086,7 @@
    "sol05:051822"
   ],
   "jp": "私は止めません　あなたが自分の意思で",
-  "en": "I won't stop you. It's a wonderful",
+  "en": "stop you. I'm proud of you for making",
   "dup": "sol00:050E07"
  },
  {
@@ -118102,7 +118102,7 @@
    "sol05:05184A"
   ],
   "jp": "行動するのは素晴らしいことだから\\K",
-  "en": "thing for you to act of your own will.\\K",
+  "en": "up your own mind and following through.\\K",
   "dup": "sol00:050E07"
  },
  {
@@ -118245,7 +118245,7 @@
    "sol05:051967"
   ],
   "jp": "うん　よろしい",
-  "en": "Mm. Very good.",
+  "en": "Mm. That's better.",
   "dup": "sol00:050F6E"
  },
  {
@@ -118261,7 +118261,7 @@
    "sol05:051979"
   ],
   "jp": "頑張るのよ！\\E",
-  "en": "Now, do your best!\\E",
+  "en": "Now go give it your all!\\E",
   "dup": "sol00:050F6E"
  },
  {
@@ -118293,7 +118293,7 @@
    "sol05:0519BD"
   ],
   "jp": "依頼は完了だよ…\\E",
-  "en": "That wraps up my request...\\E",
+  "en": "That's it for my request...\\E",
   "dup": "sol00:050FB6"
  },
  {
@@ -130416,7 +130416,7 @@
    "sol05:05D0AE"
   ],
   "jp": "依頼人の兵士さんはリウレーシアの",
-  "en": "The client, a soldier,",
+  "en": "The client, a temple guard,",
   "dup": "sol00:05C6C1"
  },
  {
@@ -136984,7 +136984,7 @@
    "sol05:062D4D"
   ],
   "jp": "……",
-  "en": ".........Dun",
+  "en": ".........Oh,",
   "dup": "sol00:06235A"
  },
  {
@@ -137000,7 +137000,7 @@
    "sol05:062D55"
   ],
   "jp": "………がびーん\\E",
-  "en": "dun duuun!\\E",
+  "en": "nooooo...\\E",
   "dup": "sol00:06235A"
  },
  {
@@ -138782,7 +138782,7 @@
    "sol05:063DCC"
   ],
   "jp": "今のが例の、洞窟の怪物だったのですね…",
-  "en": "So that was the monster of the cave...",
+  "en": "So that was the monster they told us about...",
   "dup": "sol00:0633DF"
  },
  {
@@ -138798,7 +138798,7 @@
    "sol05:063DF6"
   ],
   "jp": "とにかく、早くダリアディルに戻って",
-  "en": "In any case, let's hurry back",
+  "en": "We must hurry back to Dahliadil",
   "dup": "sol00:0633DF"
  },
  {
@@ -138814,7 +138814,7 @@
    "sol05:063E1C"
   ],
   "jp": "この人の手当をしましょう\\E",
-  "en": "to Dahliadil and get this person treated.\\E",
+  "en": "and get this poor man some help!\\E",
   "dup": "sol00:0633DF"
  },
  {
@@ -145233,7 +145233,7 @@
    "sol05:069282"
   ],
   "jp": "うわああ、なんてお約束なんだ～！\\E",
-  "en": "Waaah, I totally saw that comiiing!\\E"
+  "en": "Waaah! Right on cue, every tiiime!\\E"
  },
  {
   "id": "sol00:0688D8",
@@ -146668,7 +146668,7 @@
    "sol05:06A806"
   ],
   "jp": "%S階段を下りて港の反対側の方向へ……",
-  "en": "%SHead away from the harbor"
+  "en": "%SDown, away from the port"
  },
  {
   "id": "sol00:069E41",
@@ -147004,7 +147004,7 @@
    "sol05:06AC79"
   ],
   "jp": "階段を下りて港の反対側の方向へ……\\E",
-  "en": "Head away from the harbor once\nyou're down the stairs......\\E"
+  "en": "Down, away from the port... Once you're down\nthe stairs, head away from the harbor......\\E"
  },
  {
   "id": "sol00:06A360",
@@ -148663,7 +148663,7 @@
    "sol05:06BEC4"
   ],
   "jp": "隊長さんに報告しにいこうよ！\\E",
-  "en": "report to the captain!\\E",
+  "en": "report to the chief!\\E",
   "dup": "sol00:06B4C9"
  },
  {
@@ -148711,7 +148711,7 @@
    "sol05:06BF5B"
   ],
   "jp": "私は大丈夫ですから、",
-  "en": "I'm quite all right, so please,",
+  "en": "I'm quite all right, so please",
   "dup": "sol00:06B56E"
  },
  {
@@ -148727,7 +148727,7 @@
    "sol05:06BF73"
   ],
   "jp": "どうかこの事を、街の治安を守る",
-  "en": "tell the captain who keeps the peace",
+  "en": "tell the chief of the temple",
   "dup": "sol00:06B56E"
  },
  {
@@ -148743,7 +148743,7 @@
    "sol05:06BF95"
   ],
   "jp": "隊長さんに伝えてくださいね\\E",
-  "en": "in this city about what happened.\\E",
+  "en": "guards what happened.\\E",
   "dup": "sol00:06B56E"
  },
  {
@@ -152076,7 +152076,7 @@
    "sol05:06E189"
   ],
   "jp": "最初からここにはないよ",
-  "en": "It was never here to begin with!",
+  "en": "It was gone before you even got here!",
   "dup": "sol00:06D79C"
  },
  {
@@ -152092,7 +152092,7 @@
    "sol05:06E1A3"
   ],
   "jp": "だって、もうボク達が持ってるから\\E",
-  "en": "'Cause we've already got it.\\E",
+  "en": "'Cause we've already got it!\\E",
   "dup": "sol00:06D79C"
  },
  {
@@ -154746,7 +154746,7 @@
    "sol05:070038"
   ],
   "jp": "%PN00さんと%PN05さんが",
-  "en": "Are they siblings? %PN00-san",
+  "en": "%PN00-san and %PN05-san...",
   "dup": "sol00:06F64B"
  },
  {
@@ -154762,7 +154762,7 @@
    "sol05:070052"
   ],
   "jp": "兄弟ってことですか？\\E",
-  "en": "and %PN05-san, I mean.\\E",
+  "en": "Are they brother and sister?\\E",
   "dup": "sol00:06F64B"
  },
  {
@@ -156356,7 +156356,7 @@
    "sol05:0712AD"
   ],
   "jp": "そうだ　ウィードは",
-  "en": "That's right. Two men shared",
+  "en": "Aye. Weed was one swordsman...",
   "dup": "sol00:0708B0"
  },
  {
@@ -156372,7 +156372,7 @@
    "sol05:0712C3"
   ],
   "jp": "二人で一人の剣士なのだ\\K",
-  "en": "the identity of a single swordsman, Weed.\\K",
+  "en": "and it took two men to be him.\\K",
   "dup": "sol00:0708B0"
  },
  {
@@ -157114,7 +157114,7 @@
    "sol05:071A99"
   ],
   "jp": "%Sいやあ、ウィードさんは",
-  "en": "%SMy, Weed-san's judgment!"
+  "en": "%SMy, Weed-san showed"
  },
  {
   "id": "sol00:0710C8",
@@ -157144,7 +157144,7 @@
    "sol05:071AEA"
   ],
   "jp": "いやあ、ウィードさんは",
-  "en": "Now that's good sense!",
+  "en": "My, Weed-san showed",
   "dup": "sol00:0710FD"
  },
  {
@@ -157160,7 +157160,7 @@
    "sol05:071B04"
   ],
   "jp": "素晴らしい判断力をお持ちですねえ！\\E",
-  "en": "My hat's off to Weed-san!\\E",
+  "en": "simply splendid judgment!\\E",
   "dup": "sol00:0710FD"
  },
  {
@@ -157192,7 +157192,7 @@
    "sol05:071B5F"
   ],
   "jp": "地位を得たいとは…　まあ、",
-  "en": "Well, I can't say I don't",
+  "en": "Well, I must admit, I can",
   "dup": "sol00:071154"
  },
  {
@@ -157208,7 +157208,7 @@
    "sol05:071B7D"
   ],
   "jp": "気持ちはわからないでもないですが…\\E",
-  "en": "understand the feeling...\\E",
+  "en": "appreciate the temptation...\\E",
   "dup": "sol00:071154"
  },
  {
@@ -157427,7 +157427,7 @@
    "sol05:071DD5"
   ],
   "jp": "しかしやつらに転機が訪れた",
-  "en": "But then a turning point came for them.",
+  "en": "But then something happened that",
   "dup": "sol00:0713D8"
  },
  {
@@ -157443,7 +157443,7 @@
    "sol05:071DF3"
   ],
   "jp": "子供が…　おぬしらが生まれたのだ\\K",
-  "en": "Children were born... namely, the two of you.\\K",
+  "en": "changed everything for those two.\nThey had children... The two of you.\\K",
   "dup": "sol00:0713D8"
  },
  {
@@ -157459,7 +157459,7 @@
    "sol05:071E19"
   ],
   "jp": "そしてウィードは関係を解消し、",
-  "en": "And so the Weeds dissolved their",
+  "en": "So the two Weeds went their separate ways",
   "dup": "sol00:07142C"
  },
  {
@@ -157475,7 +157475,7 @@
    "sol05:071E3B"
   ],
   "jp": "名前を変え、新たな冒険者として",
-  "en": "partnership, changed their names,",
+  "en": "and took new names. They're out there",
   "dup": "sol00:07142C"
  },
  {
@@ -157491,7 +157491,7 @@
    "sol05:071E5D"
   ],
   "jp": "やり直しているのだ\\E",
-  "en": "and started over as new adventurers.\\E",
+  "en": "making a fresh start as adventurers.\\E",
   "dup": "sol00:07142C"
  },
  {
@@ -158486,7 +158486,7 @@
    "sol05:072A24"
   ],
   "jp": "でも、冒険者を続けていたら",
-  "en": "But if I keep on being an adventurer,",
+  "en": "But if I keep adventuring, I just",
   "dup": "sol00:072037"
  },
  {
@@ -158502,7 +158502,7 @@
    "sol05:072A42"
   ],
   "jp": "きっといつか、会える気がする\\K",
-  "en": "I feel like I'll get to meet him someday.\\K",
+  "en": "know I'll see him again someday.\\K",
   "dup": "sol00:072037"
  },
  {
@@ -158810,7 +158810,7 @@
    "sol05:072D6A"
   ],
   "jp": "…でも、きっと冒険者を続けていれば",
-  "en": "...But if I keep on being an adventurer,",
+  "en": "...But hey, if we keep adventuring,",
   "dup": "sol00:07237D"
  },
  {
@@ -158826,7 +158826,7 @@
    "sol05:072D90"
   ],
   "jp": "いつか会えるんじゃないか？　って思うんだ\\K",
-  "en": "I bet I'll get to meet him someday.\nThat's what I think, anyway.\\K",
+  "en": "I bet we'll run into them someday!\\K",
   "dup": "sol00:07237D"
  },
  {
@@ -158890,7 +158890,7 @@
    "sol05:072E4B"
   ],
   "jp": "%Sそうね、血は繋がってないけど…",
-  "en": "%SRight, not by blood, but"
+  "en": "%SWe're not related, but..."
  },
  {
   "id": "sol00:0724AF",
@@ -158905,7 +158905,7 @@
    "sol05:072E9C"
   ],
   "jp": "そうね、血は繋がってないけど…",
-  "en": "Right, not by blood, but... maybe we",
+  "en": "We're not related, but... maybe we",
   "dup": "sol00:0724AF"
  },
  {
@@ -159127,7 +159127,7 @@
    "sol05:07311E"
   ],
   "jp": "でも、ボクらに不思議な縁が",
-  "en": "But it's a fact that there's",
+  "en": "Still, there's something kinda",
   "dup": "sol00:072731"
  },
  {
@@ -159143,7 +159143,7 @@
    "sol05:07313C"
   ],
   "jp": "あるのは事実だよな\\E",
-  "en": "some strange bond between us.\\E",
+  "en": "special tying us together, huh?\\E",
   "dup": "sol00:072731"
  },
  {
@@ -160935,7 +160935,7 @@
    "sol05:0755EC"
   ],
   "jp": "え～と、何かこんなものが",
-  "en": "Ummm, it looks like something",
+  "en": "Ummm, it looks like",
   "dup": "sol00:074BFF"
  },
  {
@@ -160951,7 +160951,7 @@
    "sol05:075608"
   ],
   "jp": "届いているみたい\\E",
-  "en": "like this came for you.\\E",
+  "en": "this came for you.\\E",
   "dup": "sol00:074BFF"
  },
  {
@@ -162661,7 +162661,7 @@
    "sol05:0788EC"
   ],
   "jp": "えー、なになに…　依頼人の兵士さんは",
-  "en": "Ummm, let's see... The client,",
+  "en": "Ummm, let's see... The client, a soldier,",
   "dup": "sol00:077EFF"
  },
  {
@@ -162677,7 +162677,7 @@
    "sol05:078914"
   ],
   "jp": "ギルドの外で待ってるから来てくれ…",
-  "en": "a soldier, says, 'I'm waiting outside",
+  "en": "says, 'I'm waiting outside the guild.",
   "dup": "sol00:077EFF"
  },
  {
@@ -162693,7 +162693,7 @@
    "sol05:07893A"
   ],
   "jp": "ですって！　いってらっしゃい！\\E",
-  "en": "the guild, please come'! Off you go!\\E",
+  "en": "Come see me!' Off you go!\\E",
   "dup": "sol00:077EFF"
  },
  {
@@ -163188,7 +163188,7 @@
    "sol05:07913F"
   ],
   "jp": "Ｓ級冒険者向き　報酬:世界樹の馬車",
-  "en": "S-Rank -- Reward: World Tree Wagon",
+  "en": "S-Rank -- Reward: World Tree Wagon.",
   "dup": "sol00:078752"
  },
  {
@@ -163204,7 +163204,7 @@
    "sol05:079164"
   ],
   "jp": "依頼主　冒険者%PN08",
-  "en": "Client: Adventurer %PN08",
+  "en": "Client: Adventurer %PN08.",
   "dup": "sol00:078752"
  },
  {
@@ -163220,7 +163220,7 @@
    "sol05:07917B"
   ],
   "jp": "かつての執事、トッドを探してほしい\\K",
-  "en": "Please find Todd, my former butler\\K",
+  "en": "Please find Todd, my former butler.\\K",
   "dup": "sol00:078752"
  },
  {
@@ -163924,7 +163924,7 @@
    "sol05:07A530"
   ],
   "jp": "上級冒険者向き　報酬:1200 SOL",
-  "en": "Expert -- Reward: 1200 SOL",
+  "en": "Expert -- Reward: 1200 SOL.",
   "dup": "sol00:079B43"
  },
  {
@@ -163940,7 +163940,7 @@
    "sol05:07A551"
   ],
   "jp": "依頼主　ダリアディル武器屋",
-  "en": "Client: Dahliadil Weapon Shop",
+  "en": "Client: Dahliadil Weapon Shop.",
   "dup": "sol00:079B43"
  },
  {
@@ -163956,7 +163956,7 @@
    "sol05:07A56F"
   ],
   "jp": "鉱石を採掘し、武器屋に届けよ\\K",
-  "en": "Mine ore, take it to the weapon shop\\K",
+  "en": "Mine ore and deliver it to the weapon shop.\\K",
   "dup": "sol00:079B43"
  },
  {
@@ -164962,7 +164962,7 @@
    "sol05:07BC8B"
   ],
   "jp": "修理した馬車のパーツを運んでほしいみたい",
-  "en": "It seems they want some repaired wagon parts",
+  "en": "They want some repaired wagon",
   "dup": "sol00:07B29E"
  },
  {
@@ -164978,7 +164978,7 @@
    "sol05:07BCB7"
   ],
   "jp": "まずは、フランソニアの宿屋で待ってる",
-  "en": "delivered. First, hear the story from the",
+  "en": "parts delivered. First, talk",
   "dup": "sol00:07B29E"
  },
  {
@@ -164994,7 +164994,7 @@
    "sol05:07BCDF"
   ],
   "jp": "依頼人さんに話を聞いてね\\E",
-  "en": "client, who's waiting at the inn in Fransonia.\\E",
+  "en": "to the client at the inn in Fransonia.\\E",
   "dup": "sol00:07B29E"
  },
  {
@@ -165010,7 +165010,7 @@
    "sol05:07BD3D"
   ],
   "jp": "中級冒険者向き 　報酬:5000 SOL",
-  "en": "Skilled -- Reward: 5000 SOL",
+  "en": "Skilled -- Reward: 5000 SOL.",
   "dup": "sol00:07B350"
  },
  {
@@ -165026,7 +165026,7 @@
    "sol05:07BD5F"
   ],
   "jp": "依頼主　狩人の村　村長",
-  "en": "Client: Chief of the Hunters' Village",
+  "en": "Client: Chief of the Hunters' Village.",
   "dup": "sol00:07B350"
  },
  {
@@ -165042,7 +165042,7 @@
    "sol05:07BD79"
   ],
   "jp": "村に逃げ込んだ泥棒を捕まえて欲しい\\K",
-  "en": "Catch a thief hiding in our village\\K",
+  "en": "Catch the thief who fled into our village.\\K",
   "dup": "sol00:07B350"
  },
  {
@@ -165090,7 +165090,7 @@
    "sol05:07BE91"
   ],
   "jp": "歩道の側の整備員さんに話を聞いてね！\\E",
-  "en": "Go and hear the story from\nthe maintenance worker by the walkway!\\E"
+  "en": "Go talk to the maintenance\nworker by the walkway!\\E"
  },
  {
   "id": "sol00:07B57D",
@@ -165185,7 +165185,7 @@
    "sol05:07C15E"
   ],
   "jp": "フランソニアの宿屋の１階、左の部屋に",
-  "en": "The Safety Association client is in the left",
+  "en": "The Safety Association client is",
   "dup": "sol00:07B771"
  },
  {
@@ -165201,7 +165201,7 @@
    "sol05:07C186"
   ],
   "jp": "安全協会の方が待ってるそうだから",
-  "en": "room on the first floor of Fransonia's inn.",
+  "en": "in the left room on the first floor",
   "dup": "sol00:07B771"
  },
  {
@@ -165217,7 +165217,7 @@
    "sol05:07C1AA"
   ],
   "jp": "話を聞いて、力になってあげてね\\E",
-  "en": "Go hear the story and help out, okay?\\E",
+  "en": "of Fransonia's inn. Go see how you can help!\\E",
   "dup": "sol00:07B771"
  },
  {
@@ -165361,7 +165361,7 @@
    "sol05:07C578"
   ],
   "jp": "依頼人さんは、フランソニアの診療所の前で",
-  "en": "They say the client is waiting in",
+  "en": "They say the client is waiting in front of the",
   "dup": "sol00:07BB8B"
  },
  {
@@ -165377,7 +165377,7 @@
    "sol05:07C5A4"
   ],
   "jp": "待っているそうよ　お話を聞きに行ってね\\E",
-  "en": "front of the clinic in Fransonia.\nGo and hear the story there.\\E",
+  "en": "clinic in Fransonia. Go ask for the details.\\E",
   "dup": "sol00:07BB8B"
  },
  {
@@ -165393,7 +165393,7 @@
    "sol05:07C67A"
   ],
   "jp": "%PN07さんのお母様には",
-  "en": "Have you already been to see",
+  "en": "Have you been to see %PN07-san's",
   "dup": "sol00:07BC8D"
  },
  {
@@ -165409,7 +165409,7 @@
    "sol05:07C693"
   ],
   "jp": "もう会ってきたのかしら？",
-  "en": "%PN07-san's mother? Go with her",
+  "en": "mother yet? Make sure you",
   "dup": "sol00:07BC8D"
  },
  {
@@ -165425,7 +165425,7 @@
    "sol05:07C6AF"
   ],
   "jp": "しっかり謝ってきてあげてね\\E",
-  "en": "and make sure she gets a proper apology.\\E",
+  "en": "apologize to her properly, okay?\\E",
   "dup": "sol00:07BC8D"
  },
  {
@@ -166938,7 +166938,7 @@
    "sol05:07E189"
   ],
   "jp": "よおし、じゃあ、このボタンを～\\K",
-  "en": "Allll right, then I just\ntake this button aaand...\\K",
+  "en": "Allll right, now I just\npress this button aaand...\\K",
   "dup": "sol00:07D78A"
  },
  {
@@ -167546,7 +167546,7 @@
    "sol05:07E9D6"
   ],
   "jp": "もう一度行って、同じところに繋がっているとは",
-  "en": "If you go again, there's no telling",
+  "en": "There's no telling whether it'll lead",
   "dup": "sol00:07DFD7"
  },
  {
@@ -167562,7 +167562,7 @@
    "sol05:07EA06"
   ],
   "jp": "限らないよねえ？　さあ、頼んだよお～\\E",
-  "en": "it'll lead to the same place, is there?\nCome on, I'm counting on youuu!\\E",
+  "en": "to the same place next time, is there?\nCome on, I'm counting on youuu!\\E",
   "dup": "sol00:07DFD7"
  },
  {
@@ -167814,7 +167814,7 @@
    "sol05:07ED37"
   ],
   "jp": "ちょっとお～！",
-  "en": "Hey, wait a minute! You try",
+  "en": "Hey! Put yourself in my shoes!",
   "dup": "sol00:07E34A"
  },
  {
@@ -167830,7 +167830,7 @@
    "sol05:07ED49"
   ],
   "jp": "次どこに飛ばされるか",
-  "en": "being the one who's scared stiff",
+  "en": "I'm scared stiff wondering where",
   "dup": "sol00:07E34A"
  },
  {
@@ -167846,7 +167846,7 @@
    "sol05:07ED61"
   ],
   "jp": "ヒヤヒヤしてる身にもなってよ！\\E",
-  "en": "about where she'll end up next!\\E",
+  "en": "that thing's gonna send me next!\\E",
   "dup": "sol00:07E34A"
  },
  {
@@ -167907,7 +167907,7 @@
    "sol05:07EE5F"
   ],
   "jp": "ええ～！　もういいじゃなぁい！\\E",
-  "en": "Whaaat!? Hasn't it been enough alreadyyy!?\\E"
+  "en": "Whaaat!? Haven't we done enough alreadyyy!?\\E"
  },
  {
   "id": "sol00:07E4AD",
@@ -168064,7 +168064,7 @@
    "sol05:07F003"
   ],
   "jp": "さあさあ、がんばれがんばれ～",
-  "en": "Come on, come on, you can do iiit! ......",
+  "en": "Come on, come on, you can do iiit!",
   "dup": "sol00:07E604"
  },
  {
@@ -168080,7 +168080,7 @@
    "sol05:07F023"
   ],
   "jp": "……　あれえ、目がこわいよ～？\\E",
-  "en": "Huuuh? Why are you looking at me so scaaary?\\E",
+  "en": "...Huuuh? What's with the scaaary looks?\\E",
   "dup": "sol00:07E604"
  },
  {
@@ -169784,7 +169784,7 @@
    "sol05:07FF87"
   ],
   "jp": "うん、……大丈夫みたい！",
-  "en": "Yes, ......these look just fine!",
+  "en": "Yes... These look just fine!",
   "dup": "sol00:07F592"
  },
  {
@@ -171921,7 +171921,7 @@
    "sol05:081BB4"
   ],
   "jp": "確かに酒場で、怪魚の噂を聞いたのだ！",
-  "en": "I'm sure I heard the rumor of the odd fish at",
+  "en": "I'm sure I heard about the odd fish",
   "dup": "sol00:0811BB"
  },
  {
@@ -171937,7 +171937,7 @@
    "sol05:081BDC"
   ],
   "jp": "ぬおお、武者震いが止まらん！",
-  "en": "a tavern! Nooo, I can't stop trembling with",
+  "en": "at the tavern! Ooooh, I'm shaking with",
   "dup": "sol00:0811BB"
  },
  {
@@ -171953,7 +171953,7 @@
    "sol05:081BFC"
   ],
   "jp": "さあ、怪魚を私の元に早く…！\\E",
-  "en": "excitement! Bring me the odd fish, quickly...!\\E",
+  "en": "excitement! Hurry, bring it to me!\\E",
   "dup": "sol00:0811BB"
  },
  {
@@ -173891,7 +173891,7 @@
    "sol05:082D48"
   ],
   "jp": "そういえば、遠征に来た",
-  "en": "Come to think of it, I hit it off with a",
+  "en": "I hit it off with a soldier from",
   "dup": "sol00:082349"
  },
  {
@@ -173907,7 +173907,7 @@
    "sol05:082D62"
   ],
   "jp": "ガリアリアの兵士と意気投合して",
-  "en": "Galiaria soldier who was here on duty. We went",
+  "en": "Galiaria here on an expedition.",
   "dup": "sol00:082349"
  },
  {
@@ -173923,7 +173923,7 @@
    "sol05:082D84"
   ],
   "jp": "一緒に飲んだ時、怪魚の話をしたような…\\E",
-  "en": "drinkin', and I think we talked odd fish...\\E",
+  "en": "Think we talked about odd fish over drinks...\\E",
   "dup": "sol00:082349"
  },
  {
@@ -174625,7 +174625,7 @@
    "sol05:083313"
   ],
   "jp": "オレの兜と剣を奪って酒樽に突き刺したり",
-  "en": "He grabbed my helmet and sword, stabbed a wine",
+  "en": "He jammed my helmet and sword into",
   "dup": "sol00:082926"
  },
  {
@@ -174641,7 +174641,7 @@
    "sol05:08333D"
   ],
   "jp": "中に入って転がって『これが怪魚だー！』とか",
-  "en": "barrel, rolled around inside it yelling 'I'm",
+  "en": "a wine barrel, climbed in and rolled out",
   "dup": "sol00:082926"
  },
  {
@@ -174657,7 +174657,7 @@
    "sol05:08336B"
   ],
   "jp": "叫びながら店を飛び出してったんだ！\\K",
-  "en": "the odd fish!', and ran out of the place!\\K",
+  "en": "of the bar yelling, 'Behold the odd fish!'\\K",
   "dup": "sol00:082926"
  },
  {
@@ -174926,7 +174926,7 @@
    "sol05:083588"
   ],
   "jp": "全部イデリーのせいだけどな！\\E",
-  "en": "Not that it isn't all Idelly's fault!\\E",
+  "en": "It's all Idelly's fault, though!\\E",
   "dup": "sol00:082B6B"
  },
  {
@@ -175118,7 +175118,7 @@
    "sol05:08372F"
   ],
   "jp": "代金を立て替えてくれるのか？\\E",
-  "en": "You'll cover the money for me?\\E",
+  "en": "You'll cover the bill for me?\\E",
   "dup": "sol00:082D34"
  },
  {
@@ -175550,7 +175550,7 @@
    "sol05:083B87"
   ],
   "jp": "調査の方、どうぞよろしくお願いしますね！\\E",
-  "en": "Please do take good care\nof that investigation for me!\\E",
+  "en": "I'm counting on you to look into it for me!\\E",
   "dup": "sol00:08318C"
  },
  {
@@ -175728,7 +175728,7 @@
    "sol05:083DA2"
   ],
   "jp": "%S何か落ちてないか付近を探す",
-  "en": "%SSearch nearby for clues"
+  "en": "%SCheck the ground nearby"
  },
  {
   "id": "sol00:0833D5",
@@ -177016,7 +177016,7 @@
    "sol05:084CD8"
   ],
   "jp": "ああ、兵士さん……",
-  "en": "Oh no, Mr. Soldier...... %PN10-san...",
+  "en": "Oh no, the poor guard......",
   "dup": "sol00:0842EB"
  },
  {
@@ -177032,7 +177032,7 @@
    "sol05:084CEE"
   ],
   "jp": "%PN10さん…　何がしたかったんですか？\\E",
-  "en": "What were you trying to do?\\E",
+  "en": "%PN10-san... What were you trying to do?\\E",
   "dup": "sol00:0842EB"
  },
  {
@@ -177520,7 +177520,7 @@
    "sol05:085338"
   ],
   "jp": "ここって一般の人は来ちゃいけないんじゃ…",
-  "en": "Aren't regular people not allowed",
+  "en": "Hey, isn't this place off-limits",
   "dup": "sol00:08494B"
  },
  {
@@ -177536,7 +177536,7 @@
    "sol05:085364"
   ],
   "jp": "それに、しゃっくりって…！？",
-  "en": "in here...? And hiccups...!?",
+  "en": "to the public...? And hiccups...!?",
   "dup": "sol00:08494B"
  },
  {
@@ -179658,7 +179658,7 @@
    "sol05:086F26"
   ],
   "jp": "%S%PN02の過去を聞く",
-  "en": "%SHear %PN02's past"
+  "en": "%SHear %PN02's story"
  },
  {
   "id": "sol00:086580",
@@ -179849,7 +179849,7 @@
    "sol05:0870AB"
   ],
   "jp": "だがある日、俺がヘマをしたせいで",
-  "en": "But one day I botched things, and because",
+  "en": "But one day I messed up,",
   "dup": "sol00:0866BE"
  },
  {
@@ -179865,7 +179865,7 @@
    "sol05:0870CF"
   ],
   "jp": "親父さんが帰らぬ人になってしまった…\\K",
-  "en": "of it, her old man never came home again...\\K",
+  "en": "and it cost her old man his life...\\K",
   "dup": "sol00:0866BE"
  },
  {
@@ -180168,7 +180168,7 @@
    "sol05:087381"
   ],
   "jp": "さあ、これで",
-  "en": "Well, that's the end",
+  "en": "Well, that takes care",
   "dup": "sol00:086994"
  },
  {
@@ -180184,7 +180184,7 @@
    "sol05:087391"
   ],
   "jp": "俺からの依頼は終了だ",
-  "en": "of my request.",
+  "en": "of my little job.",
   "dup": "sol00:086994"
  },
  {
@@ -180200,7 +180200,7 @@
    "sol05:0873A9"
   ],
   "jp": "ありがとうな\\E",
-  "en": "Thank you.\\E",
+  "en": "Thanks a lot.\\E",
   "dup": "sol00:086994"
  },
  {
@@ -180975,7 +180975,7 @@
    "sol05:087BEC"
   ],
   "jp": "もちろん、言葉通りの意味です",
-  "en": "Exactly what it says, of course.",
+  "en": "I meant exactly what I said, of course.",
   "dup": "sol00:0871EF"
  },
  {
@@ -180991,7 +180991,7 @@
    "sol05:087C0C"
   ],
   "jp": "ねぇ、%PN02さん\\E",
-  "en": "Isn't that so, %PN02-san?\\E",
+  "en": "Isn't that right, %PN02-san?\\E",
   "dup": "sol00:0871EF"
  },
  {
@@ -182047,7 +182047,7 @@
    "sol05:088A1B"
   ],
   "jp": "コホン、取り乱してすみません\\K",
-  "en": "Ahem. Forgive me, I lost my composure.\\K",
+  "en": "Ahem. Forgive me for losing my composure.\\K",
   "dup": "sol00:08801E"
  },
  {
@@ -183071,7 +183071,7 @@
    "sol05:08934B"
   ],
   "jp": "その私を付回している人ですが…　",
-  "en": "About the person who's been following me...",
+  "en": "About the person following me...",
   "dup": "sol00:08895E"
  },
  {
@@ -183087,7 +183087,7 @@
    "sol05:08936F"
   ],
   "jp": "いつも私の行き先を聞きつけると、",
-  "en": "Whenever he hears where I'm going,",
+  "en": "Whenever they hear where I'm going,",
   "dup": "sol00:08895E"
  },
  {
@@ -183103,7 +183103,7 @@
    "sol05:089393"
   ],
   "jp": "先回りするか、後ろからついてくるんです…\\K",
-  "en": "he gets there first, or trails behind me...\\K",
+  "en": "they get there first or follow me there.\\K",
   "dup": "sol00:08895E"
  },
  {
@@ -183151,7 +183151,7 @@
    "sol05:089407"
   ],
   "jp": "うまくおびきだせるよう、",
-  "en": "Let's %P1walk slowly%P0 on our way there,",
+  "en": "Let's %P1walk slowly%P0 on our way",
   "dup": "sol00:088A1A"
  },
  {
@@ -183167,7 +183167,7 @@
    "sol05:089423"
   ],
   "jp": "%P1ゆっくり歩いて%P0向かいましょう\\E",
-  "en": "so that we can lure him out.\\E",
+  "en": "there so we can lure them out.\\E",
   "dup": "sol00:088A1A"
  },
  {
@@ -183293,7 +183293,7 @@
    "sol05:0895CD"
   ],
   "jp": "そんなバカな！！",
-  "en": "That can't be!! I mean,",
+  "en": "That can't be!!",
   "dup": "sol00:088BD0"
  },
  {
@@ -183309,7 +183309,7 @@
    "sol05:0895E1"
   ],
   "jp": "だっていつもは…っ　…あれ…！？\\K",
-  "en": "he always... ...Huh...!?\\K",
+  "en": "But usually... ...Huh...!?\\K",
   "dup": "sol00:088BD0"
  },
  {
@@ -185131,7 +185131,7 @@
    "sol05:08AC07"
   ],
   "jp": "まあ……",
-  "en": "Well... All. In.",
+  "en": "Well... I. Was. Dressed.",
   "dup": "sol00:08A21A"
  },
  {
@@ -185147,7 +185147,7 @@
    "sol05:08AC13"
   ],
   "jp": "女　装　で　す　け　ど　ね　！\\E",
-  "en": "Women's. Clothes. Though!\\E",
+  "en": "As. A. Woman. Though!\\E",
   "dup": "sol00:08A21A"
  },
  {
@@ -185767,7 +185767,7 @@
    "sol05:08B475"
   ],
   "jp": "そうかい！　よくきてくれたね！",
-  "en": "Are you now! I'm so glad you came!",
+  "en": "Oh, good! I'm glad you came!",
   "dup": "sol00:08AA7C"
  },
  {
@@ -185783,7 +185783,7 @@
    "sol05:08B497"
   ],
   "jp": "早速で悪いのだけれど、うちのじいさんを",
-  "en": "Sorry to rush you, but I need my grandpa",
+  "en": "Sorry to rush you, but please bring the old",
   "dup": "sol00:08AA7C"
  },
  {
@@ -185799,7 +185799,7 @@
    "sol05:08B4C1"
   ],
   "jp": "夕飯までに、迷いの森から連れ戻してほしいんだよ\\E",
-  "en": "back from the Lost Woods by suppertime.\\E",
+  "en": "man back from the Lost Woods by supper.\\E",
   "dup": "sol00:08AA7C"
  },
  {
@@ -185926,7 +185926,7 @@
    "sol05:08B5EB"
   ],
   "jp": "おじいさんの体は、なんともないんですか？\\E",
-  "en": "There's nothing wrong with\nyour grandfather at all?\\E"
+  "en": "Is there really nothing wrong with him?\\E"
  },
  {
   "id": "sol00:08AC2E",
@@ -186080,7 +186080,7 @@
    "sol05:08B99C"
   ],
   "jp": "うちのじいさんのこと、頼んだよ",
-  "en": "Take care of my grandpa for me, now.",
+  "en": "Look after the old man for me, now.",
   "dup": "sol00:08ACF9"
  },
  {
@@ -186214,7 +186214,7 @@
    "sol05:08B833"
   ],
   "jp": "…うちのじいさんが、迷惑かけるね\\K",
-  "en": "my grandpa's giving you so much trouble.\\K",
+  "en": "the old man's giving you so much trouble.\\K",
   "dup": "sol00:08ADF8"
  },
  {
@@ -187009,7 +187009,7 @@
    "sol05:08C139"
   ],
   "jp": "じいさん、ひょっとして帰りたくないのか？\\E",
-  "en": "Hey, old man, is it that\nyou don't wanna go home?\\E"
+  "en": "Hey, old man, you just\ndon't wanna go home, huh?\\E"
  },
  {
   "id": "sol00:08B791",
@@ -187495,7 +187495,7 @@
    "sol05:08C723"
   ],
   "jp": "頑固なじいさんに…",
-  "en": "To this stubborn old man, I'll..."
+  "en": "How should I handle this stubborn old man...?"
  },
  {
   "id": "sol00:08BD4C",
@@ -187525,7 +187525,7 @@
    "sol05:08C743"
   ],
   "jp": "%S励ます",
-  "en": "%SGive encouragement"
+  "en": "%SEncourage him"
  },
  {
   "id": "sol00:08BD62",
@@ -188282,7 +188282,7 @@
    "sol05:08CF26"
   ],
   "jp": "……は？　じいさんを怒らせて",
-  "en": "...What? You made Grandpa angry,",
+  "en": "...What? You made the old man angry,",
   "dup": "sol00:08C52D"
  },
  {
@@ -188490,7 +188490,7 @@
    "sol05:08D10D"
   ],
   "jp": "彼女、心から心配してました",
-  "en": "She was worried from the bottom of her heart.",
+  "en": "She was so worried about you.",
   "dup": "sol00:08C720"
  },
  {
@@ -188791,7 +188791,7 @@
    "sol05:08D3CB"
   ],
   "jp": "……………すまんかったな！\\E",
-  "en": ".........I'm sorry, all right!?\\E",
+  "en": ".........I'm sorry for all the trouble!\\E",
   "dup": "sol00:08C9CC"
  },
  {
@@ -190175,7 +190175,7 @@
    "sol05:08E342"
   ],
   "jp": "そうは言っても、",
-  "en": "You say that, but isn't this",
+  "en": "You say that, but you're enjoying this",
   "dup": "sol00:08D85F"
  },
  {
@@ -190197,7 +190197,7 @@
    "sol05:08E356"
   ],
   "jp": "意外と楽しんでるんじゃないか？\\E",
-  "en": "more enjoyable than you expected?\\E",
+  "en": "more than you expected, aren't you?\\E",
   "dup": "sol00:08D85F"
  },
  {
@@ -190245,7 +190245,7 @@
    "sol05:08E3A4"
   ],
   "jp": "%Sハハハ、私にこんな女装をさせておいて",
-  "en": "%SHaha, you dress me up..."
+  "en": "%SHa! You put me in drag..."
  },
  {
   "id": "sol00:08DA07",
@@ -190260,7 +190260,7 @@
    "sol05:08E3F4"
   ],
   "jp": "ハハハ、私にこんな女装をさせておいて",
-  "en": "Haha, you dress me up as a woman like this,",
+  "en": "Ha! You put me in drag, and yet",
   "dup": "sol00:08DA07"
  },
  {
@@ -190276,7 +190276,7 @@
    "sol05:08E41C"
   ],
   "jp": "言えるセリフじゃあありませんね\\E",
-  "en": "and you still have the nerve to say so?\\E",
+  "en": "you have the nerve to say that?\\E",
   "dup": "sol00:08DA07"
  },
  {
@@ -190345,7 +190345,7 @@
    "sol05:08E54A"
   ],
   "jp": "そうは言っても、",
-  "en": "You say that, but isn't this",
+  "en": "You say that, but aren't you",
   "dup": "sol00:08DB5D"
  },
  {
@@ -190361,7 +190361,7 @@
    "sol05:08E55E"
   ],
   "jp": "意外と楽しんでるんじゃないのお？\\E",
-  "en": "more fun than you expected?\\E",
+  "en": "having more fun than you thought?\\E",
   "dup": "sol00:08DB5D"
  },
  {
@@ -190830,7 +190830,7 @@
    "sol05:08EA40"
   ],
   "jp": "そっ、そんなことないよ！\\E",
-  "en": "N-no I'm not!\\E"
+  "en": "N-no, I'm not!\\E"
  },
  {
   "id": "sol00:08E087",
@@ -191759,7 +191759,7 @@
    "sol05:08F87D"
   ],
   "jp": "わっ！　何よ急に…！",
-  "en": "Eek! What are you doing...!?",
+  "en": "Eek! What are you doing...!? I knew it...",
   "dup": "sol00:08EE90"
  },
  {
@@ -191775,7 +191775,7 @@
    "sol05:08F895"
   ],
   "jp": "やっぱりあんた…　ロリコンなのねっ！？\\E",
-  "en": "I knew it... You're a creep, aren't you!?\\E",
+  "en": "You're into little girls, aren't you!?\\E",
   "dup": "sol00:08EE90"
  },
  {
@@ -192925,7 +192925,7 @@
    "sol05:090426"
   ],
   "jp": "うわっ、ちょっとまっ…！？\\E",
-  "en": "Whoa, now just a mom--!?\\E"
+  "en": "Whoa, now, just a moment--!?\\E"
  },
  {
   "id": "sol00:08FA6B",
@@ -193512,7 +193512,7 @@
    "sol05:090930"
   ],
   "jp": "気付かれたか…　逃げるぞ！",
-  "en": "So he noticed... We run!",
+  "en": "So he noticed... Let us make haste!",
   "dup": "sol00:08FF43"
  },
  {
@@ -193528,7 +193528,7 @@
    "sol05:09094E"
   ],
   "jp": "（助かったな……）\\E",
-  "en": "(That was close...)\\E",
+  "en": "(What a relief...)\\E",
   "dup": "sol00:08FF43"
  },
  {
@@ -194229,7 +194229,7 @@
    "sol05:091012"
   ],
   "jp": "私は嬉しいですけども…\\E",
-  "en": "Not that I'm not delighted...\\E",
+  "en": "Mind you, I'm quite delighted...\\E",
   "dup": "sol00:090603"
  },
  {
@@ -194688,7 +194688,7 @@
    "sol05:091570"
   ],
   "jp": "前もって言ってくれないと…",
-  "en": "I do wish you'd given me advance notice...",
+  "en": "A little advance notice, if you please!",
   "dup": "sol00:090B67"
  },
  {
@@ -194704,7 +194704,7 @@
    "sol05:09158E"
   ],
   "jp": "喜んで損してしまったじゃないですか\\E",
-  "en": "All that joy, and not a coin of profit in it.\\E",
+  "en": "I got my hopes up for nothing.\\E",
   "dup": "sol00:090B67"
  },
  {
@@ -195325,7 +195325,7 @@
    "sol05:091F5B"
   ],
   "jp": "気付かれたか…　逃げるぞ！\\E",
-  "en": "So he noticed... We run!\\E"
+  "en": "So he noticed... Let us make haste!\\E"
  },
  {
   "id": "sol00:0915A0",
@@ -195372,7 +195372,7 @@
    "sol05:09216D"
   ],
   "jp": "お腹がすいたの？",
-  "en": "You're hungry? Now that you mention it,",
+  "en": "You're hungry? Well, that's understandable!",
   "dup": "sol00:091780"
  },
  {
@@ -195388,7 +195388,7 @@
    "sol05:092181"
   ],
   "jp": "それもそうね、お茶にでもしましょ\\E",
-  "en": "me too. Let's go have some tea!\\E",
+  "en": "Let's go have some tea!\\E",
   "dup": "sol00:091780"
  },
  {
@@ -195674,7 +195674,7 @@
    "sol05:0924A1"
   ],
   "jp": "あんなに幸せそうにしているなんて……",
-  "en": "To think she could look so happy...",
+  "en": "Just look how happy she is...",
   "dup": "sol00:091AA4"
  },
  {
@@ -195690,7 +195690,7 @@
    "sol05:0924C9"
   ],
   "jp": "くう、ジュリア…　認めてやるべきなのか…\\E",
-  "en": "Grr, Julia... Should I give in\nand accept the two of them...?\\E",
+  "en": "Oh, Julia... Maybe it's time\nI gave those two my blessing...\\E",
   "dup": "sol00:091AA4"
  },
  {
@@ -195754,7 +195754,7 @@
    "sol05:0925D2"
   ],
   "jp": "皆さんのおかげで、",
-  "en": "Thanks to all of you, we could spend",
+  "en": "Thanks to all of you, we finally had",
   "dup": "sol00:091BD9"
  },
  {
@@ -195770,7 +195770,7 @@
    "sol05:0925E8"
   ],
   "jp": "久々に二人きりで自由な時間を過ごせました\\E",
-  "en": "some time freely, just the two of us,\nfor the first time in ages.\\E",
+  "en": "some time to ourselves, just the two\nof us, for the first time in ages.\\E",
   "dup": "sol00:091BD9"
  },
  {
@@ -196252,7 +196252,7 @@
    "sol05:092D84"
   ],
   "jp": "学長って言うわりには",
-  "en": "For a head of a university, he doesn't",
+  "en": "He's the head of a whole university?",
   "dup": "sol00:092397"
  },
  {
@@ -196268,7 +196268,7 @@
    "sol05:092D9C"
   ],
   "jp": "そんなに偉そうな人には見えないね\\E",
-  "en": "look all that important, does he?\\E",
+  "en": "He doesn't look all that important, does he?\\E",
   "dup": "sol00:092397"
  },
  {
@@ -196300,7 +196300,7 @@
    "sol05:092DD8"
   ],
   "jp": "魔法大学の学長なんて肩書きは",
-  "en": "Head of the University of Magic?",
+  "en": "Head of the University of Magic? Bah,",
   "dup": "sol00:0923D7"
  },
  {
@@ -196316,7 +196316,7 @@
    "sol05:092DF8"
   ],
   "jp": "おまけみたいなものじゃ\\K",
-  "en": "Bah, that title's no more than an extra.\\K",
+  "en": "that title's just a little bonus at my age.\\K",
   "dup": "sol00:0923D7"
  },
  {
@@ -196364,7 +196364,7 @@
    "sol05:092E5F"
   ],
   "jp": "ふっ…　あなたの研究にボクの手を貸してやろう\\E",
-  "en": "Heh... I shall lend you\nmy hand in your research.\\E"
+  "en": "Heh... I shall lend you\na hand with your research.\\E"
  },
  {
   "id": "sol00:0924BF",
@@ -197418,7 +197418,7 @@
    "sol05:093860"
   ],
   "jp": "%PN01君、何でもいいから",
-  "en": "%PN01-kun, never mind what it is,",
+  "en": "%PN01-kun, never mind all that.",
   "dup": "sol00:092E5F"
  },
  {
@@ -197434,7 +197434,7 @@
    "sol05:09387B"
   ],
   "jp": "これをすりつぶしておいておくれ\\E",
-  "en": "just grind this up for me, would you?\\E",
+  "en": "Just grind this up for me, would you?\\E",
   "dup": "sol00:092E5F"
  },
  {
@@ -198083,7 +198083,7 @@
    "sol05:093E1F"
   ],
   "jp": "メモメモっと！\\E",
-  "en": "I must take notes, notes!\\E",
+  "en": "I'd best jot that down!\\E",
   "dup": "sol00:093410"
  },
  {
@@ -198496,7 +198496,7 @@
    "sol05:094264"
   ],
   "jp": "合成魔法",
-  "en": "Obtained the fused",
+  "en": "Obtained the fused magic %P1Unite%P0",
   "dup": "sol00:093877"
  },
  {
@@ -198512,7 +198512,7 @@
    "sol05:094270"
   ],
   "jp": "%P1精霊併セテ理ヲ得ル%P0を手に入れた！\\E",
-  "en": "magic %P1Spirits Unite%P0!\\E",
+  "en": "%P1the Spirits, Grasp the Truth%P0!\\E",
   "dup": "sol00:093877"
  },
  {
@@ -198784,7 +198784,7 @@
    "sol05:0AED34"
   ],
   "jp": "←　出口はあちら\\E",
-  "en": "← Exit that way\\E",
+  "en": "Exit to the left\\E",
   "dup": "sol00:093AF8"
  },
  {
@@ -199523,7 +199523,7 @@
    "sol05:094F0F"
   ],
   "jp": "何でも、時々、リウレーシアの酒場を",
-  "en": "It seems he frequents the tavern in Liuresia",
+  "en": "I hear he sometimes visits the tavern",
   "dup": "sol00:094522"
  },
  {
@@ -199539,7 +199539,7 @@
    "sol05:094F35"
   ],
   "jp": "出入りしているらしく、私も何度か足を",
-  "en": "from time to time. I have gone there myself,",
+  "en": "in Liuresia. I have been there several",
   "dup": "sol00:094522"
  },
  {
@@ -199555,7 +199555,7 @@
    "sol05:094F5D"
   ],
   "jp": "運んだのだが、一向に会えなくてな……\\K",
-  "en": "more than once, but never met him...\\K",
+  "en": "times myself, but I keep missing him...\\K",
   "dup": "sol00:094522"
  },
  {
@@ -200053,7 +200053,7 @@
    "sol05:0954C0"
   ],
   "jp": "認めさせたくなったな…\\E",
-  "en": "determined to make him acknowledge it...\\E",
+  "en": "determined to make him believe you...\\E",
   "dup": "sol00:094AB3"
  },
  {
@@ -200387,7 +200387,7 @@
    "sol05:0957D5"
   ],
   "jp": "かつては他言無用とされたが…",
-  "en": "It was once forbidden to speak of it",
+  "en": "I was once forbidden to share it...",
   "dup": "sol00:094DE8"
  },
  {
@@ -200403,7 +200403,7 @@
    "sol05:0957F5"
   ],
   "jp": "他でもない、お前達には",
-  "en": "to others... But I may tell you,",
+  "en": "But for you, I believe I can",
   "dup": "sol00:094DE8"
  },
  {
@@ -200419,7 +200419,7 @@
    "sol05:09580F"
   ],
   "jp": "教えてもかまわないだろう…　いくぞ？\\K",
-  "en": "of all people. Are you ready?\\K",
+  "en": "make an exception. Are you ready?\\K",
   "dup": "sol00:094DE8"
  },
  {
@@ -201306,7 +201306,7 @@
    "sol05:096240"
   ],
   "jp": "ああ…　この世は無情…",
-  "en": "Ahh... Nothing in this world lasts...",
+  "en": "Ahh... How cruel this world is...",
   "dup": "sol00:09584B"
  },
  {
@@ -201323,7 +201323,7 @@
    "sol05:09625A"
   ],
   "jp": "世界樹もそう…、全ては",
-  "en": "So it is with the World Tree...",
+  "en": "Even the World Tree...",
   "dup": "sol00:09584B"
  },
  {
@@ -201875,7 +201875,7 @@
    "sol05:0966F0"
   ],
   "jp": "トッド氏ですね？\\E",
-  "en": "are Mr. Todd?\\E",
+  "en": "are Todd-shi?\\E",
   "dup": "sol00:095CF7"
  },
  {
@@ -202798,7 +202798,7 @@
    "sol05:096FF8"
   ],
   "jp": "……むう",
-  "en": "...Hrm. That said, there is no",
+  "en": "...Hrm. Still, for all I know,",
   "dup": "sol00:096601"
  },
  {
@@ -202814,7 +202814,7 @@
    "sol05:097004"
   ],
   "jp": "しかし、あなた方が%PN08様から",
-  "en": "telling that you did not take this",
+  "en": "you may have taken this from",
   "dup": "sol00:096601"
  },
  {
@@ -202830,7 +202830,7 @@
    "sol05:097025"
   ],
   "jp": "これを力ずくで奪い取ったとも限りません\\E",
-  "en": "from %PN08-sama by force.\\E",
+  "en": "%PN08-sama by force.\\E",
   "dup": "sol00:096601"
  },
  {
@@ -202846,7 +202846,7 @@
    "sol05:097062"
   ],
   "jp": "疑り深いなぁ\\E",
-  "en": "Boy, you sure are suspicious.\\E"
+  "en": "Boy, you sure don't trust anybody, do you?\\E"
  },
  {
   "id": "sol00:096697",
@@ -204432,7 +204432,7 @@
    "sol00:097542"
   ],
   "jp": "月の神殿後からスタート",
-  "en": "Start from after the Moon Temple"
+  "en": "Start after Moon Temple"
  },
  {
   "id": "sol00:0976C8",
@@ -204574,7 +204574,7 @@
    "sol00:097890"
   ],
   "jp": "%Sあの～　もう一回…",
-  "en": "%SUm... Once more..."
+  "en": "%SUm... Could I get back on"
  },
  {
   "id": "sol00:0978A8",
@@ -204810,7 +204810,7 @@
    "sol00:097C0A"
   ],
   "jp": "あの～　もう一回、",
-  "en": "Um... Once more... could",
+  "en": "Um... Could I get back",
   "dup": "sol00:097C0A"
  },
  {
@@ -204821,7 +204821,7 @@
    "sol00:097C20"
   ],
   "jp": "馬車に乗せてもらっていいですか？\\E",
-  "en": "I please get back on your wagon?\\E",
+  "en": "on the wagon, please?\\E",
   "dup": "sol00:097C0A"
  },
  {
@@ -206331,7 +206331,7 @@
    "sol00:099A4E"
   ],
   "jp": "こ、ここまで来て何言ってるんですか！",
-  "en": "Wh-what are you saying, now that we've",
+  "en": "Wh-what are you saying after coming",
   "dup": "sol00:099A4E"
  },
  {
@@ -206342,7 +206342,7 @@
    "sol00:099A76"
   ],
   "jp": "で、でも無理せずに一度戻って装備を整えるのも",
-  "en": "come this far!? B-but maybe we shouldn't",
+  "en": "all this way!? B-but maybe we should",
   "dup": "sol00:099A4E"
  },
  {
@@ -206353,7 +206353,7 @@
    "sol00:099AA6"
   ],
   "jp": "いいかもしれませんね…\\E",
-  "en": "push it, and go back to gear up first...\\E",
+  "en": "play it safe and go back to gear up...\\E",
   "dup": "sol00:099A4E"
  },
  {
@@ -207437,7 +207437,7 @@
    "sol00:09B413"
   ],
   "jp": "とにかく出口を探しましょう",
-  "en": "Let's find the exit, at any rate. Nothing's",
+  "en": "Let's find the exit! We won't",
   "dup": "sol00:09B413"
  },
  {
@@ -207448,7 +207448,7 @@
    "sol00:09B431"
   ],
   "jp": "まずは行動しないと、何も始まらないわ\\E",
-  "en": "going to happen until we take action!\\E",
+  "en": "get anywhere standing around!\\E",
   "dup": "sol00:09B413"
  },
  {
@@ -207607,7 +207607,7 @@
    "sol00:09B7F5"
   ],
   "jp": "ちゃんと考えてよ！\\E",
-  "en": "Think it through, please!\\E",
+  "en": "Give it some thought!\\E",
   "dup": "sol00:09B7D9"
  },
  {
@@ -207979,7 +207979,7 @@
    "sol00:09C0BD"
   ],
   "jp": "太陽の剣を……持つ者達よ…",
-  "en": "You who bear... the Sun Sword...",
+  "en": "You who bear... the Sun Sword... Are you...",
   "dup": "sol00:09C0BD"
  },
  {
@@ -207990,7 +207990,7 @@
    "sol00:09C0DB"
   ],
   "jp": "この先の…眠り…ふさわしき…者か？\\E",
-  "en": "The slumber... that lies ahead...\nAre you... worthy of it?\\E",
+  "en": "worthy of... what sleeps ahead...?\\E",
   "dup": "sol00:09C0BD"
  },
  {
@@ -208289,7 +208289,7 @@
    "sol00:09C791"
   ],
   "jp": "か、体が勝手に…！",
-  "en": "M-my body's moving...! All by itself!",
+  "en": "M-my body's moving...! All by itself! It's",
   "dup": "sol00:09C791"
  },
  {
@@ -208300,7 +208300,7 @@
    "sol00:09C7A7"
   ],
   "jp": "ダメ！　開けずにいられないわ！\\E",
-  "en": "Oh, no! I simply have to open it!\\E",
+  "en": "no use! I can't stop myself from opening it!\\E",
   "dup": "sol00:09C791"
  },
  {
@@ -211855,7 +211855,7 @@
    "sol00:0A1030"
   ],
   "jp": "%Sいや、妹の方を仲間にするとは",
-  "en": "%SHey, I never said she..."
+  "en": "%SHey, I never asked her!"
  },
  {
   "id": "sol00:0A1068",
@@ -211917,7 +211917,7 @@
    "sol00:0A1159"
   ],
   "jp": "いや、妹の方を仲間にするとは",
-  "en": "Hey, I never said one word about",
+  "en": "Hey, I never asked her! Who said anything",
   "dup": "sol00:0A1159"
  },
  {
@@ -211928,7 +211928,7 @@
    "sol00:0A1179"
   ],
   "jp": "少しも言ってないぞ\\E",
-  "en": "wanting the little sister on my team!\\E",
+  "en": "about taking your little sister along?\\E",
   "dup": "sol00:0A1159"
  },
  {
@@ -216086,7 +216086,7 @@
    "sol00:0A5DB1"
   ],
   "jp": "門番のオヤジの話だと、盗まれたって事は",
-  "en": "The old gatekeeper says a stolen",
+  "en": "The old gatekeeper says getting your license",
   "dup": "sol00:0A5DB1"
  },
  {
@@ -216097,7 +216097,7 @@
    "sol00:0A5DDB"
   ],
   "jp": "ギルド裁判所ものらしい…",
-  "en": "license means a trip to Guild Court...",
+  "en": "stolen can land you in Guild Court...",
   "dup": "sol00:0A5DB1"
  },
  {
@@ -216108,7 +216108,7 @@
    "sol00:0A5DF7"
   ],
   "jp": "ギルド免許証だって白紙になっちまうぜ\\K",
-  "en": "And there goes your Guild License!\\K",
+  "en": "And they'll revoke your Guild License!\\K",
   "dup": "sol00:0A5DB1"
  },
  {
@@ -216471,7 +216471,7 @@
    "sol00:0A632A"
   ],
   "jp": "%Sよく知らない人だし、眼をあわせないでおこう…",
-  "en": "%SI don't know her..."
+  "en": "%SDon't make eye contact..."
  },
  {
   "id": "sol00:0A638A",
@@ -216567,7 +216567,7 @@
    "sol00:0A6525"
   ],
   "jp": "えっ、かわいい？",
-  "en": "Huh, a cutie?",
+  "en": "Huh? A cutie?",
   "dup": "sol00:0A6525"
  },
  {
@@ -216578,7 +216578,7 @@
    "sol00:0A6539"
   ],
   "jp": "や、やっぱり…？\\E",
-  "en": "Y-you really think so...?\\E",
+  "en": "Y-you think so too...?\\E",
   "dup": "sol00:0A6525"
  },
  {
@@ -216776,7 +216776,7 @@
    "sol00:0A687C"
   ],
   "jp": "よく知らない人だし、眼をあわせないでおこう…\\E",
-  "en": "I don't know her...\nBetter not look her in the eye.\\E"
+  "en": "Don't make eye contact...\nI don't even know her.\\E"
  },
  {
   "id": "sol00:0A68D8",
@@ -218715,7 +218715,7 @@
    "sol00:0A89E1"
   ],
   "jp": "英雄グラハムがタコの魔物を退治したんだってな！\\E",
-  "en": "The hero Graham slew that octopus monster!\\E",
+  "en": "The hero Graham beat that octopus monster!\\E",
   "dup": "sol00:0A89BD"
  },
  {
@@ -218916,7 +218916,7 @@
    "sol00:0A8D1A"
   ],
   "jp": "%S一緒に探してくれてありがとう！",
-  "en": "%SThanks for helping me!"
+  "en": "%SThanks for helping me..."
  },
  {
   "id": "sol00:0A8D3E",
@@ -222474,7 +222474,7 @@
    "sol00:0ABF1F"
   ],
   "jp": "うーん、この街の出入口はココだけだが",
-  "en": "Hmm, this is the only way in or out of the",
+  "en": "Hmm, this is the only way in",
   "dup": "sol00:0ABF1F"
  },
  {
@@ -222485,7 +222485,7 @@
    "sol00:0ABF47"
   ],
   "jp": "そんな兄妹は見なかったな\\E",
-  "en": "city, but I haven't seen anyone like that.\\E",
+  "en": "or out of the city by land,\nbut I haven't seen anyone like that.\\E",
   "dup": "sol00:0ABF1F"
  },
  {
@@ -226491,7 +226491,7 @@
    "sol00:0B0643"
   ],
   "jp": "%S%PN02！　一緒に戦いましょう！",
-  "en": "%S%PN02! Let's fight!"
+  "en": "%S%PN02, back me up!"
  },
  {
   "id": "sol00:0B0666",
@@ -226561,7 +226561,7 @@
    "sol00:0B07A0"
   ],
   "jp": "%PN02！　一緒に戦いましょう！\\E",
-  "en": "%PN02! Let's fight! You and me, together!\\E"
+  "en": "%PN02, back me up!\nLet's take it on together!\\E"
  },
  {
   "id": "sol00:0B07EB",
@@ -226911,7 +226911,7 @@
    "sol00:0B0F17"
   ],
   "jp": "な、何が安心なんだよ！",
-  "en": "H-how is that supposed to stop me worrying!?",
+  "en": "H-how's that supposed to reassure me!?",
   "dup": "sol00:0B0F17"
  },
  {
@@ -226922,7 +226922,7 @@
    "sol00:0B0F31"
   ],
   "jp": "とんでもないお嬢さんだな\\E",
-  "en": "You're one incredible young lady.\\E",
+  "en": "You're quite a handful, you know that?\\E",
   "dup": "sol00:0B0F17"
  },
  {
@@ -226977,7 +226977,7 @@
    "sol00:0B1040"
   ],
   "jp": "お、俺一人であの大ダコと戦えって言うのか？",
-  "en": "Y-you want me to fight that giant octopus",
+  "en": "Y-you want me to fight that giant octopus all",
   "dup": "sol00:0B1040"
  },
  {
@@ -226988,7 +226988,7 @@
    "sol00:0B106E"
   ],
   "jp": "とんでもないお嬢さんだな\\E",
-  "en": "all alone? You're one incredible young lady.\\E",
+  "en": "alone? You're quite a handful, you know that?\\E",
   "dup": "sol00:0B1040"
  },
  {
@@ -230913,7 +230913,7 @@
    "sol00:0B5553"
   ],
   "jp": "ここのマスターはすごい陽気なのよ",
-  "en": "The master here is super cheerful, you know.",
+  "en": "Our barkeep's super cheerful, you know.",
   "dup": "sol00:0B5541"
  },
  {
@@ -230924,7 +230924,7 @@
    "sol00:0B5577"
   ],
   "jp": "………っていうか、陽気すぎ！\\K",
-  "en": ".........Way TOO cheerful, if you ask me!\\K",
+  "en": "...Way TOO cheerful, if you ask me!\\K",
   "dup": "sol00:0B5541"
  },
  {
@@ -231221,7 +231221,7 @@
    "sol00:0B58DE"
   ],
   "jp": "それもあって、",
-  "en": "That's part of why the master's",
+  "en": "That's part of why the barkeep's",
   "dup": "sol00:0B58DE"
  },
  {
@@ -237268,7 +237268,7 @@
    "sol00:0BC47B"
   ],
   "jp": "それって…　要求しなくても",
-  "en": "Wouldn't that just... happen on",
+  "en": "Wouldn't that happen anyway?",
   "dup": "sol00:0BC47B"
  },
  {
@@ -237279,7 +237279,7 @@
    "sol00:0BC499"
   ],
   "jp": "自然となるもんじゃないの？\\E",
-  "en": "its own, without you demanding it?\\E",
+  "en": "Why even ask!?\\E",
   "dup": "sol00:0BC47B"
  },
  {
@@ -239274,7 +239274,7 @@
    "sol00:0BECC5"
   ],
   "jp": "えっ…　可愛い…",
-  "en": "Oh... Cute...? No, not really,",
+  "en": "Oh... Cute...?",
   "dup": "sol00:0BECC5"
  },
  {
@@ -239285,7 +239285,7 @@
    "sol00:0BECD9"
   ],
   "jp": "そんな、それほどでも…\\E",
-  "en": "I'm not all that...\\E",
+  "en": "W-well, I'm not THAT cute...\\E",
   "dup": "sol00:0BECC5"
  },
  {
@@ -239317,7 +239317,7 @@
    "sol00:0BF2C0"
   ],
   "jp": "フォリアの全てが知りたい！\\E",
-  "en": "Folia! I must know all!\nEvery last thing about you!\\E"
+  "en": "I wanna know everything!\nEvery last thing about you, Folia!\\E"
  },
  {
   "id": "sol00:0BEDDF",
@@ -241650,7 +241650,7 @@
    "sol00:0C18EF"
   ],
   "jp": "あ、あなたが頼みの綱じゃ！",
-  "en": "Y-you're our one and only hope, eh!",
+  "en": "Y-you're our only hope!",
   "dup": "sol00:0C18DD"
  },
  {
@@ -241661,7 +241661,7 @@
    "sol00:0C190D"
   ],
   "jp": "村の若い男は皆…\\K",
-  "en": "All the young men of the village are...\\K",
+  "en": "All the young men in the village...\\K",
   "dup": "sol00:0C18DD"
  },
  {
@@ -241903,7 +241903,7 @@
    "sol00:0C1BF1"
   ],
   "jp": "えっ、ぼ、ボクのことですか…",
-  "en": "Huh, d-do you mean me...?",
+  "en": "Huh? D-do you mean me...? Um, well,",
   "dup": "sol00:0C1BF1"
  },
  {
@@ -241914,7 +241914,7 @@
    "sol00:0C1C11"
   ],
   "jp": "ええ、まあ、一応……\\E",
-  "en": "Um, well, yes, I suppose I am......\\E",
+  "en": "I suppose I do count as his companion...\\E",
   "dup": "sol00:0C1BF1"
  },
  {
@@ -243747,7 +243747,7 @@
    "sol00:0C35BF"
   ],
   "jp": "%S本当は『英雄』じゃないんだけど",
-  "en": "%SI'm not really a 'hero'"
+  "en": "%SI'm not really the 'hero'"
  },
  {
   "id": "sol00:0C35E3",
@@ -243864,7 +243864,7 @@
    "sol00:0C378B"
   ],
   "jp": "本当は『英雄』じゃないんだけど",
-  "en": "I'm not really a 'hero', but...",
+  "en": "I'm not really the 'hero', but...",
   "dup": "sol00:0C378B"
  },
  {
@@ -248149,7 +248149,7 @@
    "sol00:0C7C30"
   ],
   "jp": "まさか、おまえに『心の声』が聞こえるとは…\\E",
-  "en": "To think that you can hear\nthe 'voice of the heart'...\\E"
+  "en": "Never figured you could hear\nthe 'voice of the heart'...\\E"
  },
  {
   "id": "sol00:0C7C8A",
