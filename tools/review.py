@@ -159,11 +159,27 @@ def lines_of(folder, name):
     return [(a, b.strip()) for a, b in zip(lines, lines[1:]) if a.startswith(">> ")]
 
 
+def limits(keys):
+    """What the original field allows, for the lines whose suggested wording has no room."""
+    import longtext
+    wanted, terms = longtext.rows(), batches.glossary()
+    for key in keys:
+        if key in wanted and key in everything():
+            entry = everything()[key]
+            why = "; ".join(batches.problems(entry, wanted[key][2], terms)) or "fits"
+            yield f"{key}: now {entry.get('en')!r}; wanted {wanted[key][2]!r}: {why}"
+
+
 def recheck(name):
-    """A second look at a corrected chapter: the first report's findings and every line changed since."""
+    """A second look at a corrected chapter: the earlier findings and the lines they name, and every line changed since."""
     before = {a.split(" | ")[0]: (a, b) for a, b in lines_of("seen", name)}
     now = lines_of("chapters", name)
-    changed = {i for i, (a, b) in enumerate(now) if before.get(a.split(" | ")[0]) != (a, b)}
+    old = findings(STORY / "reports" / f"{name}.md")
+    again = STORY / "rechecks" / f"{name}.md"
+    if again.exists():
+        old |= findings(again)
+    changed = {i for i, (a, b) in enumerate(now)
+               if before.get(a.split(" | ")[0]) != (a, b) or a.split(" | ")[0].removeprefix(">> ") in old}
     if not changed:
         print(f"{name}: nothing changed")
         return True
@@ -175,9 +191,9 @@ def recheck(name):
         text += [now[i][0], f"   now: {now[i][1]}"]
         if i in changed:
             text.append(f"   was: {before.get(now[i][0].split(' | ')[0], ('', '(new)'))[1]}")
-    old = findings(STORY / "reports" / f"{name}.md")
     message = prompt("docs/story-recheck-brief.md", name, "\n".join(
-        ["## The first report's findings", *old.values(), "", "## Changed lines", *text]), "Corrected chapter")
+        ["## The earlier findings", *old.values(), "", "## Limits on these lines", *limits(old), "",
+         "## Changed lines", *text]), "Corrected chapter")
     return ask(message, STORY / "rechecks" / f"{name}.md") and verdict(STORY / "rechecks" / f"{name}.md", name)
 
 

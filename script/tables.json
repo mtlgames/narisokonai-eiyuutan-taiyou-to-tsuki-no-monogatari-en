@@ -5306,7 +5306,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "火の国に伝わる神具%K世界樹の発芽に必要",
-  "en": "Land of Fire relic:%KWorld Tree needs it",
+  "en": "Fire's sacred relic%KSprouts World Tree",
   "bytes": 59
  },
  {
@@ -6449,7 +6449,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "機動砲台馬車ＭｋⅡ",
-  "en": "Gun Wagon Mk II",
+  "en": "Gun Wagon Mark II",
   "bytes": 59
  },
  {
@@ -7304,7 +7304,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "風の国に伝わる神具%K世界樹の発芽に必要",
-  "en": "Land of Wind relic:%KWorld Tree needs it",
+  "en": "Wind's sacred relic%KSprouts World Tree",
   "bytes": 59
  },
  {
@@ -7835,7 +7835,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "機動砲台馬車マークII",
-  "en": "Gun Wagon Mk II",
+  "en": "Gun Wagon Mark II",
   "bytes": 59
  },
  {
@@ -18617,7 +18617,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "上級冒険者向き 報酬:機動砲台馬車ＭｋⅡ",
-  "en": "Expert  Reward: Gun Wagon Mk II",
+  "en": "Expert  Reward: Gun Wagon Mark II",
   "bytes": 63
  },
  {

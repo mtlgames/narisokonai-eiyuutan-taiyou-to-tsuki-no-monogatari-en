@@ -166,3 +166,5 @@ sol00:0A1030	the spoken line opens with these words; the joke needs the sentence
 sol03:0B1260	one row of 46 cells; everyone here knows whose priestess she is
 sfo:000158	the console's title field holds 40 cells; the project keeps the romanized title
 niko:00CD14	a battle comment holds 78 bytes; the call is repeated, the plea said once
+plate:実が落とされた！	17 cells on the plate; the line before it (a fight over the fruit) shows it was knocked down; full wording in docs/long-text.tsv
+niko0043:011DE8	the story reader asked for this: the line is said to the party leader, who killed nobody; the same Japanese at niko:00A062 has the same refrain

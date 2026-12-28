@@ -371,7 +371,7 @@ No official English exists for this game and no earlier patch was found: the spe
 | ピンクハート号 | Pink Heart | | | |
 | 小さなお家の馬車 | Little Home Wagon | | | |
 | 機動砲台馬車 | Gun Wagon | | | |
-| 機動砲台馬車ＭｋⅡ | Gun Wagon Mk II | | | |
+| 機動砲台馬車ＭｋⅡ/機動砲台馬車マークII | Gun Wagon Mark II | | | |
 | 重機動砲台馬車 | Heavy Gun Wagon | | | |
 | 移動風車 | Moving Windmill | | | |
 | 荒波馬車 | Rough Seas Wagon | | | |

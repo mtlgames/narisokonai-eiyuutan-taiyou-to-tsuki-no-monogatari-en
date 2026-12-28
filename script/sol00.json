@@ -18108,7 +18108,7 @@
    "sol05:0763A7"
   ],
   "jp": "馬車%P1機動砲台馬車ＭｋⅡ%P0を手に入れた！\\E",
-  "en": "Obtained the %P1Gun Wagon Mk II%P0!\\E",
+  "en": "Obtained the %P1Gun Wagon Mark II%P0!\\E",
   "dup": "sol00:00BFFE"
  },
  {
@@ -26810,7 +26810,7 @@
    "sol05:0127AA"
   ],
   "jp": "上級冒険者向き　報酬:機動砲台馬車ＭｋⅡ",
-  "en": "Expert  Reward: Gun Wagon Mk II",
+  "en": "Expert  Reward: Gun Wagon Mark II",
   "dup": "sol00:010BC6"
  },
  {
@@ -71585,7 +71585,7 @@
    "sol05:02DA7F"
   ],
   "jp": "%S真面目で、火の神官みたいな人",
-  "en": "%SSerious like Holto-sama"
+  "en": "%SSerious as Fire's priest"
  },
  {
   "id": "sol00:02D0B4",
@@ -85578,7 +85578,7 @@
    "sol05:07B852"
   ],
   "jp": "上級冒険者向き　報酬:機動砲台馬車ＭｋⅡ",
-  "en": "Expert  Reward: Gun Wagon Mk II Client:",
+  "en": "Expert  Reward: Gun Wagon Mark II",
   "dup": "sol00:03A6BD"
  },
  {
@@ -85606,7 +85606,7 @@
    "sol05:07B87D"
   ],
   "jp": "依頼主　バルガニークの紳士",
-  "en": "Gentleman of Balganique Help me",
+  "en": "Client: Gentleman of Balganique Help",
   "dup": "sol00:03A6BD"
  },
  {
@@ -85634,7 +85634,7 @@
    "sol05:07B89B"
   ],
   "jp": "過去の清算をするのに、手を借りたい\\K",
-  "en": "settle some unfinished business\\K",
+  "en": "me settle some unfinished business\\K",
   "dup": "sol00:03A6BD"
  },
  {
@@ -147004,7 +147004,7 @@
    "sol05:06AC79"
   ],
   "jp": "階段を下りて港の反対側の方向へ……\\E",
-  "en": "Down, away from the port...\nWe take the stairs......\\E"
+  "en": "Down, away from the port... Down the stairs\nfirst, then away from the port......\\E"
  },
  {
   "id": "sol00:06A360",
@@ -227312,7 +227312,7 @@
    "sol00:0C7C64"
   ],
   "jp": "『心の声』…？",
-  "en": "The 'voice'...?"
+  "en": "Heart's voice...?"
  },
  {
   "id": "sol00:0B19AC",

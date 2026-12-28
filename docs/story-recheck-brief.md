@@ -4,7 +4,10 @@ A story reviewer read this chapter and the script was corrected. You check the c
 no edits, no git, no subagents. Return the report as your final message.
 
 ## Input (in your dispatch)
-- The first report's Critical and Important findings.
+- The earlier Critical and Important findings.
+- Limits: lines whose suggested wording is too long for the original field. The full wording is on record in `docs/long-text.tsv` for the
+  engine work of the next phase, so the present line only has to be the best that fits. Judge it as that; report it only if you can
+  give a better one within the limit (count the characters).
 - Every line of the chapter that changed since, with two lines around it: `>> id | speaker | JP` / `now: EN` / `was: EN`. Lines without
   `was:` are context and unchanged.
 - `docs/synopsis.md` (plot, reveals), `docs/style-reference.md` (voices), `glossary.md` (binding terms).

@@ -28,7 +28,7 @@ sol04:0A2C37	the line before names the Moon Temple; the choice says temple
 sol04:09C4E1	the choice says fruit
 sol00:0BE6BB	the spoken line names Folia
 sol03:09881B	one row of 46 cells; the guardian before it names the rebels
-niko0042:00F5ED	a battle comment holds 78 bytes; every heart stands for the voice of the heart
-niko0000:00F566	a battle comment holds 78 bytes; every heart stands for the voice of the heart
-niko0043:00F4E6	a battle comment holds 78 bytes; every heart stands for the voice of the heart
 niko:00CD14	a battle comment holds 78 bytes; the call is said twice, as in the Japanese
+tables:047603	two rows of 19 cells; Fire stands for the Land of Fire
+tables:04A061	two rows of 19 cells; Wind stands for the Land of Wind
+plate:『心の声』…？	a plate holds 17 cells

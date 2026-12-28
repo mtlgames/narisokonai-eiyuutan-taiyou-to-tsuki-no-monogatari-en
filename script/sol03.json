@@ -540,7 +540,7 @@
    "sol03:09881B"
   ],
   "jp": "宝箱に近づく奴は、カティア様の敵、革命軍の敵、排除する排除する",
-  "en": "Near the chest? Katia-sama's foe! Destroy!"
+  "en": "At chest? Katia-sama's foe! Rebels' foe! Kill!"
  },
  {
   "id": "sol03:0988A8",
@@ -31268,7 +31268,7 @@
    "sol03:0C120D"
   ],
   "jp": "%Sそうだ、この辺りで怪しい人を見ませんでした？",
-  "en": "%SUm, have you seen anyone"
+  "en": "%SUm, did anyone suspicious"
  },
  {
   "id": "sol03:0C1265",
@@ -31310,7 +31310,7 @@
    "sol03:0C12F1"
   ],
   "jp": "そうだ、この辺りで怪しい人を見ませんでした？\\E",
-  "en": "Um, have you seen anyone\nsuspicious around here?\\E"
+  "en": "Um, did anyone suspicious come by here?\\E"
  },
  {
   "id": "sol03:0C13BE",
@@ -31341,7 +31341,7 @@
    "sol03:0C13E6"
   ],
   "jp": "%Sすまない、この辺りで怪しい人物を見なかったか？",
-  "en": "%SPardon me. Have you seen"
+  "en": "%SMight anyone suspicious"
  },
  {
   "id": "sol03:0C1440",
@@ -31383,7 +31383,7 @@
    "sol03:0C14AC"
   ],
   "jp": "すまない、この辺りで怪しい人物を見なかったか？\\E",
-  "en": "Pardon me. Have you seen anyone\nsuspicious in the vicinity?\\E"
+  "en": "Might anyone suspicious have passed this way?\\E"
  },
  {
   "id": "sol03:0C157B",

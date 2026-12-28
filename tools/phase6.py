@@ -31,10 +31,16 @@ def run(args):
 
 
 def undone():
-    """Graphics rows without "done" or "keep"/"none" at the start of their action column."""
+    """Graphics rows without "done" or "keep"/"none" at the start of their action column. Tables without one are notes."""
+    header = None
     for line in (ROOT / "docs/re/graphics.md").read_text(encoding="utf-8").splitlines():
+        if not line.startswith("|"):
+            header = None
+            continue
         cells = [c.strip() for c in line.strip("|").split("|")]
-        if line.startswith("|") and len(cells) > 2 and not re.match(r"-+$|action$|done|keep|none", cells[-1]):
+        if header is None:
+            header = cells[-1]
+        elif header == "action" and not re.match(r"-+$|done|keep|none", cells[-1]):
             yield f"{cells[0]}: {cells[-1]}"
 
 
