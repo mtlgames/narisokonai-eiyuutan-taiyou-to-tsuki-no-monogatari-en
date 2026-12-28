@@ -13,3 +13,6 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | File | Covers | State |
 |---|---|---|
 | [disc.md](disc.md) | disc layout, file types, boot flow | verified except where marked |
+| [text.md](text.md) | encoding, event scripts and opcodes, `sol00.bin`, EBOOT strings, buffer limits | verified except where marked |
+| [paks.md](paks.md) | `.pak.gz` table and compression, `phead.pak`, texture extraction | verified |
+| [graphics.md](graphics.md) | every picture and movie with Japanese, and what to do with it | static sweep; marker tour pending |
