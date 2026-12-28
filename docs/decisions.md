@@ -16,4 +16,5 @@ D1 to D9 are the owner's standing answers for every project, given with the run'
 | D6 | 2026-12-29 | Specs and plans | need approval, pre-approved | Pre-approved: keep going through every checkpoint. |
 | D7 | 2026-12-29 | Saves, memory cards or savestates the user has | - | None: build the debug tool as usual. |
 | D8 | 2026-12-29 | Review agent for independent reviews | claude, codex, opencode, antigravity | codex, through the skill's `review_agent.py` (the harness's setting). |
+| D10 | 2026-12-29 | Debug tool without a save editor (controller's call, per D6) | save editor + edited saves; RAM injection | Injection: every screen is reached from a cold boot by rewriting the script interpreter's buffer, saves are encrypted system save data, and stress inventories come from injected item instructions. The phase 2 `--sav-cases` clause has no saves to check. |
 | D9 | 2026-12-29 | Publishing | - | Commit and push to main each phase; never run `gh release create` or change the repo's visibility. The run ends at a built and verified release zip. |

@@ -8,7 +8,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Smoke:    `python -X utf8 tools/smoke.py`  (builds, then `emu.py --smoke` to the title menu with tools/routes/boot.txt; `--no-build` skips the build)
 - Emulator: `python -X utf8 tools/skill.py emu.py <iso> --out work/qa/<name> --route-str "700 -;6 circle;200 -" --sheet` (never pipe it: the exit code is the result)
 - GUI keys: `python -X utf8 tools/guikeys.py` (proves tools/ppsspp takes keyboard input; takes the foreground for ~3 s)
-- Warp:     phase 2 adds it under `tools/debug/`; never ask the user to play to a scene
+- Warp:     `python -X utf8 tools/debug/warp.py SCRIPT EVENT`; all scenes `tools/debug/regen.py`; any line `tools/debug/show.py SCRIPT:OFFSET` (docs/re/debug.md). Never ask the user to play to a scene
 - Release:  `python -X utf8 tools/release.py` (phase 9; patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/skill.py clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Fresh clone: `git config core.hooksPath tools/hooks`, then `python tools/skill.py fetch_emu.py ppsspp` and `... ppsspp-headless`

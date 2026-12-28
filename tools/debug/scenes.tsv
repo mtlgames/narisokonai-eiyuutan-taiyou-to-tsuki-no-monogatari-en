@@ -1,0 +1,57 @@
+# name	start	route	proof (format: tools/debug/regen.py)
+# --- title menu
+title	boot	-	0x88180fc
+title_option	boot	2*(6 down;20 -);6 circle;200 -	0x8824edc
+title_load	boot	6 down;20 -;6 circle;300 -	0x8805d58
+# --- new game
+hero_select	boot	6 circle;120 -	0x88244ec
+name_entry	boot	6 circle;120 -;6 circle;200 -	0x8807acc
+# --- field and field menu
+menu	field	6 triangle;90 -	0x880c524
+items	field	6 triangle;90 -;6 circle;90 -	0x880c524
+item_list	field	6 triangle;90 -;6 circle;90 -;6 down;20 -;6 circle;90 -	0x88472cc
+magic	field	6 triangle;90 -;6 down;20 -;6 circle;90 -	0x880c524
+tactics	field	6 triangle;90 -;2*(6 down;20 -);6 circle;90 -	0x880c524
+skill	field	6 triangle;90 -;3*(6 down;20 -);6 circle;90 -	0x880c524
+status	field	6 triangle;90 -;4*(6 down;20 -);6 circle;90 -	0x882c500
+book	field	6 triangle;90 -;5*(6 down;20 -);6 circle;90 -	0x880c524
+timeline	field	6 triangle;90 -;5*(6 down;20 -);6 circle;90 -;2*(6 down;20 -);6 circle;90 -	0x88170b8
+system	field	6 triangle;90 -;6*(6 down;20 -);6 circle;90 -	0x880c524
+field_load	field	6 triangle;90 -;6*(6 down;20 -);6 circle;90 -;6 circle;200 -	0x8805d58
+field_option	field	6 triangle;90 -;6*(6 down;20 -);6 circle;90 -;6 down;20 -;6 circle;90 -	0x8824edc
+backlog	field	6 square;90 -	0x88236c0
+# --- battles: a random one reached on foot, one started by an event
+battle_random	opening	34*(6 circle;120 -);200 right;90 -;200 right;90 -;100 right;90 -;6 circle;90 -;6 circle;90 -;150 right;90 -;6 circle;90 -;6 circle;90 -	0x8889f48
+battle_event	sol04:139	6*(6 circle;120 -)	0x8889f48
+# --- shop (instruction 0x816D, shop 0x011D), name entry asked by an event (0x8126), timed minigame
+shop	op:6d811d01	6 circle;200 -	0x884bf94
+shop_buy	op:6d811d01	6 circle;200 -;6 circle;90 -	0x884bf94
+shop_sell	op:6d811d01	6 circle;200 -;6 down;20 -;6 circle;90 -	0x884bf94
+name_in_event	op:268103000000	6 circle;200 -;6 circle;100 -	0x8807acc
+minigame	sol04:2028	12*(6 circle;90 -)	event
+choice_list	sol04:2029	10*(6 circle;90 -)	event
+# --- guild, tutorial, choices, world map, town guide
+guild_quests	sol00:40	6*(6 circle;90 -)	0x882e868
+tutorial	sol00:914	4*(6 circle;90 -)	event
+choice_rename	sol01:864	4*(6 circle;90 -)	event
+world_map	sol02:939	8*(6 circle;90 -)	event
+town_guide	sol00:1146	3*(6 circle;90 -)	event
+item_received	sol00:215	3*(6 circle;90 -)	event
+# --- story: an entry from each script file
+story_sol00_prologue	sol00:344	3*(6 circle;90 -)	event
+story_sol00	sol00:1021	3*(6 circle;90 -)	event
+story_sol01	sol01:871	9*(6 circle;90 -)	event
+story_sol02	sol02:1155	3*(6 circle;90 -)	event
+story_sol03	sol03:41	3*(6 circle;90 -)	event
+story_sol04	sol04:1801	3*(6 circle;90 -)	event
+story_sol05	sol05:1318	3*(6 circle;90 -)	event
+# --- movies by id (instruction 0x818A), and the ending event with its own credits
+movie_dragon	op:8a810100	200 -	0x88b3e34
+movie_01	op:8a810200	200 -	0x88b3e34
+movie_end_roll	op:8a810300	1200 -	0x88b3e34
+movie_fin	op:8a810400	200 -	0x88b3e34
+movie_tensei	op:8a810500	200 -	0x88b3e34
+movie_tako	op:8a810600	200 -	0x88b3e34
+movie_opening_m	op:8a810700	1500 -	0x88b3e34
+movie_opening_w	op:8a810800	1500 -	0x88b3e34
+ending	sol05:2262	30*(6 circle;120 -)	0x88b3e34
