@@ -30,6 +30,7 @@ import hashlib
 import json
 import re
 import sys
+import windows
 from collections import Counter
 from pathlib import Path
 
@@ -121,7 +122,7 @@ def write_doc(path, doc):
 def needs_english(entry):
     """Only JP holding Japanese is "untranslated": codes and blanks ("[color][var][end]", 40 rows in tybo) or text
     already in English ("THE END") would be re-queued forever and fail lint. Add this game's non-text kinds here."""
-    return (entry.get("kind") != "data" and not entry.get("en")
+    return (entry.get("kind") != "data" and entry.get("box") != "digits" and not entry.get("en")
             and bool(JAPANESE.search(TOKEN.sub("", entry.get("jp") or ""))))
 
 
@@ -139,7 +140,9 @@ def entry_key(entry):
 
 
 def limit_label(entry):
-    return f"{entry['max']}" if entry.get("max") else ""
+    limit = entry.get("max") or min((windows.limits()[v] for v in windows.views(entry)
+                                     if v in windows.limits()), default=None)
+    return str(limit) if limit else ""
 
 
 def lines(en):
@@ -156,7 +159,8 @@ def width_problems(entry, en):
     """Over the box's real limit; add lines per page here when boxes have a page limit."""
     if entry.get("max") and max(width(line, entry) for line in lines(en)) > entry["max"]:
         return [f"over the {entry['max']} limit"]
-    return []
+    return windows.problems(entry, en, TOKEN) if entry.get("id", "").startswith(
+        ("sol", "niko", "tables:", "eboot:", "sfo:")) else []
 
 
 def story(synopsis):
@@ -357,7 +361,7 @@ def split(size):
         path = TL / f"{name}.tsv"
         if path.exists():
             sys.exit(f"{path} already exists")
-        rows = [f"{entry_key(e)}\t{e.get('speaker', '')}\t{e.get('box', '')}\t{limit_label(e)}\t{e['jp']}" for e in batch]
+        rows = [f"{entry_key(e)}\t{e.get('speaker', '')}\t{windows.group(e) or ''}\t{limit_label(e)}\t{e['jp']}" for e in batch]
         path.write_text("\n".join(rows) + "\n", encoding="utf-8", newline="\n")
         jps = " ".join(TOKEN.sub("", e["jp"]) for e in batch)
         used = [(j, ens[0]) for jpl, ens, _ in terms for j in jpl if has_term(jps, j)]
@@ -529,13 +533,13 @@ def chapters(synopsis, out):
 def fit(text, box=None, key=None):
     """Dry run for translators: width per line against the limit of an entry in that box; with key, that entry's
     own limit and every check problems() runs (codes, glossary, stub against its JP), as check would see it."""
-    entry = index().get(key) if key else next((e for e in index().values() if e.get("box") == box), None) if box else {}
+    entry = index().get(key) if key else next((e for e in index().values() if windows.group(e) == box), None) if box else {}
     if entry is None:
         sys.exit(f"no entry {key!r}" if key else f"no entry has box {box!r}")
-    for line in lines(text):
-        print(f"{width(line, entry):5}  {line}")
+    for line in windows.display(text, TOKEN).split("\n"):
+        print(f"{windows.cells(line):5}  {line}")
     bad = problems(entry, text, glossary()) if key else width_problems(entry, text) + stub(text)
-    print(f"limit {entry.get('max') or 'none'}: " + ("; ".join(bad) or "OK"))
+    print(f"limit {limit_label(entry) or 'none'}: " + ("; ".join(bad) or "OK"))
     return 1 if bad else 0
 
 

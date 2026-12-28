@@ -1,0 +1,49 @@
+# group	wrap	line_max	shot	note
+# line_max counts ASCII advances. For px rows tools/windows.py handles the field-specific font, variables and fixed slots.
+dialogue	self	46	work/qa/marker/type/page0.png	3 rows x=51..419, 8 px. Arrow at x=426. Preserve the FEFE rows.
+portrait	self	46	work/qa/marker/story_sol05/proof.png	Portrait behind the same panel, x=51..419.
+speaker	px	17	work/qa/marker/type/page0.png	x=17..153, 8 px. Keep one line.
+nickname	px	7	work/qa/marker/alias/plate.png	Shared 17-cell speaker plate, reserve 10 for the name.
+choice	px	25	work/qa/marker/choice_list/proof.png	Portrait list x=234..450 at 8 px. Reserve two of 27 cells for the automatic ellipsis (marker 1B).
+hero_name	none	10	work/qa/marker/buy/buy.png	Shop card x=25..95, 7 px. Also 10 UTF-16 characters in the Latin OSK.
+name	px	16	work/qa/marker/type/opening.png	Name plate x=17..153. Allow a cell for the right curl.
+name_entry	none	40	work/qa/marker/type/entry.png	Firmware prompt centred at 240. Leave 40 px margins at 10 px per letter.
+hero	none	24	work/qa/marker/type/hero.png	Selection bio x=307..475, 7 px.
+hero_stats	px	23	work/qa/marker/type/hero.png	Two formatted values on the same 168 px line. Leave one blank.
+trait	none	14	work/qa/marker/stats/status.png	Status x=129..227 before the right-aligned value. Long stress label hits number.
+job	none	16	work/qa/marker/stats/status.png	Status x=157..269, 7 px.
+stat	none	10	work/qa/marker/stats/status.png	Status x=129..199, reserve remainder for values.
+equipment	none	14	work/qa/marker/buy/buy.png	Category x=377..475 at 7 px.
+slot	px	5	work/qa/marker/field/equipment.png	x=122..157 before equipped item, 7 px. JP includes fullwidth padding.
+item	px	17	work/qa/marker/buy/buy.png	Shop x=31..150 before price. Also check the shorter of status and bag.
+inventory	px	20	work/qa/marker/bag/inventory.png	x=126..266 before count, 7 px.
+equipped	px	18	work/qa/marker/stats/status.png	x=341..467 at 7 px.
+help	px	19	work/qa/marker/buy/buy.png	x=332..465 at 7 px, two rows separated by %K. The stress marker clips.
+item_detail	px	19	work/qa/marker/bag/inventory.png	x=337..470, two rows, same help text.
+bestiary	px	19	work/qa/marker/monster/entry.png	%Ms0097 selector, x=332..465, two lines.
+quest	none	30	work/qa/marker/journal/journal.png	x=157..367 after the prefix, 7 px.
+guild_title	none	29	work/qa/marker/quests/list.png	x=172..375 after the prefix.
+quest_detail	px	37	work/qa/marker/journal/detail.png	Three separate rows x=117..376, 7 px.
+quest_state	none	8	work/qa/marker/quests/list.png	Inline status, reserve 56 px.
+system	px	42	work/qa/marker/type/prompt.png	Centred system prompt x=92..388 at 7 px. Keep one row per message.
+answer	none	12	work/qa/marker/type/prompt.png	Centred response with left cursor at x=200 for a four-cell label.
+menu_list	px	9	work/qa/marker/field/menu.png	x=18..90, 8 px. Long marker hits divider.
+heading	px	10	work/qa/marker/field/menu.png	Small heading x=6..86, 8 px.
+button	px	6	work/qa/marker/stats/status.png	From button icon to next icon, 42 px.
+shop_label	none	6	work/qa/marker/buy/buy.png	Right columns 42 px each at 7 px.
+option	px	30	work/qa/marker/title_option/proof.png	Settings x=120..360, 8 px including current setting.
+option_value	none	6	work/qa/marker/title_option/proof.png	Reserve 48 px before right control.
+message	none	26	work/qa/marker/type/hero.png	Upper centre bar x=140..348, 8 px. Other headings split out.
+menu	px	34	work/qa/marker/guild_quests/proof.png	Prompt panel x=130..368 at 7 px.
+command	px	7	work/qa/marker/battle/step3.png	Icon button x=48..104, 8 px. Long marker hits corner.
+command_prompt	none	40	work/qa/marker/battle/step3.png	Battle heading x=16..336 at 8 px.
+battle	px	58	work/qa/marker/turn/f06.png	Action log x=10..474 at 8 px including actor and arguments.
+battle_voice	self	16	work/qa/marker/battle/step2.png	Bubble x=137..281, 9 px. Wrap starts too late. Reserve bottom right for icon.
+travel	none	52	work/qa/marker/travel/target.png	World map top strip centred at 240, leave 32 px each side.
+month	none	4	work/qa/marker/book/timeline.png	Four-byte field in the date at x=110, 8 px.
+timeline	px	32	work/qa/marker/book/timeline.png	Date prefix then entry from x=190 to scrollbar at x=460, leave 14 px.
+party_comment	none	78	work/qa/marker/comments/scroll4.png	Scrolling queue x=480 to off left, 10 px. 80-byte slot, even pairs.
+battle_comment	none	78	work/qa/marker/comments/scroll4.png	Same queue after colour and speed prefix removal. Check prefixed staging buffer too.
+place	none	20	work/qa/marker/preview/slot.png	Save location line starts x=175. Allow 200 px for label, then level. CP932 record has 23 usable bytes.
+disc_title	px	40	work/qa/marker/preview/slot.png	Disc title tested in the firmware TITLE line at x=180..465. Proportional system font.
+save	px	36	work/qa/marker/preview/slot.png	Firmware savedata title and details x=175..465, 8 px nominal. Preserve [0A] row breaks.

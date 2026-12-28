@@ -12,10 +12,19 @@ FIRST_OP, OPS = 0x8080, 310
 ARG_TABLE_OFFSET = 336903  # in sol00.bin; the game copies it to 0x0982534C
 LIST_ARGS = -2  # u16 values up to the next opcode
 NEWLINE = 0xFEFE
+# These conditionals jump over a whole branch, sometimes across indexed events.
+# Offset from the first byte of the opcode to the relative u24 itself.
+BRANCH = {0x8135: 3, 0x8136: 4, 0x813A: 3}
 
 
 def arg_table(sol00_bin):
-    return struct.unpack_from(f"<{OPS}h", sol00_bin, ARG_TABLE_OFFSET)
+    offset = 0
+    for _ in range(16):
+        nxt = int.from_bytes(sol00_bin[offset:offset+3], "little")
+        if not offset < nxt < len(sol00_bin):
+            raise ValueError(f"invalid section link at {offset:#x}")
+        offset = nxt
+    return struct.unpack_from(f"<{OPS}h", sol00_bin, offset+3)
 
 
 def char_len(lead):
@@ -80,14 +89,25 @@ def rebuild(data, table, edits=None):
     # sol0N has a prologue between the index and the first indexed block.
     body = bytearray(data[base:blocks[0][0]])
     offsets = {}
+    positions, branches = {}, []
     for start, end in blocks:
         offsets[start] = len(body).to_bytes(3, "little")
         for token in tokens(data, start, end, table):
+            positions[token[1]] = len(body)
             if token[0] == "text":
                 line = pending.pop(token[1], token[2])
                 body += b"\xfe\xfe" + line + b"\xfe\xfe"
             else:
+                if token[2] in BRANCH:
+                    delta = BRANCH[token[2]]
+                    p = token[1] + delta
+                    branches.append((len(body)+delta, p+int.from_bytes(data[p:p+3], "little")))
                 body += struct.pack("<H", token[2]) + token[3]
+    positions[len(data)] = len(body)
+    for p, target in branches:
+        if target not in positions:
+            raise ValueError(f"conditional targets non-token {target:#x}")
+        body[p:p+3] = (positions[target]-p).to_bytes(3, "little")
     if pending:
         raise ValueError(f"no text at {min(pending):#x}")
     return (len(index).to_bytes(3, "little")

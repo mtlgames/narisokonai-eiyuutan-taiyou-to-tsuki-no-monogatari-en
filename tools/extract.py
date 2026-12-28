@@ -21,11 +21,16 @@ EXTRA = {"sol02": {629966, 630644, 632163}, "sol04": {625910}, "sol05": {627830}
 
 def originals():
     """Always use the verified disc, never a stale unpacked file or emulator state."""
+    check_rom.check()
+    return disc_files(ISO)
+
+
+def disc_files(iso):
+    """Read the same set of files for extraction or a post-build audit."""
     import pyeboot
 
-    check_rom.check()
     files = {}
-    with ISO.open("rb") as disc, TemporaryDirectory() as tmp:
+    with iso.open("rb") as disc, TemporaryDirectory() as tmp:
         for path, lba, size, _ in iso9660.listing(disc):
             if path in ("/PSP_GAME/SYSDIR/EBOOT.BIN", "/PSP_GAME/PARAM.SFO"):
                 disc.seek(lba * 2048)

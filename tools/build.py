@@ -12,8 +12,9 @@ OUT = ROOT / "build/narisokonai_en.iso"
 
 
 def replacements():
-    """{path in the image: new bytes}. Empty until the insert steps exist (phase 5 on)."""
-    return {}
+    import batches
+    import insert
+    return insert.replacements(row for _, _, rows in batches.docs() for row in rows)
 
 
 def build(out=OUT):

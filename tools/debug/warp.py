@@ -107,6 +107,10 @@ class Game:
     def new_game(self):
         self.boot()
         self.play(NEW_GAME)
+        if self.u32(POS) == 174 + scr.events(disc_file(self.iso, "sol00.scr"))[899][1] - (
+                self.u32(DATA_PTR) - self.u32(BUF_PTR)):
+            # Let the carriage finish and arrive at the merchant's actual wait.
+            self.play("6 circle;200 -")
 
     def warp(self, script, event):
         """At a dialogue box: the next command the interpreter reads is EVENT's first."""
@@ -116,7 +120,10 @@ class Game:
             sys.exit(f"{script}: events are 0..{len(found) - 1}")
         buf = self.u32(BUF_PTR)
         base = 3 + 3 * len(found)
-        assert len(data) <= BUF_SIZE, f"{script}.scr is {len(data):#x} bytes, buffer {BUF_SIZE:#x}"
+        # The loader replaces its size word with the read count. Read the patched
+        # lui/ori pair instead, so both original and enlarged buffers work.
+        capacity = (self.u32(0x08807624) & 65535) << 16 | (self.u32(0x08807638) & 65535)
+        assert len(data) <= capacity, f"{script}.scr is {len(data):#x} bytes, buffer {capacity:#x}"
         assert self.run.ws.mem(buf, 3) != b"\0\0\0", "no script loaded: not in the game yet"
         self.write(buf, data)
         self.write(DATA_PTR, struct.pack("<I", buf + base))

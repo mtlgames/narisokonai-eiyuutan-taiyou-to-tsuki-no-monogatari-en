@@ -9,3 +9,6 @@
 - scripts/psp.py: `Run.run_to` resumes past breakpoints silently; to use a breakpoint as a scene proof, drive `cpu.runUntilTime` yourself and read `cpu.status` pc (`tools/debug/warp.py` `Game.executes`).
 - scripts/psp.py: the socket's 30 s timeout and a `MemoryError` in `recv` both hit on a machine loaded with other emulators: raise the timeout and retry the run once.
 - references/pipeline.md: PSP GCC pooled suffixes across unrelated uses. A bestiary string's final %K is also an interpreter constant. Check interior references before issuing markers.
+- references/pipeline.md: a byte-exact round trip left two relocation bugs invisible. Check for nested absolute links after ID bytes in data tables and relative branches inside scripts, even when the main event index is correct.
+- scripts/emu.py: a nonblank logo passed --smoke here. Check the selected menu item in the final frame too.
+- references/platform-psp.md: changing the OSK input mask alone missed a second language setting. Check MIPS delay slots and both the initial text and result buffers when extending the name limit.
