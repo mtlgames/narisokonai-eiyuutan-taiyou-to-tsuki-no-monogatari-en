@@ -40203,7 +40203,7 @@
    "sol05:018587"
   ],
   "jp": "食材げ～～っと！\\E",
-  "en": "Another ingredient! GOT iiiit!\\E"
+  "en": "We got an ingredient! GOT iiiit!\\E"
  },
  {
   "id": "sol00:017AB9",
@@ -40275,7 +40275,7 @@
    "sol05:0186C0"
   ],
   "jp": "ひとまず、食材げ～～～っと！\\E",
-  "en": "For now... Another ingredient! GOT iiiiiit!\\E"
+  "en": "For now... We got an ingredient! GOT iiiiiit!\\E"
  },
  {
   "id": "sol00:017D06",
@@ -40401,7 +40401,7 @@
    "sol05:018811"
   ],
   "jp": "やったぁ！　食材、げ～～っと！\\E",
-  "en": "We did it! Another ingredient! GOT iiiit!\\E"
+  "en": "We did it! We got an ingredient! GOT iiiit!\\E"
  },
  {
   "id": "sol00:017ED3",
@@ -147004,7 +147004,7 @@
    "sol05:06AC79"
   ],
   "jp": "階段を下りて港の反対側の方向へ……\\E",
-  "en": "Down, away from the port... Once you're down\nthe stairs, head away from the harbor......\\E"
+  "en": "Down, away from the port...\nWe take the stairs......\\E"
  },
  {
   "id": "sol00:06A360",
@@ -233909,7 +233909,7 @@
    "sol00:0B8641"
   ],
   "jp": "樹の神官に…",
-  "en": "To the priest..."
+  "en": "Tree priest..."
  },
  {
   "id": "sol00:0B84F7",
@@ -238940,7 +238940,7 @@
    "sol00:0BF0BC"
   ],
   "jp": "%Sフォリアの全てが知りたい！",
-  "en": "%SFolia! I must know all!"
+  "en": "%SI wanna know everything!"
  },
  {
   "id": "sol00:0BE709",

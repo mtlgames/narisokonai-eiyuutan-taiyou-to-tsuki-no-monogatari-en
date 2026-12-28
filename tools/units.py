@@ -55,6 +55,12 @@ def join(rows):
     return re.sub(r"%P0 %P1", " ", " ".join(parts))
 
 
+@lru_cache(None)
+def voice_fixes():
+    """tbl/voice-fixes.tsv: unit id, speaker, why. Labels the opcodes can't give or give wrongly (found by story readers)."""
+    return dict(line.split("\t")[:2] for line in (ROOT / "tbl/voice-fixes.tsv").read_text(encoding="utf-8").splitlines())
+
+
 def make(rows, box, speaker="", key=None):
     first = rows[0]
     unit = {"id": key or first["id"], "box": box, "speaker": speaker, "rows": rows, "event": first.get("event"),
@@ -84,7 +90,7 @@ def of(name, entries):
                 details = []
         return out
     if not name.startswith("sol"):
-        return [single(e, voices().get(e["id"], "")) for e in entries]
+        return [single(e, voice_fixes().get(e["id"]) or voices().get(e["id"], "")) for e in entries]
     groups = defaultdict(list)
     for e in entries:
         groups[e.get("dup") or e["id"]].append(e)
@@ -97,6 +103,7 @@ def of(name, entries):
         if not group:
             continue
         name_ = "/".join(dict.fromkeys(plate or "narration" if w == "plate" else w for w in who.split("/")))
+        name_ = voice_fixes().get(group[0]["id"], name_)
         if group[0]["box"] == "choice" or any(prefix(e["jp"]) for e in group[1:]) \
                 or any(suffix(e["jp"]) for e in group[:-1]):
             out += [single(e, name_) for e in group]

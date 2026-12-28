@@ -7211,7 +7211,7 @@
    "niko:00108A"
   ],
   "jp": "おい！　%NT0、麻痺してるのか？",
-  "en": "Hey! %NT0, are you paralyzed?"
+  "en": "Oh no! %NT0-san, are you paralyzed?"
  },
  {
   "id": "niko:0010AC",
@@ -7641,7 +7641,7 @@
    "niko:0011A6"
   ],
   "jp": "%NT0、いつまでしびれてやがる！",
-  "en": "%NT0, how long are you gonna sit there numb, darn it!"
+  "en": "%NT0-san, just how much longer do you intend to stay numb!?"
  },
  {
   "id": "niko:0011C8",
@@ -32021,7 +32021,7 @@
    "niko0049:0043F4"
   ],
   "jp": "大変！　リーダー、回復の指示を！",
-  "en": "Oh no! Leader, give the instruction to heal!"
+  "en": "Oh no! Leader, give us instructions to heal, quick!"
  },
  {
   "id": "niko:004232",
@@ -54609,7 +54609,7 @@
    "niko0049:00730B"
   ],
   "jp": "リーダー、ステキ～！",
-  "en": "Leader, you're wonderfulll!"
+  "en": "Leader, you're sooo wonderful!"
  },
  {
   "id": "niko:006F42",
@@ -66968,7 +66968,7 @@
    "niko0049:009BB1"
   ],
   "jp": "#6633CC,1,2,うそ、そんな、仇を、仇を",
-  "en": "#6633CC,1,2,No way, it can't be... Revenge... Revenge..."
+  "en": "#6633CC,1,2,No... That can't be... I have to avenge them... I have to..."
  },
  {
   "id": "niko:009D6A",
@@ -71161,7 +71161,7 @@
    "niko:00BAFD"
   ],
   "jp": "#6633CC,1,2,ワタシ、穢シタ、者、オボレテシマエ",
-  "en": "#6633CC,1,2,You... who tainted me... drown!"
+  "en": "#6633CC,1,2,You... who tainted me... be blown away!"
  },
  {
   "id": "niko:00BB2F",
@@ -71471,7 +71471,7 @@
    "niko0049:00B8E0"
   ],
   "jp": "#6633CC,1,2,革命万歳革命万歳革命万歳",
-  "en": "#6633CC,1,2,Long live revolution! Long live revolution! Long live revolution!"
+  "en": "#6633CC,1,2,Long live the revolution! The revolution! The revolution!"
  },
  {
   "id": "niko:00BD25",
@@ -72852,7 +72852,7 @@
    "niko:00CD14"
   ],
   "jp": "#6633CC,1,2,火の巫女カミラ様、私に力を！火の巫女カミラ様、私に力を！",
-  "en": "#6633CC,1,2,Camilla-sama, Camilla-sama! Lend your priestess of fire strength!"
+  "en": "#6633CC,1,2,Camilla-sama, grant me strength! Camilla-sama, grant me strength!"
  },
  {
   "id": "niko:00CD5C",
@@ -76606,7 +76606,7 @@
    "niko:00F439"
   ],
   "jp": "#6633CC,1,2,忘れないで、忘れないで、忘れないで、忘れないで、忘れないで、忘れないで",
-  "en": "#6633CC,1,2,Don't forget, don't forget, don't forget, don't forget me..."
+  "en": "#6633CC,1,2,Don't forget don't forget don't forget don't forget don't forget"
  },
  {
   "id": "niko:00F4A5",
@@ -77976,6 +77976,6 @@
    "niko0042:00FE0B"
   ],
   "jp": "#6633CC,1,2,我が民よ～、安らかに共に眠ろうぅぅぅぅ",
-  "en": "#6633CC,1,2,O my peeeople, let us sleep together in peeeeeace..."
+  "en": "#6633CC,1,2,O my people... Let us rest together in peace..."
  }
 ]

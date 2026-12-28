@@ -2,25 +2,23 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translation next (phases 0 to 5 passed, 2026-12-29).
+- **Phase:** 6. Translation in progress (phases 0 to 5 passed, 2026-12-29). Every line is in English and reviewed; the story
+  pass and the movies are being finished. `python -X utf8 tools/phase6.py` is the phase's check and says what is left.
 - **Done:** repo wired; recon (`tools/recon_check.py`, `docs/re/`); debug tool (`docs/re/debug.md`): warp to any event
-  (`tools/debug/warp.py`), 48 scenes regenerated with proofs (`tools/debug/regen.py`), string viewer
-  (`tools/debug/show.py`), opcode handler map (`tools/opcodes.py`, `tools/debug/cover.py`). Identity build
-  (`python -X utf8 tools/identity.py`, also in `tools/check.py`) repacked all 7,015 files byte-for-byte and
-  verified the re-signed EBOOT's ELF separately. Cold boot reached the title menu. Phase 4 extracted 41,225 JSON
-  rows. `python -X utf8 tools/extract.py check` passed, as did the loader comparison and `tools/check.py`.
-- **Marker check:** `python -X utf8 tools/marker.py` builds `build/markers.iso` with 40,759 IDs in 60 files,
-  scans with jp_left, boots to NewGame, measures 47 display groups and runs boxes.py. The first tour runs
-  19 emulator routes. Matching screenshots are cached in `work/qa/marker/` with index.tsv and text.tsv.
-  Use --tour to refresh. Keep the stock font. See `docs/re/text.md` and `docs/boxes.tsv` for limits.
-  Full tour and repeat check passed, as did `tools/check.py` (17 tests and 41,225 rows).
-- **Next:** phase 6. Follow the skill's translation and independent review steps. Read `docs/decisions.md`,
-  prepare the synopsis and glossary before batches, and check the longest names in the live UI. The cast
-  includes food names (Danish, Cornet, Peter, Pudding, Bread, Savarin, Muffin, Roll, Croque, Panini).
-  The normal build already reads en. Run `tools/batches.py fit` with an entry key for its actual limits.
-- **Watch for:** EBOOT suffixes share storage. Move references for full terms that need more space under D4.
-  Check the whole item dictionary against its 16-bit index as translations land. The firmware preview uses
-  a synthetic slot. Test actual saves, variable expansions, populated magic and skill lists, and all graphics
-  in the English build. Marker overruns are deliberate stress cases.
+  (`tools/debug/warp.py`), 48 scenes regenerated with proofs (`tools/debug/regen.py`), string viewer (`tools/debug/show.py`).
+  Identity build, extraction (41,225 rows) and marker build passed (`tools/identity.py`, `tools/extract.py check`,
+  `tools/marker.py`).
+- **Text:** 41,225 rows join into 24,016 units (`tools/units.py`: a message is translated whole, the tool wraps it into the game's
+  rows). Batches b001-b122 in `work/tl/` are merged into `script/`. Fix a line with an id<TAB>English file and
+  `tools/batches.py fix FILE --since none`; then `tools/echo.py` (a spoken line opens with its choice's words).
+- **Reviews (codex):** `tools/review.py`: batch reports in `work/review/`, waived findings with reasons in
+  `docs/review-waived.tsv`. Story pass in `work/qa/story/`: after any script edit run `tools/batches.py chapters`, `qa_gate.py init
+  work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`, then `tools/review.py recheck CHAPTER` for each stale chapter.
+- **Graphics:** textures and save icons by `tools/gfx.py`, movies by `tools/movies.py` (a full encode takes about 15 minutes; the output
+  in `gfx/out/` is not in git). `tools/build.py` doesn't read either yet.
+- **Next:** phase 7. Put `gfx.files()` and `movies.files()` into the build; widen fields and move EBOOT strings for the full wordings in
+  `docs/long-text.tsv` (D4, D11); patch the fixed-length string copies and settle every box in `docs/polish.md`.
+- **Watch for:** EBOOT suffixes share storage. Check the item dictionary against its 16-bit index. The firmware preview uses a synthetic
+  slot. Test actual saves, variable expansions, populated magic and skill lists, and all graphics in the English build.
 - **Open bugs:** none.
-- **Waiting on the user:** nothing.
+- **Waiting on the user:** nothing blocking. Nice to have: the readings of nine staff names marked "?" in `gfx/credits.tsv` are guesses.

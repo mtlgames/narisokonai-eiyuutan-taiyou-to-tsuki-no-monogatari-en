@@ -8,6 +8,8 @@
     python -X utf8 tools/review.py apply [b052 ...]           the same, written at once where the check accepts it and the
                                                   line is unchanged since (no names: every report without a fix file)
     python -X utf8 tools/review.py settle CHAPTER ...         write what the story reports suggest; prints what it can't
+    python -X utf8 tools/review.py recheck CHAPTER ...        after `batches.py chapters` and `qa_gate.py init`: review the
+                                                  corrections of a chapter (rechecks/, new verdict); resettle writes those
     python -X utf8 tools/review.py open [b052+b053 ...]       Critical and Important findings not dealt with yet
     python -X utf8 tools/review.py check                      exit 1 unless every batch has a report and no open finding
 
@@ -69,8 +71,13 @@ def review(group):
 def tell(name):
     chapter = STORY / "chapters" / f"{name}.txt"
     report = STORY / "reports" / f"{name}.md"
-    if not ask(prompt("docs/story-reviewer-brief.md", name, chapter.read_text(encoding="utf-8"), "Chapter file"), report):
-        return False
+    text = chapter.read_text(encoding="utf-8")
+    (STORY / "seen").mkdir(exist_ok=True)
+    (STORY / "seen" / f"{name}.txt").write_text(text, encoding="utf-8", newline="\n")  # what recheck compares with
+    return ask(prompt("docs/story-reviewer-brief.md", name, text, "Chapter file"), report) and verdict(report, name)
+
+
+def verdict(report, name):
     return subprocess.run([sys.executable, "-X", "utf8", f"{SCRIPTS}/qa_gate.py", "verdict", str(report),
                            str(STORY / "verdicts" / f"{name}.tsv"), "--polish", "docs/polish.md"], cwd=ROOT,
                           stdin=subprocess.DEVNULL).returncode == 0
@@ -146,7 +153,35 @@ def reported():
                   and "Assessment" in p.read_text(encoding="utf-8"))
 
 
-def settle(names):
+def lines_of(folder, name):
+    """[(heading, English)] of a chapter file."""
+    lines = (STORY / folder / f"{name}.txt").read_text(encoding="utf-8").splitlines()
+    return [(a, b.strip()) for a, b in zip(lines, lines[1:]) if a.startswith(">> ")]
+
+
+def recheck(name):
+    """A second look at a corrected chapter: the first report's findings and every line changed since."""
+    before = {a.split(" | ")[0]: (a, b) for a, b in lines_of("seen", name)}
+    now = lines_of("chapters", name)
+    changed = {i for i, (a, b) in enumerate(now) if before.get(a.split(" | ")[0]) != (a, b)}
+    if not changed:
+        print(f"{name}: nothing changed")
+        return True
+    text, last = [], -1
+    for i in sorted({j for c in changed for j in range(max(0, c-2), min(len(now), c+3))}):
+        if i != last+1:
+            text.append("...")
+        last = i
+        text += [now[i][0], f"   now: {now[i][1]}"]
+        if i in changed:
+            text.append(f"   was: {before.get(now[i][0].split(' | ')[0], ('', '(new)'))[1]}")
+    old = findings(STORY / "reports" / f"{name}.md")
+    message = prompt("docs/story-recheck-brief.md", name, "\n".join(
+        ["## The first report's findings", *old.values(), "", "## Changed lines", *text]), "Corrected chapter")
+    return ask(message, STORY / "rechecks" / f"{name}.md") and verdict(STORY / "rechecks" / f"{name}.md", name)
+
+
+def settle(names, reports="reports"):
     """Write what the chapters' story reports suggest, Minor included, where the check accepts it and the line still
     reads as the reviewer saw it. Prints the rest: refused ones, and findings whose wording is the line as it stands
     (a wrong speaker label: tbl/voice-fixes.tsv). Drops the settled Minors from docs/polish.md."""
@@ -154,7 +189,7 @@ def settle(names):
     for name in names:
         lines = (STORY / "chapters" / f"{name}.txt").read_text(encoding="utf-8").splitlines()
         seen = {a[3:].split(" | ")[0]: b.strip() for a, b in zip(lines, lines[1:]) if a.startswith(">> ")}
-        for key, text in suggestions(STORY / "reports" / f"{name}.md"):
+        for key, text in suggestions(STORY / reports / f"{name}.md"):
             entry = everything().get(key)
             if not entry or batches.SPAN.sub(" ", seen.get(key, "?")) != batches.SPAN.sub(" ", now[key]).replace(units.SEP, " "):
                 print(f"?? {key}: {text}\n   now {now.get(key)}")
@@ -182,8 +217,11 @@ def main(args):
             names = [p.stem for p in sorted((STORY / "chapters").glob("*.txt")) if not (STORY / "verdicts" / f"{p.stem}.tsv").exists()]
         with ThreadPoolExecutor(jobs) as pool:
             return 0 if all(list(pool.map(review if kind == "batch" else tell, names))) else 1
-    if kind == "settle":
-        return settle(names)
+    if kind == "recheck":
+        with ThreadPoolExecutor(jobs) as pool:
+            return 0 if all(list(pool.map(recheck, names))) else 1
+    if kind in ("settle", "resettle"):
+        return settle(names, "reports" if kind == "settle" else "rechecks")
     if kind == "draft":
         for name in names:
             draft(name)

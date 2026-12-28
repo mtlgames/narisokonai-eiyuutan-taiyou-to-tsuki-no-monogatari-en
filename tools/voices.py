@@ -14,7 +14,6 @@ import scr
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "tbl/voices.tsv"
-FIXES = ROOT / "tbl/voice-fixes.tsv"  # id, speaker, why: labels the opcodes can't give or give wrongly (found by story readers)
 HEROES = ["Danish", "Peter", "Bread", "Muffin", "Croque", "Cornet", "Pudding", "Roll", "Savarin", "Panini"]
 # niko*.scr has one event per speaker, in an order of its own (read from the lines: pronouns, verb endings, who is named)
 NIKO = {1: "Croque", 2: "apprentice adventurer", 3: "Schneider", 4: "Roll", 5: "Peter", 6: "Pudding", 7: "Bread",
@@ -105,7 +104,6 @@ def main():
     label = dict(rows)
     said = {i: "/".join(dict.fromkeys(w for s in slots for w in (label.get(s) or "").split("/") if w))
             for i, slots in wanted.items()}
-    said |= dict(r.split("\t")[:2] for r in FIXES.read_text(encoding="utf-8").splitlines())
     rows = [f"{i}\t{who}" for i, who in sorted(said.items()) if who]
     OUT.write_text("\n".join(rows) + "\n", encoding="utf-8", newline="\n")
     print(f"{len(rows)} lines with a speaker -> {OUT.relative_to(ROOT)}")

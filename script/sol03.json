@@ -530,7 +530,7 @@
    "sol03:0987B8"
   ],
   "jp": "音が鳴っても、じっとしていれば、警戒は解除されるのにな、ベロベロバ～カティア様万歳！",
-  "en": "Alarm? Stand still! Nyah! All hail Katia-sama!"
+  "en": "Nyah! Stay still, alarm ends! Hail Katia-sama!"
  },
  {
   "id": "sol03:09881B",
@@ -540,7 +540,7 @@
    "sol03:09881B"
   ],
   "jp": "宝箱に近づく奴は、カティア様の敵、革命軍の敵、排除する排除する",
-  "en": "Chest? Katia-sama's foe! Rebels' foe! Destroy!"
+  "en": "Near the chest? Katia-sama's foe! Destroy!"
  },
  {
   "id": "sol03:0988A8",
@@ -3078,7 +3078,7 @@
    "sol03:09E13B"
   ],
   "jp": "三つ目のドクロの所に早く行こう！",
-  "en": "Let's hurry to the third skull!",
+  "en": "Let's hurry to the three-eyed skull!",
   "dup": "sol03:09E13B"
  },
  {
@@ -5368,7 +5368,7 @@
    "sol03:0A26C0"
   ],
   "jp": "神官ゼルフ様だけが、上手に",
-  "en": "Somehow, only our priest, Zelf-sama,",
+  "en": "Our priest, Zelf-sama, is the only",
   "dup": "sol03:0A269E"
  },
  {
@@ -5379,7 +5379,7 @@
    "sol03:0A26DE"
   ],
   "jp": "見つけることが出来るんです\\E",
-  "en": "is any good at finding her.\\E",
+  "en": "one who's any good at finding her.\\E",
   "dup": "sol03:0A269E"
  },
  {
@@ -5460,7 +5460,7 @@
    "sol03:0A2BD1"
   ],
   "jp": "%Sあれは風の国の“つむじ風のダンス”さ",
-  "en": "%SIt's a Land of Wind dance"
+  "en": "%SIt's the Whirlwind Dance!"
  },
  {
   "id": "sol03:0A2C11",
@@ -5502,7 +5502,7 @@
    "sol03:0A2C85"
   ],
   "jp": "あれは風の国の“つむじ風のダンス”さ",
-  "en": "It's a Land of Wind dance, the Whirlwind",
+  "en": "It's the Whirlwind Dance! In the Land",
   "dup": "sol03:0A2C85"
  },
  {
@@ -5513,7 +5513,7 @@
    "sol03:0A2CAD"
   ],
   "jp": "『フモフモ』っていうイノシシの仲間の",
-  "en": "Dance! They do it to celebrate a good",
+  "en": "of Wind, they do it to celebrate a good",
   "dup": "sol03:0A2C85"
  },
  {
@@ -6695,7 +6695,7 @@
    "sol03:0A41AB"
   ],
   "jp": "ちょっと踊ってみたいかも～",
-  "en": "I kinda wanna try dancing it! But I wonder",
+  "en": "I kinda wanna try that daaance! But",
   "dup": "sol03:0A41AB"
  },
  {
@@ -6706,7 +6706,7 @@
    "sol03:0A41C9"
   ],
   "jp": "でも、あの部屋に何かあるのかなあ？\\E",
-  "en": "if there's something in that room?\\E",
+  "en": "I wonder if there's something in that room?\\E",
   "dup": "sol03:0A41AB"
  },
  {
@@ -15186,7 +15186,7 @@
    "sol03:0AE9E2"
   ],
   "jp": "%S風の神女様の神託を聞いた結果がこれだもの",
-  "en": "%SWe listened to her!"
+  "en": "%SWe took her advice!"
  },
  {
   "id": "sol03:0AEA6D",
@@ -15196,7 +15196,7 @@
    "sol03:0AEA6D"
   ],
   "jp": "%S確かに～！　フォリア様の凶運が",
-  "en": "%STrueee! Folia-sama's luck"
+  "en": "%SFolia-sama's bad luck!"
  },
  {
   "id": "sol03:0AEABD",
@@ -15283,7 +15283,7 @@
    "sol03:0AEBF3"
   ],
   "jp": "風の神女様の神託を聞いた結果がこれだもの",
-  "en": "We listened to her! And look where",
+  "en": "We took her advice! And look where",
   "dup": "sol03:0AEBF3"
  },
  {
@@ -15327,7 +15327,7 @@
    "sol03:0AECA1"
   ],
   "jp": "確かに～！　フォリア様の凶運が",
-  "en": "Trueee! Folia-sama's luck is so awful,",
+  "en": "Folia-sama's bad luck! You're riiight!",
   "dup": "sol03:0AECA1"
  },
  {
@@ -15338,7 +15338,7 @@
    "sol03:0AECC3"
   ],
   "jp": "悪い世界樹の実を引き寄せてるのかも～\\E",
-  "en": "maybe that's what's drawing in\nall the bad World Tree fruit...\\E",
+  "en": "Maybe that's what's drawing in\nall the bad World Tree fruit!\\E",
   "dup": "sol03:0AECA1"
  },
  {
@@ -15888,7 +15888,7 @@
    "sol03:0AF603"
   ],
   "jp": "はい　おそらく彼らの信念にも、",
-  "en": "Yes. I believe that there was",
+  "en": "Yes, they did care for this country. I believe",
   "dup": "sol03:0AF603"
  },
  {
@@ -15899,7 +15899,7 @@
    "sol03:0AF625"
   ],
   "jp": "正義はあったのだと思います…",
-  "en": "justice in their convictions, too...",
+  "en": "there was justice in their cause, too...",
   "dup": "sol03:0AF603"
  },
  {
@@ -15910,7 +15910,7 @@
    "sol03:0AF645"
   ],
   "jp": "ですが、やはり武力に訴えるのは間違っています\\E",
-  "en": "And yet, it is wrong to resort to force.\\E",
+  "en": "Even so, it is wrong to resort to force.\\E",
   "dup": "sol03:0AF603"
  },
  {
@@ -16973,7 +16973,7 @@
    "sol03:0B08A0"
   ],
   "jp": "きっと、フォリア様は",
-  "en": "I am certain that Folia-sama will",
+  "en": "I am certain that Folia-sama",
   "dup": "sol03:0B08A0"
  },
  {
@@ -16984,7 +16984,7 @@
    "sol03:0B08B8"
   ],
   "jp": "%P1無垢なる実%%P0も%P1月の盾%P0も手に入れることが",
-  "en": "be able to obtain both the %P1Pure%P0",
+  "en": "will obtain both the %P1Pure World%P0",
   "dup": "sol03:0B08A0"
  },
  {
@@ -16995,7 +16995,7 @@
    "sol03:0B08ED"
   ],
   "jp": "出来ると信じております\\E",
-  "en": "%P1Fruit%%P0 and the %P1Moon Shield%P0.\\E",
+  "en": "%P1Tree Fruit%%P0 and the %P1Moon Shield%P0.\\E",
   "dup": "sol03:0B08A0"
  },
  {
@@ -17796,7 +17796,7 @@
    "sol03:0B1784"
   ],
   "jp": "風の巫女、いいえ、革命軍め！",
-  "en": "Priestess? Ha! A rebel! Submit thyself",
+  "en": "Priestess? Ha! A rebel!",
   "dup": "sol03:0B1784"
  },
  {
@@ -17807,7 +17807,7 @@
    "sol03:0B17A4"
   ],
   "jp": "神妙にお縄を頂戴するのよ！\\E",
-  "en": "meekly to my ropes, wind priestess!\\E",
+  "en": "Surrender peaceably, thou scoundrel!\\E",
   "dup": "sol03:0B1784"
  },
  {
@@ -18155,7 +18155,7 @@
    "sol03:0B1F15"
   ],
   "jp": "フフッ…　状況は良くないようね…！\\E",
-  "en": "Heheh... The situation\ndoesn't look good, does it...!\\E"
+  "en": "Heh... So you've got me cornered, have you...!\\E"
  },
  {
   "id": "sol03:0B1F45",
@@ -18218,7 +18218,7 @@
    "sol03:0B2061"
   ],
   "jp": "だが、革命の成就を見届けるまで、",
-  "en": "But until I have seen the revolution",
+  "en": "But I will not stop until",
   "dup": "sol03:0B2061"
  },
  {
@@ -18229,7 +18229,7 @@
    "sol03:0B2085"
   ],
   "jp": "私は立ち止まるわけにはいかない！\\E",
-  "en": "through to the end, I cannot afford to stop!\\E",
+  "en": "I see our revolution triumph!\\E",
   "dup": "sol03:0B2061"
  },
  {
@@ -18240,7 +18240,7 @@
    "sol03:0B20CB"
   ],
   "jp": "このファルフベールのためにも！\\E",
-  "en": "For the sake of Falfvert, too!\\E"
+  "en": "For the sake of Falfvert itself!\\E"
  },
  {
   "id": "sol03:0B2183",
@@ -18790,7 +18790,7 @@
    "sol03:0B2F80"
   ],
   "jp": "%PN10についていく自信がないの\\E",
-  "en": "have the confidence to follow %PN10.\\E",
+  "en": "know if I can keep following %PN10.\\E",
   "dup": "sol03:0B2F54"
  },
  {
@@ -20347,7 +20347,7 @@
    "sol03:0B4B2B"
   ],
   "jp": "待て！",
-  "en": "Wait! Is this creature",
+  "en": "Wait! Is this",
   "dup": "sol03:0B4B2B"
  },
  {
@@ -23260,7 +23260,7 @@
    "sol03:0B7ECA"
   ],
   "jp": "%Sそれでは、罪を償っていただきましょうか？",
-  "en": "%STime to pay for your sins"
+  "en": "%STime to settle your debt?"
  },
  {
   "id": "sol03:0B7F26",
@@ -23314,7 +23314,7 @@
    "sol03:0B7FCA"
   ],
   "jp": "それでは、罪を償っていただきましょうか？\\E",
-  "en": "Time to pay for your sins, wouldn't you agree?\\E"
+  "en": "Time to settle your debt?\nWhat do you say, young lady?\\E"
  },
  {
   "id": "sol03:0B8010",
@@ -25363,7 +25363,7 @@
    "sol03:0BA247"
   ],
   "jp": "ちょっと複雑ねぇ…\\K",
-  "en": "It's a bit complicated, isn't it...?\\K",
+  "en": "I've got mixed feelings about it, dear...\\K",
   "dup": "sol03:0BA219"
  },
  {
@@ -31194,7 +31194,7 @@
    "sol03:0C103C"
   ],
   "jp": "%Sねえねえ、この辺で怪しいやつを見なかった？",
-  "en": "%SHey, hey! See anyone?"
+  "en": "%SHey! See anyone shady?"
  },
  {
   "id": "sol03:0C1092",
@@ -31236,7 +31236,7 @@
    "sol03:0C1106"
   ],
   "jp": "ねえねえ、この辺で怪しいやつを見なかった？\\E",
-  "en": "Hey, hey! See anyone?\nAny shady characters around here?\\E"
+  "en": "Hey! See anyone shady around here?\\E"
  },
  {
   "id": "sol03:0C11D1",
@@ -31268,7 +31268,7 @@
    "sol03:0C120D"
   ],
   "jp": "%Sそうだ、この辺りで怪しい人を見ませんでした？",
-  "en": "%SSeen anyone suspicious?"
+  "en": "%SUm, have you seen anyone"
  },
  {
   "id": "sol03:0C1265",
@@ -31310,7 +31310,7 @@
    "sol03:0C12F1"
   ],
   "jp": "そうだ、この辺りで怪しい人を見ませんでした？\\E",
-  "en": "Seen anyone suspicious\naround here, by any chance?\\E"
+  "en": "Um, have you seen anyone\nsuspicious around here?\\E"
  },
  {
   "id": "sol03:0C13BE",
@@ -31341,7 +31341,7 @@
    "sol03:0C13E6"
   ],
   "jp": "%Sすまない、この辺りで怪しい人物を見なかったか？",
-  "en": "%SSeen a suspicious person?"
+  "en": "%SPardon me. Have you seen"
  },
  {
   "id": "sol03:0C1440",
@@ -31383,7 +31383,7 @@
    "sol03:0C14AC"
   ],
   "jp": "すまない、この辺りで怪しい人物を見なかったか？\\E",
-  "en": "Seen a suspicious person anywhere\nin this area, if I may ask?\\E"
+  "en": "Pardon me. Have you seen anyone\nsuspicious in the vicinity?\\E"
  },
  {
   "id": "sol03:0C157B",
@@ -31590,7 +31590,7 @@
    "sol03:0C1A92"
   ],
   "jp": "そうだよ！　早くあいつを追わないと！\\E",
-  "en": "Yeah! We've gotta hurry up and catch up!\\E"
+  "en": "Yeah! Hurry! We've gotta catch up!\\E"
  },
  {
   "id": "sol03:0C1ADC",
@@ -36766,7 +36766,7 @@
    "sol03:0C8C78"
   ],
   "jp": "%S白色の実…？　初耳ですな",
-  "en": "%SWhite fruit? News to me."
+  "en": "%SWhite fruit, you say?"
  },
  {
   "id": "sol03:0C8C96",
@@ -36796,7 +36796,7 @@
    "sol03:0C8D1C"
   ],
   "jp": "白色の実…？　初耳ですな\\E",
-  "en": "White fruit? News to me.\\E"
+  "en": "White fruit, you say? Why, I've never heard\nof such a thing in all my years in trade.\\E"
  },
  {
   "id": "sol03:0C8D4C",
@@ -38696,7 +38696,7 @@
    "sol03:0CA5EA"
   ],
   "jp": "ザントフ神殿には、神女のカナ様がいるんだ",
-  "en": "At the Zantoff temple, there's the oracle,",
+  "en": "The oracle, Kana-sama, lives at",
   "dup": "sol03:0CA5D8"
  },
  {
@@ -38707,7 +38707,7 @@
    "sol03:0CA616"
   ],
   "jp": "あのきょとんとした瞳は",
-  "en": "Kana-sama. Those big, blank eyes",
+  "en": "the Zantoff temple. Those big, wondering",
   "dup": "sol03:0CA5D8"
  },
  {
@@ -38718,7 +38718,7 @@
    "sol03:0CA630"
   ],
   "jp": "吸い込まれそうになるほどなんだ！\\E",
-  "en": "of hers just about draw you right in!\\E",
+  "en": "eyes of hers just draw you right in!\\E",
   "dup": "sol03:0CA5D8"
  },
  {
@@ -39977,7 +39977,7 @@
    "sol03:0CB5CF"
   ],
   "jp": "革命軍、結構アッサリやられちまったんだな",
-  "en": "The rebels got wiped out pretty easy, huh.",
+  "en": "The rebels went down pretty easy, huh.",
   "dup": "sol03:0CB5C1"
  },
  {
@@ -44490,7 +44490,7 @@
    "sol03:0D147A"
   ],
   "jp": "%Sこれからはボクが革命軍の首領だ！",
-  "en": "%SI'm the rebel chief now!"
+  "en": "%SI'm the ringleader now!"
  },
  {
   "id": "sol03:0D14A0",
@@ -44598,7 +44598,7 @@
    "sol03:0D167A"
   ],
   "jp": "これからはボクが革命軍の首領だ！\\E",
-  "en": "I'm the rebel chief now!\\E"
+  "en": "I'm the ringleader now! The rebels follow me!\\E"
  },
  {
   "id": "sol03:0D16B8",
@@ -44663,7 +44663,7 @@
    "sol03:0D1817"
   ],
   "jp": "%Sこれからは私が革命軍の首領よ！",
-  "en": "%SI'll lead the rebels now!"
+  "en": "%SI'm your new ringleader!"
  },
  {
   "id": "sol03:0D183B",
@@ -44773,7 +44773,7 @@
    "sol03:0D1A05"
   ],
   "jp": "これからは私が革命軍の首領よ！\\E",
-  "en": "I'll lead the rebels now!\\E"
+  "en": "I'm your new ringleader! The rebels follow me!\\E"
  },
  {
   "id": "sol03:0D1A41",
@@ -44845,7 +44845,7 @@
    "sol03:0D1BAA"
   ],
   "jp": "%Sこれからはボクが革命軍の首領です！",
-  "en": "%SI'm the new rebel leader!"
+  "en": "%SI am the new ringleader!"
  },
  {
   "id": "sol03:0D1BD2",
@@ -44952,7 +44952,7 @@
    "sol03:0D1DB2"
   ],
   "jp": "これからはボクが革命軍の首領です！\\E",
-  "en": "I'm the new rebel leader!\\E"
+  "en": "I am the new ringleader! The rebels follow me!\\E"
  },
  {
   "id": "sol03:0D1DF2",
@@ -45574,7 +45574,7 @@
    "sol03:0D2D05"
   ],
   "jp": "%Sこれ以上、抵抗しても意味ないよ",
-  "en": "%SThere's no point anymore"
+  "en": "%SWhy keep fighting?"
  },
  {
   "id": "sol03:0D2D29",
@@ -45614,7 +45614,7 @@
    "sol03:0D2E89"
   ],
   "jp": "これ以上、抵抗しても意味ないよ",
-  "en": "There's no point anymore in",
+  "en": "Why keep fighting? There's no",
   "dup": "sol03:0D2E89"
  },
  {
@@ -45625,7 +45625,7 @@
    "sol03:0D2EAB"
   ],
   "jp": "大人しくしてね\\E",
-  "en": "fighting back. So be good, okaaay?\\E",
+  "en": "point anymore. So be good, okaaay?\\E",
   "dup": "sol03:0D2E89"
  },
  {
@@ -45789,7 +45789,7 @@
    "sol03:0D322E"
   ],
   "jp": "ごっこですって！",
-  "en": "Playing, you say!?",
+  "en": "You think we're playing games!?",
   "dup": "sol03:0D322E"
  },
  {
@@ -45800,7 +45800,7 @@
    "sol03:0D3242"
   ],
   "jp": "何も知らないくせに！\\E",
-  "en": "When you don't know a thing!\\E",
+  "en": "You don't know a thing!\\E",
   "dup": "sol03:0D322E"
  },
  {
@@ -45942,7 +45942,7 @@
    "sol03:0D3554"
   ],
   "jp": "覚えておきなさい！",
-  "en": "Remember this! As long as there are",
+  "en": "Remember this! As long as the people",
   "dup": "sol03:0D3554"
  },
  {
@@ -45953,7 +45953,7 @@
    "sol03:0D356A"
   ],
   "jp": "民の中に革命を望む心がある限り、",
-  "en": "hearts among the people that wish for",
+  "en": "yearn for revolution, the flame",
   "dup": "sol03:0D3554"
  },
  {
@@ -45964,7 +45964,7 @@
    "sol03:0D358E"
   ],
   "jp": "革命の火は燃え続けるのよ！\\E",
-  "en": "revolution, its flame will burn on!\\E",
+  "en": "of revolution will never die!\\E",
   "dup": "sol03:0D3554"
  },
  {

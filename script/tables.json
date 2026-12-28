@@ -7835,7 +7835,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "機動砲台馬車マークII",
-  "en": "Gun Wagon Mark II",
+  "en": "Gun Wagon Mk II",
   "bytes": 59
  },
  {
@@ -7988,7 +7988,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "３ターン味方全体の%K知力が増加",
-  "en": "For 3 turns, raises%Kparty intellect",
+  "en": "For 3 turns, raises%Kparty Wisdom",
   "bytes": 59
  },
  {
@@ -9365,7 +9365,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "フォースインパクト",
-  "en": "Force Impact",
+  "en": "Quadruple Impact",
   "bytes": 59
  },
  {
@@ -9383,7 +9383,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "フォースマイン",
-  "en": "Force Mine",
+  "en": "Quadruple Mine",
   "bytes": 59
  },
  {
@@ -15836,7 +15836,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "知力",
-  "en": "Intellect",
+  "en": "Wisdom",
   "bytes": 69
  },
  {
@@ -17825,7 +17825,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "初級冒険者向き      報酬:500 SOL",
-  "en": "Novice      Reward: 500 SOL",
+  "en": "Novice      Reward: 500 SOL Client:",
   "bytes": 63
  },
  {
@@ -17834,7 +17834,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "依頼主  ダリアディル留守番少年",
-  "en": "Client: Dahliadil Home-Alone Boy",
+  "en": "Dahliadil Shop-Sitting Boy Take",
   "bytes": 63
  },
  {
@@ -17843,7 +17843,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "キドラ村まで手紙を届け、少年に報告せよ",
-  "en": "Take a letter to Kidra, tell the boy",
+  "en": "a letter to Kidra and report back",
   "bytes": 63
  },
  {
@@ -18293,7 +18293,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "上級冒険者向き      報酬:2500 SOL",
-  "en": "Expert      Reward: 2500 SOL",
+  "en": "Expert      Reward: 2500 SOL Client:",
   "bytes": 63
  },
  {
@@ -18302,7 +18302,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "依頼主　リウレーシア神殿の兵士",
-  "en": "Client: Liuresia Temple Soldier",
+  "en": "Liuresia Temple Guard Please",
   "bytes": 63
  },
  {
@@ -18311,7 +18311,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "可愛い妹を護ってやってほしい",
-  "en": "Please protect my sweet little sister",
+  "en": "protect my sweet little sister",
   "bytes": 63
  },
  {

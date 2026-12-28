@@ -2850,7 +2850,7 @@
    "sol04:09B7E8"
   ],
   "jp": "%S%PN09様、一目見た瞬間から",
-  "en": "%S%PN09-sama, when I"
+  "en": "%S%PN09-sama, I fell"
  },
  {
   "id": "sol04:09B825",
@@ -2959,7 +2959,7 @@
    "sol04:09B951"
   ],
   "jp": "%PN09様、一目見た瞬間から",
-  "en": "%PN09-sama, when I first saw you,",
+  "en": "%PN09-sama, I fell in love",
   "dup": "sol04:09B951"
  },
  {
@@ -2970,7 +2970,7 @@
    "sol04:09B96E"
   ],
   "jp": "大好きなお金と同じぐらい",
-  "en": "I came to love you every bit",
+  "en": "with you the instant I saw you!",
   "dup": "sol04:09B951"
  },
  {
@@ -2981,7 +2981,7 @@
    "sol04:09B98A"
   ],
   "jp": "あなたのことが好きになりました！\\E",
-  "en": "as much as my beloved money!\\E",
+  "en": "I love you every bit as much as I love money!\\E",
   "dup": "sol04:09B951"
  },
  {
@@ -3388,7 +3388,7 @@
    "sol04:09CE03"
   ],
   "jp": "実が落とされた！",
-  "en": "Knocked down!"
+  "en": "The fruit's down!"
  },
  {
   "id": "sol04:09C101",
@@ -4308,7 +4308,7 @@
    "sol04:09D039"
   ],
   "jp": "知れないんですよ？　それに、放っておいたら、",
-  "en": "And if we leave it be, there's no telling",
+  "en": "And if we leave it there, there's no",
   "dup": "sol04:09D015"
  },
  {
@@ -4319,7 +4319,7 @@
    "sol04:09D069"
   ],
   "jp": "いつまた穢れてしまうか、わかりません\\E",
-  "en": "when it will become tainted again.\\E",
+  "en": "telling how soon it might become tainted!\\E",
   "dup": "sol04:09D015"
  },
  {
@@ -8298,7 +8298,7 @@
    "sol04:0A139B"
   ],
   "jp": "触らないでください！",
-  "en": "before you're satisfied!? Don't touch me!",
+  "en": "before you're satisfied!? Don't touch it!",
   "dup": "sol04:0A1373"
  },
  {
@@ -8309,7 +8309,7 @@
    "sol04:0A13B3"
   ],
   "jp": "私にまであなたの穢れがうつります！\\E",
-  "en": "Your taint will rub off on me too!\\E",
+  "en": "Your taint will spread to me, too!\\E",
   "dup": "sol04:0A1373"
  },
  {
@@ -8800,7 +8800,7 @@
    "sol04:0BDC6F"
   ],
   "jp": "%S月の神女様の祝福だっけ？",
-  "en": "%SA blessing, was it?"
+  "en": "%SWhat's this blessing?"
  },
  {
   "id": "sol04:0A20D3",
@@ -8822,7 +8822,7 @@
    "sol04:0BDD14"
   ],
   "jp": "月の神女様の祝福だっけ？",
-  "en": "A blessing, was it?",
+  "en": "What's this blessing? The Moon",
   "dup": "sol04:0A210B"
  },
  {
@@ -8834,7 +8834,7 @@
    "sol04:0BDD30"
   ],
   "jp": "それって何？\\E",
-  "en": "From the Moon oracle? What's that?\\E",
+  "en": "oracle's blessing or whatever?\nWhat's that supposed to be?\\E",
   "dup": "sol04:0A210B"
  },
  {
@@ -11248,7 +11248,7 @@
    "sol04:0A6255"
   ],
   "jp": "な、なんだと…！",
-  "en": "Wh-what...! Oh...",
+  "en": "Wh-what...! Oh, no...",
   "dup": "sol04:0A6255"
  },
  {
@@ -11259,7 +11259,7 @@
    "sol04:0A6269"
   ],
   "jp": "ああ…　な、なんてこった…！\\E",
-  "en": "O-of all the things to happen...!\\E",
+  "en": "I-I can't believe it...!\\E",
   "dup": "sol04:0A6255"
  },
  {
@@ -12173,7 +12173,7 @@
    "sol04:0A749B"
   ],
   "jp": "　なんのしがらみもないまっさらな世界…",
-  "en": "A brand-new world with no ties to anyone...",
+  "en": "A brand-new world with nothing hanging",
   "dup": "sol04:0A746D"
  },
  {
@@ -12184,7 +12184,7 @@
    "sol04:0A74C5"
   ],
   "jp": "　それはそれで…　うん…）\\E",
-  "en": "That might be nice... Yeah...)\\E",
+  "en": "over us... That might be nice... Yeah...)\\E",
   "dup": "sol04:0A746D"
  },
  {
@@ -14260,7 +14260,7 @@
    "sol04:0A9A3D"
   ],
   "jp": "まさか、世界樹の実の精霊だったとはな…",
-  "en": "Never figured you for...",
+  "en": "Never figured you for... the Spirit",
   "dup": "sol04:0A9A3D"
  },
  {
@@ -14271,7 +14271,7 @@
    "sol04:0A9A67"
   ],
   "jp": "だが、自分のことがわかって",
-  "en": "the Spirit of the World Tree Fruit.",
+  "en": "of the World Tree Fruit. Still, it must",
   "dup": "sol04:0A9A3D"
  },
  {
@@ -14282,7 +14282,7 @@
    "sol04:0A9A85"
   ],
   "jp": "よかったんじゃないか？\\E",
-  "en": "Still, isn't it nice to know about yourself?\\E",
+  "en": "feel good to finally know who you are, huh?\\E",
   "dup": "sol04:0A9A3D"
  },
  {
@@ -15007,7 +15007,7 @@
    "sol04:0AA687"
   ],
   "jp": "だ、誰がカブトムシだよ！",
-  "en": "Wh-who are you calling a beetle!?",
+  "en": "Wh-who are you calling a beetle!? The priest",
   "dup": "sol04:0AA687"
  },
  {
@@ -15018,7 +15018,7 @@
    "sol04:0AA6A3"
   ],
   "jp": "神官様が言ってるんだから、本当に決まってるよ！\\E",
-  "en": "The priest says so, so of course it's true!\\E",
+  "en": "said I'm a spirit, so I must be one!\\E",
   "dup": "sol04:0AA687"
  },
  {
@@ -15395,7 +15395,7 @@
    "sol04:0AAD63"
   ],
   "jp": "わ、私なんかで大丈夫かな…？\\E",
-  "en": "W-will someone like me be okay...?\\E",
+  "en": "C-can someone like me really pull it off...?\\E",
   "dup": "sol04:0AAD49"
  },
  {
@@ -16352,7 +16352,7 @@
    "sol04:0ABF67"
   ],
   "jp": "いつまでも落ち込んでるなんて、",
-  "en": "Moping around forever",
+  "en": "It's not like you to let",
   "dup": "sol04:0ABF4D"
  },
  {
@@ -16363,7 +16363,7 @@
    "sol04:0ABF89"
   ],
   "jp": "君らしくないよ\\E",
-  "en": "isn't like you.\\E",
+  "en": "something keep you down for long.\\E",
   "dup": "sol04:0ABF4D"
  },
  {
@@ -18588,7 +18588,7 @@
    "sol04:0AEBD8"
   ],
   "jp": "%S~80そうだ！　%PN04の記憶を信じろ！",
-  "en": "%S~80Yeah! Trust %PN04's"
+  "en": "%S~80Trust %PN04's memory"
  },
  {
   "id": "sol04:0AEC10",
@@ -18598,7 +18598,7 @@
    "sol04:0AEC10"
   ],
   "jp": "%S~81そうだ！　%PN04の記憶を信じて！",
-  "en": "%S~81Right! Trust %PN04's"
+  "en": "%S~81Trust %PN04's memory"
  },
  {
   "id": "sol04:0AEC48",
@@ -18951,7 +18951,7 @@
    "sol04:0AF230"
   ],
   "jp": "~80そうだ！　%PN04の記憶を信じろ！\\E",
-  "en": "~80Yeah! Trust %PN04's memory!\\E"
+  "en": "~80Trust %PN04's memory! Yeah!\\E"
  },
  {
   "id": "sol04:0AF278",
@@ -19125,7 +19125,7 @@
    "sol04:0AF592"
   ],
   "jp": "~81そうだ！　%PN04の記憶を信じて！\\E",
-  "en": "~81Right! Trust %PN04's memory!\\E"
+  "en": "~81Trust %PN04's memory! That's right!\\E"
  },
  {
   "id": "sol04:0AF5DA",
@@ -21704,7 +21704,7 @@
    "sol04:0B283B"
   ],
   "jp": "きゃああ！　神官様！！",
-  "en": "Eeeek! Lord Priest!!",
+  "en": "Aaaah! Lord Priest!! No...!",
   "dup": "sol04:0B283B"
  },
  {
@@ -21715,7 +21715,7 @@
    "sol04:0B2855"
   ],
   "jp": "そんな…！　ど、どうして…！？\\E",
-  "en": "No...! Wh-why would...!?\\E",
+  "en": "H-how could this happen!?\\E",
   "dup": "sol04:0B283B"
  },
  {
@@ -21857,7 +21857,7 @@
    "sol04:0B2B17"
   ],
   "jp": "口封じってヤツか…\\E",
-  "en": "So this is what they call silencing a man...\\E",
+  "en": "Guess somebody wanted him quiet...\\E",
   "dup": "sol04:0B2AF5"
  },
  {
@@ -22626,7 +22626,7 @@
    "sol04:0B3D8F"
   ],
   "jp": "月の神女様は、とても優しく",
-  "en": "The Moon oracle was a very",
+  "en": "The Moon oracle was a great lady...",
   "dup": "sol04:0B3D81"
  },
  {
@@ -22637,7 +22637,7 @@
    "sol04:0B3DAD"
   ],
   "jp": "偉大な方でした……\\E",
-  "en": "kind and great lady......\\E",
+  "en": "and so very kind...\\E",
   "dup": "sol04:0B3D81"
  },
  {
@@ -23992,7 +23992,7 @@
    "sol04:0B6788"
   ],
   "jp": "精気がなくなってる…\\E",
-  "en": "All the life's gone out of it...\\E",
+  "en": "It's like the life's draining out of it...\\E",
   "dup": "sol04:0B6768"
  },
  {
@@ -28643,7 +28643,7 @@
    "sol04:0BCA25"
   ],
   "jp": "おお、『無垢なる世界樹の実』を手に入れたか！",
-  "en": "Ohh, you have obtained the 'Pure World",
+  "en": "Ohh, you have obtained the 'Pure World Tree",
   "dup": "sol04:0BCA25"
  },
  {
@@ -28654,7 +28654,7 @@
    "sol04:0BCA55"
   ],
   "jp": "あとは、月の神殿で祝福をもらうのみ……",
-  "en": "Tree Fruit'! Only the Moon Temple's",
+  "en": "Fruit'! Only the Moon Temple's blessing",
   "dup": "sol04:0BCA25"
  },
  {
@@ -28665,7 +28665,7 @@
    "sol04:0BCA7F"
   ],
   "jp": "月の神殿へと急ぐのだ！！\\E",
-  "en": "blessing remains... Make haste!!\\E",
+  "en": "remains... Hurry to the Moon Temple!!\\E",
   "dup": "sol04:0BCA25"
  },
  {
@@ -29942,7 +29942,7 @@
    "sol04:0BE693"
   ],
   "jp": "世界樹の遥か上にある",
-  "en": "It lies far above the World Tree.",
+  "en": "It lies high up on the World Tree.",
   "dup": "sol04:0BE693"
  },
  {
@@ -29953,7 +29953,7 @@
    "sol04:0BE6AB"
   ],
   "jp": "まあ、おまえが場所を知らぬのは当然のこと",
-  "en": "Naturally, you would not know.",
+  "en": "Naturally, you would not know that.",
   "dup": "sol04:0BE693"
  },
  {
@@ -38664,7 +38664,7 @@
    "sol04:0CA8B8"
   ],
   "jp": "%L03000001泊 60 SOLです",
-  "en": "%L0300000One night is 60 SOL."
+  "en": "%L0300000It's 60 SOL a night."
  },
  {
   "id": "sol04:0CA93A",
@@ -39150,7 +39150,7 @@
    "sol04:0CB4E5"
   ],
   "jp": "ボクも……\\K",
-  "en": "getting so impatient, but I'm......\\K",
+  "en": "feeling so desperate, but I...\\K",
   "dup": "sol04:0CB4B9"
  },
  {
@@ -42735,7 +42735,7 @@
    "sol04:0D201A"
   ],
   "jp": "流される前に",
-  "en": "Stand by your own opinion",
+  "en": "Stand by your own judgment",
   "dup": "sol04:0D201A"
  },
  {
@@ -42746,7 +42746,7 @@
    "sol04:0D202A"
   ],
   "jp": "自分の意見を貫け！\\E",
-  "en": "before you are swept along!\\E",
+  "en": "before you get swept along!\\E",
   "dup": "sol04:0D201A"
  },
  {
@@ -43350,7 +43350,7 @@
    "sol04:0D278A"
   ],
   "jp": "（や、やだわ",
-  "en": "(Oh, d-dear me... Such a lovely",
+  "en": "(Oh, d-dear...",
   "dup": "sol04:0D278A"
  },
  {
@@ -43361,7 +43361,7 @@
    "sol04:0D279A"
   ],
   "jp": "　やっぱりこの方、素敵ですわ…）\\K",
-  "en": "person, just as I thought...)\\K",
+  "en": "Just my type, after all...)\\K",
   "dup": "sol04:0D278A"
  },
  {
@@ -43438,7 +43438,7 @@
    "sol04:0D2882"
   ],
   "jp": "もっと、黄昏の民の無念さは",
-  "en": "I do wish we would remember the sorrow",
+  "en": "I wish more of us would remember what",
   "dup": "sol04:0D2882"
  },
  {
@@ -43449,7 +43449,7 @@
    "sol04:0D28A0"
   ],
   "jp": "覚えておいてあげたいのですが…\\E",
-  "en": "of the people of Twilight better than we do...\\E",
+  "en": "the people of Twilight went through...\\E",
   "dup": "sol04:0D2882"
  },
  {
@@ -47630,7 +47630,7 @@
    "sol04:0D7277"
   ],
   "jp": "グオオオオッ！　許さん！",
-  "en": "Graaaaah! I will not have it!",
+  "en": "GRAAAAH! No more!",
   "dup": "sol04:0D7267"
  },
  {
@@ -47641,7 +47641,7 @@
    "sol04:0D7293"
   ],
   "jp": "これ以上、この国の民を傷つけることは",
-  "en": "I will not let you hurt the people",
+  "en": "I will not let you harm",
   "dup": "sol04:0D7267"
  },
  {
@@ -47652,7 +47652,7 @@
    "sol04:0D72BB"
   ],
   "jp": "許さんぞぉぉぉっ！\\E",
-  "en": "of this land any mooore!\\E",
+  "en": "my people ever again!\\E",
   "dup": "sol04:0D7267"
  },
  {
@@ -49187,7 +49187,7 @@
    "sol04:0D8F63"
   ],
   "jp": "王にはああ言ったが、",
-  "en": "I told the king otherwise, but no cure for",
+  "en": "I told the king it was all right...",
   "dup": "sol04:0D8F63"
  },
  {
@@ -49198,7 +49198,7 @@
    "sol04:0D8F7B"
   ],
   "jp": "この病の治療法は、まだ見つかっていない…",
-  "en": "this sickness has been found... That's why",
+  "en": "But we still haven't found a cure. That's",
   "dup": "sol04:0D8F63"
  },
  {
@@ -49209,7 +49209,7 @@
    "sol04:0D8FA7"
   ],
   "jp": "だからこそ全てを秘密にし、扉を封印したんだ\\E",
-  "en": "I kept it all secret and sealed the door.\\E",
+  "en": "why I kept it all secret and sealed the door.\\E",
   "dup": "sol04:0D8F63"
  },
  {
@@ -49339,7 +49339,7 @@
    "sol04:0D91A7"
   ],
   "jp": "当時の仲間とはお互いの心の声を",
-  "en": "My companion and I heard the voice",
+  "en": "My companion and I couldn't shut out the voice",
   "dup": "sol04:0D91A7"
  },
  {
@@ -49350,7 +49350,7 @@
    "sol04:0D91C9"
   ],
   "jp": "全て聞きあう破目になった…",
-  "en": "of the heart in each other.",
+  "en": "of the heart... We heard each other's",
   "dup": "sol04:0D91A7"
  },
  {
@@ -49361,7 +49361,7 @@
    "sol04:0D91E7"
   ],
   "jp": "それ以来、そいつとは会っていない…\\E",
-  "en": "Every last thought... We haven't met since...\\E",
+  "en": "every thought. We haven't met since...\\E",
   "dup": "sol04:0D91A7"
  },
  {
@@ -49493,7 +49493,7 @@
    "sol04:0D93C3"
   ],
   "jp": "%S本当に迷惑な話だ！",
-  "en": "%SMan, what a nuisance!"
+  "en": "%SMan, what a pain!"
  },
  {
   "id": "sol04:0D9423",
@@ -50707,7 +50707,7 @@
    "sol04:0DACFE"
   ],
   "jp": "本当に迷惑な話だ！",
-  "en": "Man, what a nuisance!",
+  "en": "Man, what a pain! It's YOUR curse!",
   "dup": "sol04:0DACFE"
  },
  {
@@ -50718,7 +50718,7 @@
    "sol04:0DAD14"
   ],
   "jp": "何であんたが受けた呪いを、",
-  "en": "It's YOUR curse! Why'd you have",
+  "en": "Why'd you have to go",
   "dup": "sol04:0DACFE"
  },
  {
@@ -50729,7 +50729,7 @@
    "sol04:0DAD32"
   ],
   "jp": "ボクたちにまで、うつすんだ！\\E",
-  "en": "to go and give it to us, too!?\\E",
+  "en": "and give it to us, too!?\\E",
   "dup": "sol04:0DACFE"
  },
  {

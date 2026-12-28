@@ -1,0 +1,26 @@
+# Story recheck brief - Narisokonai Eiyuutan
+
+A story reviewer read this chapter and the script was corrected. You check the corrections, in the light of the first report. Read-only:
+no edits, no git, no subagents. Return the report as your final message.
+
+## Input (in your dispatch)
+- The first report's Critical and Important findings.
+- Every line of the chapter that changed since, with two lines around it: `>> id | speaker | JP` / `now: EN` / `was: EN`. Lines without
+  `was:` are context and unchanged.
+- `docs/synopsis.md` (plot, reveals), `docs/style-reference.md` (voices), `glossary.md` (binding terms).
+
+## Judge
+- Is each finding dealt with? A line may be fixed with other words than those proposed. A finding about a wrong speaker is dealt with when the
+  label now names the right one; the name plate itself belongs to the original game.
+- Does a changed line break anything: meaning against the JP, the speaker's voice, the opening shared with its choice, the lines beside it?
+- Leave alone what you would only word differently, and all lines that did not change.
+
+## Report
+### Issues
+#### Critical (continuity break, reveal given away, wrong speaker)
+#### Important (a finding still open, or a changed line that is wrong or out of voice)
+#### Minor
+Each on one line: `id - JP gist - problem - suggested EN` (the complete message, one paragraph, no start or end codes, inner codes copied, ASCII plus ♪ ☆ ★ → ％).
+Write "None." under an empty heading.
+### Assessment
+`ok` (no Critical/Important) | `issue` - one sentence why.

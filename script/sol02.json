@@ -16981,7 +16981,7 @@
    "sol02:0AEDC7"
   ],
   "jp": "地下湖は、水の聖域とも呼ばれているのだけど",
-  "en": "The underground lake is also called the water",
+  "en": "The underground lake is also called the Water",
   "dup": "sol02:0AEDB5"
  },
  {
@@ -16992,7 +16992,7 @@
    "sol02:0AEDF5"
   ],
   "jp": "神女様の許可がないと、降りることができないの",
-  "en": "sanctuary. You can't go down there without",
+  "en": "Sanctuary. You can't go down there without",
   "dup": "sol02:0AEDB5"
  },
  {
@@ -17792,7 +17792,7 @@
    "sol02:0AFFA3"
   ],
   "jp": "%Sはい、ボクたちは世界樹の実を探して",
-  "en": "%SYes, we're looking for..."
+  "en": "%SYes, World Tree fruit."
  },
  {
   "id": "sol02:0AFFCB",
@@ -17822,7 +17822,7 @@
    "sol02:0B0027"
   ],
   "jp": "はい、ボクたちは世界樹の実を探して",
-  "en": "Yes, we're looking for World Tree fruit.",
+  "en": "Yes, World Tree fruit.",
   "dup": "sol02:0B0027"
  },
  {
@@ -17833,7 +17833,7 @@
    "sol02:0B004D"
   ],
   "jp": "旅をしているのです\\E",
-  "en": "That is the purpose of our journey.\\E",
+  "en": "We've been traveling in search of it.\\E",
   "dup": "sol02:0B0027"
  },
  {
@@ -18917,7 +18917,7 @@
    "sol02:0B17AB"
   ],
   "jp": "%Sではファルフベールへの行き方を",
-  "en": "%SThen could you tell us..."
+  "en": "%SThe way to Falfvert..."
  },
  {
   "id": "sol02:0B1734",
@@ -18960,7 +18960,7 @@
    "sol02:0B1867"
   ],
   "jp": "ではファルフベールへの行き方を",
-  "en": "Then could you tell us how to get",
+  "en": "The way to Falfvert... Could you tell us how",
   "dup": "sol02:0B1867"
  },
  {
@@ -18971,7 +18971,7 @@
    "sol02:0B1889"
   ],
   "jp": "教えていただけないでしょうか？\\E",
-  "en": "to Falfvert, if it's not too much trouble?\\E",
+  "en": "to get there, if it's not too much trouble?\\E",
   "dup": "sol02:0B1867"
  },
  {
@@ -19903,7 +19903,7 @@
    "sol02:0B2BDA"
   ],
   "jp": "行けるようになったの？\\E",
-  "en": "Are we able to go there now?\\E",
+  "en": "Can we finally set sail?\\E",
   "dup": "sol02:0B2BBC"
  },
  {
@@ -20397,7 +20397,7 @@
    "sol02:0B3504"
   ],
   "jp": "%Sそんなに誉めるなよ",
-  "en": "%SNo need for such praise."
+  "en": "%SYou'll make me blush."
  },
  {
   "id": "sol02:0B351C",
@@ -20437,7 +20437,7 @@
    "sol02:0B35B2"
   ],
   "jp": "そんなに誉めるなよ",
-  "en": "No need for such praise.",
+  "en": "You'll make me blush.",
   "dup": "sol02:0B35B2"
  },
  {
@@ -20448,7 +20448,7 @@
    "sol02:0B35C8"
   ],
   "jp": "俺たちは当然のことをしたまでさ\\E",
-  "en": "We only did what anyone would.\\E",
+  "en": "We only did what anyone would've done.\\E",
   "dup": "sol02:0B35B2"
  },
  {
@@ -22015,7 +22015,7 @@
    "sol02:0B50DC"
   ],
   "jp": "%S問われて名乗るもおこがましいが…",
-  "en": "%SSince you ask my name..."
+  "en": "%SModesty forbids me..."
  },
  {
   "id": "sol02:0B5102",
@@ -22112,7 +22112,7 @@
    "sol02:0B5238"
   ],
   "jp": "問われて名乗るもおこがましいが…",
-  "en": "Since you ask my name...",
+  "en": "Modesty forbids me...",
   "dup": "sol02:0B5238"
  },
  {
@@ -22123,7 +22123,7 @@
    "sol02:0B525C"
   ],
   "jp": "犯人は、私だ！\\E",
-  "en": "Presumptuous though it may be\nto introduce myself, the culprit is I!\\E",
+  "en": "But since you ask, the culprit is I!\\E",
   "dup": "sol02:0B5238"
  },
  {
@@ -25471,7 +25471,7 @@
    "sol02:0B8389"
   ],
   "jp": "いや、しかしこんな出会いがあるとは",
-  "en": "business. But to think we would meet",
+  "en": "business. And to think I should meet you here!",
   "dup": "sol02:0B8355"
  },
  {
@@ -25482,7 +25482,7 @@
    "sol02:0B83AF"
   ],
   "jp": "偶然というものは恐ろしいですなあ\\E",
-  "en": "like this! Chance is a frightful thing.\\E",
+  "en": "What a remarkable coincidence!\\E",
   "dup": "sol02:0B8355"
  },
  {
@@ -26155,7 +26155,7 @@
    "sol02:0B8F1A"
   ],
   "jp": "すぐにでも取り戻さねば！\\E",
-  "en": "We must win her back at once!\\E",
+  "en": "We must rescue her at once!\\E",
   "dup": "sol02:0B8EDC"
  },
  {
@@ -27027,7 +27027,7 @@
    "sol02:0B9AF8"
   ],
   "jp": "うむ、当然だ！　旅立つならば",
-  "en": "Hmph, naturally! Well, if we are",
+  "en": "Hmph, naturally! If you're in such a hurry,",
   "dup": "sol02:0B9AE6"
  },
  {
@@ -27038,7 +27038,7 @@
    "sol02:0B9B18"
   ],
   "jp": "では、さっさと行こうじゃないか\\E",
-  "en": "to set out, then let us be on our way.\\E",
+  "en": "then let us get on with the escort!\\E",
   "dup": "sol02:0B9AE6"
  },
  {
@@ -29002,7 +29002,7 @@
    "sol02:0BC350"
   ],
   "jp": "%Sフォリアさんの使命感がそんなものだったなんて…",
-  "en": "%SFolia-san, your duty..."
+  "en": "%SFolia-san, how could you?"
  },
  {
   "id": "sol02:0BC3A4",
@@ -29122,7 +29122,7 @@
    "sol02:0BC57C"
   ],
   "jp": "フォリアさんの使命感がそんなものだったなんて…",
-  "en": "Folia-san, your duty... is that really all",
+  "en": "Folia-san, how could you?",
   "dup": "sol02:0BC57C"
  },
  {
@@ -29133,7 +29133,7 @@
    "sol02:0BC5AE"
   ],
   "jp": "ガッカリですよ\\E",
-  "en": "it means to you? I'm very disappointed.\\E",
+  "en": "Is that really all your duty means\nto you...? I'm very disappointed.\\E",
   "dup": "sol02:0BC57C"
  },
  {
@@ -29644,7 +29644,7 @@
    "sol02:0BCEC0"
   ],
   "jp": "そうそう！",
-  "en": "Yeah, yeah!",
+  "en": "Me too!",
   "dup": "sol02:0BCEC0"
  },
  {
@@ -29655,7 +29655,7 @@
    "sol02:0BCECE"
   ],
   "jp": "ボクもフォリアのこと大好きだよ！\\E",
-  "en": "I love Folia, too!\\E",
+  "en": "I love you too, Folia!\\E",
   "dup": "sol02:0BCEC0"
  },
  {
