@@ -39,14 +39,22 @@ SCRIPT = ROOT / "script"
 GLOSSARY = ROOT / "glossary.md"
 MAX_ENTRIES = 150
 STUB = 6  # a multi-line entry's last line shorter than this is an orphaned word
-JAPANESE = re.compile(r"[぀-ヿ一-鿿]")
+JAPANESE = re.compile(r"[^\x00-\x7f　]")  # include half-width kana and punctuation-only dialogue
 BLANK = " 　"
 
 # ---- ADAPTER: this game's text format ----
-TOKEN = re.compile(r"\[[^\]\n]*\]")  # control codes and placeholders; must survive translation
-FREE = {"[n]"}  # layout codes the English may place freely; one ending in ":" frees every argument ("{pause:")
-VARIABLE = r"\[var[^\]]*\]"  # a number the game draws: "1st" comes out as "1th"
-PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # sprintf'd text: EN keeps JP's conversions in order
+PRINTF = re.compile(r"%[0-9]*[ds]")  # %x, %e, %u etc. are engine controls here
+TOKEN = re.compile(
+    r"\[[0-9A-F]{2}\]|\\[EK]|^#[0-9A-F]{6},[0-9]+,[0-9]+,|^\*[01]?|^~[0-9]{2}|@$|"
+    r"%S(?:~[0-9]{2}|\*[01]|%(?![a-zA-Z]))?|%L[0-9]{7}|%PN[0-9]{2}|%P[0-9]|"
+    r"%N(?:[ST][0-9]|[AEP0-9])|%G[BHT]?|%H[0-9]|%W(?:L[0-9]{2}|[0-9]{3})|"
+    r"%MT[0-9]{4}[WSG]|%M[A-Za-z][0-9]+(?:m260m|m427s85|m446|fj335)?|%M(?:BM|c)|"
+    r"%ZM[BG][0-9]|%iM(?:[MI][0-9]|[A-Z0-9])|"
+    r"%[BJO][A-Za-z]|%F[0-9](?:s[23])?|%X[0-9](?:p0)?|%[TRt][0-9]{2}|%[@#Dpu][0-9]|"
+    r"%%C[01]|%%[vK]|%[0-9]*[ds]|%[CKervxz]|%"
+)
+FREE = set()
+VARIABLE = r"(?:%[0-9]*d|%W[0-9]{3})"
 HONORIFICS = {}  # per the glossary ruling, e.g. {"先生": "-sensei", "さん": "-san"}; empty if honorifics are dropped
 NEWLINE = "\\n"  # how the script writes a line break inside en, e.g. "[nl]"
 PADS = set()  # codes that draw a blank cell (e.g. "[F4]"): placed freely, and count as blanks in the leading-blank check
@@ -113,7 +121,8 @@ def write_doc(path, doc):
 def needs_english(entry):
     """Only JP holding Japanese is "untranslated": codes and blanks ("[color][var][end]", 40 rows in tybo) or text
     already in English ("THE END") would be re-queued forever and fail lint. Add this game's non-text kinds here."""
-    return bool(JAPANESE.search(TOKEN.sub("", entry.get("jp") or ""))) and not entry.get("en")
+    return (entry.get("kind") != "data" and not entry.get("en")
+            and bool(JAPANESE.search(TOKEN.sub("", entry.get("jp") or ""))))
 
 
 def group_of(entry):
@@ -247,8 +256,8 @@ def problems(entry, en, terms):
     # beet: descs padded with spaces to a measured wrap of 36 split words in a box that wraps at 38
     if re.search(r" {3,}", plain.strip(BLANK)) and not re.search(f"[{BLANK}]{{2,}}", jp):
         out.append("run of spaces inside the English (padding to force a wrap? use the line-break code)")
-    want = Counter(t.lower() for t in TOKEN.findall(jp) if not free(t))  # [color 0f] == [color 0F]
-    have = Counter(t.lower() for t in TOKEN.findall(en) if not free(t))
+    want = Counter(t for t in TOKEN.findall(jp) if not free(t))
+    have = Counter(t for t in TOKEN.findall(en) if not free(t))
     if want != have:
         out.append(f"control codes differ: JP {dict(want)} EN {dict(have)}")
     # only where the JP has conversions: elsewhere an English "100%" is plain text (guardian, printed by shot)

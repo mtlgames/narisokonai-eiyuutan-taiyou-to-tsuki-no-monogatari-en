@@ -1,0 +1,931 @@
+[
+ {
+  "id": "niko0038:000096",
+  "event": 9,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:000096",
+   "niko0038:0000AF",
+   "niko0038:0000C8",
+   "niko0038:0000E1",
+   "niko0038:0000FA",
+   "niko0038:000113",
+   "niko0038:000146",
+   "niko0038:00015F",
+   "niko0038:000178",
+   "niko0038:000191",
+   "niko0038:0001AA",
+   "niko0038:0001C3",
+   "niko0038:0001DC",
+   "niko0038:0001F5",
+   "niko0038:00020E",
+   "niko0038:000227",
+   "niko0038:000240"
+  ],
+  "jp": "%PN11！　やめてくれ！",
+  "en": ""
+ },
+ {
+  "id": "niko0038:000259",
+  "event": 9,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:000259",
+   "niko0038:000267",
+   "niko0038:000275",
+   "niko0038:0004A5",
+   "niko0038:0004B3"
+  ],
+  "jp": "ああっ…！",
+  "en": ""
+ },
+ {
+  "id": "niko0038:0004C1",
+  "event": 9,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:0004C1",
+   "niko0038:0004D9",
+   "niko0038:0004F1",
+   "niko0038:00052B",
+   "niko0038:000637",
+   "niko0038:00064F",
+   "niko0038:000667",
+   "niko0038:00067F",
+   "niko0038:000697",
+   "niko0038:0006AF",
+   "niko0038:0006C7"
+  ],
+  "jp": "やるしかないのか…！",
+  "en": ""
+ },
+ {
+  "id": "niko0038:0008B0",
+  "event": 9,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:0008B0"
+  ],
+  "jp": "ううっ…　%PN11……",
+  "en": ""
+ },
+ {
+  "id": "niko0038:0008C7",
+  "event": 9,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:0008C7"
+  ],
+  "jp": "うわあっ！",
+  "en": ""
+ },
+ {
+  "id": "niko0038:000ACB",
+  "event": 9,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:000ACB"
+  ],
+  "jp": "うあっ！",
+  "en": ""
+ },
+ {
+  "id": "niko0038:000AD7",
+  "event": 9,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:000AD7",
+   "niko0038:000AF2",
+   "niko0038:000B0D",
+   "niko0038:000B28",
+   "niko0038:000B43"
+  ],
+  "jp": "ごめんよ…！　%PN11…！",
+  "en": ""
+ },
+ {
+  "id": "niko0038:000B78",
+  "event": 5,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:000B78",
+   "niko0038:000B90",
+   "niko0038:000BA8",
+   "niko0038:000BC0",
+   "niko0038:000BD8",
+   "niko0038:000BF0",
+   "niko0038:000C08",
+   "niko0038:000C20",
+   "niko0038:000C38",
+   "niko0038:000C50",
+   "niko0038:000C68",
+   "niko0038:000C80",
+   "niko0038:000C98",
+   "niko0038:000CB0",
+   "niko0038:000CC8",
+   "niko0038:000CE0",
+   "niko0038:000CF8",
+   "niko0038:000D10"
+  ],
+  "jp": "そんな…　そんな…！",
+  "en": ""
+ },
+ {
+  "id": "niko0038:000D28",
+  "event": 5,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:000D28",
+   "niko0038:000D3C",
+   "niko0038:000D50",
+   "niko0038:000FE8",
+   "niko0038:000FFC"
+  ],
+  "jp": "見てられません…",
+  "en": ""
+ },
+ {
+  "id": "niko0038:001010",
+  "event": 5,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:001010",
+   "niko0038:001028",
+   "niko0038:001040",
+   "niko0038:00107A",
+   "niko0038:001176",
+   "niko0038:00118E",
+   "niko0038:0011A6",
+   "niko0038:0011BE",
+   "niko0038:0011D6",
+   "niko0038:0011EE",
+   "niko0038:001206"
+  ],
+  "jp": "戦いたくないのに…！",
+  "en": ""
+ },
+ {
+  "id": "niko0038:0013D4",
+  "event": 5,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:0013D4"
+  ],
+  "jp": "%PN11を止めないと…",
+  "en": ""
+ },
+ {
+  "id": "niko0038:0013EB",
+  "event": 5,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:0013EB"
+  ],
+  "jp": "うああっ！",
+  "en": ""
+ },
+ {
+  "id": "niko0038:001609",
+  "event": 5,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:001609",
+   "niko0038:001627",
+   "niko0038:001645",
+   "niko0038:001663",
+   "niko0038:001681"
+  ],
+  "jp": "何もできなかった…　何も…",
+  "en": ""
+ },
+ {
+  "id": "niko0038:0016B9",
+  "event": 7,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:0016B9",
+   "niko0038:0016CF",
+   "niko0038:0016E5",
+   "niko0038:0016FB",
+   "niko0038:001711",
+   "niko0038:001727",
+   "niko0038:00173D",
+   "niko0038:001753",
+   "niko0038:001769",
+   "niko0038:00177F",
+   "niko0038:001795",
+   "niko0038:0017AB",
+   "niko0038:0017C1",
+   "niko0038:0017D7",
+   "niko0038:0017ED",
+   "niko0038:001803",
+   "niko0038:001819",
+   "niko0038:00182F"
+  ],
+  "jp": "無茶しやがって…！",
+  "en": ""
+ },
+ {
+  "id": "niko0038:001845",
+  "event": 7,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:001845",
+   "niko0038:001852",
+   "niko0038:00185F",
+   "niko0038:001A84",
+   "niko0038:001A91"
+  ],
+  "jp": "%PN11…！",
+  "en": ""
+ },
+ {
+  "id": "niko0038:001A9E",
+  "event": 7,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:001A9E",
+   "niko0038:001AB8",
+   "niko0038:001AD2",
+   "niko0038:001B10",
+   "niko0038:001C0C",
+   "niko0038:001C26",
+   "niko0038:001C40",
+   "niko0038:001C5A",
+   "niko0038:001C74",
+   "niko0038:001C8E",
+   "niko0038:001CA8"
+  ],
+  "jp": "なんでこんなことに…！",
+  "en": ""
+ },
+ {
+  "id": "niko0038:001E42",
+  "event": 7,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:001E42"
+  ],
+  "jp": "もうよせ…　%PN11……",
+  "en": ""
+ },
+ {
+  "id": "niko0038:00200D",
+  "event": 7,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:00200D"
+  ],
+  "jp": "この程度なら…！",
+  "en": ""
+ },
+ {
+  "id": "niko0038:002021",
+  "event": 7,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:002021",
+   "niko0038:002045",
+   "niko0038:002069",
+   "niko0038:00208D",
+   "niko0038:0020B1"
+  ],
+  "jp": "バカ野郎…　かっこつけすぎだぜ…",
+  "en": ""
+ },
+ {
+  "id": "niko0038:0020EF",
+  "event": 10,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:0020EF",
+   "niko0038:002109",
+   "niko0038:002123",
+   "niko0038:00213D",
+   "niko0038:002157",
+   "niko0038:002171",
+   "niko0038:00218B",
+   "niko0038:0021A5",
+   "niko0038:0021BF",
+   "niko0038:0021D9",
+   "niko0038:0021F3",
+   "niko0038:00220D",
+   "niko0038:002227",
+   "niko0038:002241",
+   "niko0038:00225B",
+   "niko0038:002275",
+   "niko0038:00228F",
+   "niko0038:0022A9"
+  ],
+  "jp": "なんてバカな真似を…！",
+  "en": ""
+ },
+ {
+  "id": "niko0038:0022C3",
+  "event": 10,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:0022C3",
+   "niko0038:0022D7",
+   "niko0038:0022EB",
+   "niko0038:002547",
+   "niko0038:00255B"
+  ],
+  "jp": "なんてことです…",
+  "en": ""
+ },
+ {
+  "id": "niko0038:00256F",
+  "event": 10,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:00256F",
+   "niko0038:002587",
+   "niko0038:00259F",
+   "niko0038:0025D5",
+   "niko0038:0026DD",
+   "niko0038:0026F5",
+   "niko0038:00270D",
+   "niko0038:002725",
+   "niko0038:00273D",
+   "niko0038:002755",
+   "niko0038:00276D"
+  ],
+  "jp": "申し訳ありません…！",
+  "en": ""
+ },
+ {
+  "id": "niko0038:002945",
+  "event": 10,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:002945"
+  ],
+  "jp": "%PN11を…　助けなければ……",
+  "en": ""
+ },
+ {
+  "id": "niko0038:002B88",
+  "event": 10,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:002B88",
+   "niko0038:002BA4",
+   "niko0038:002BC0",
+   "niko0038:002BDC",
+   "niko0038:002BF8"
+  ],
+  "jp": "何のためのお金でしょう…",
+  "en": ""
+ },
+ {
+  "id": "niko0038:002C2E",
+  "event": 1,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:002C2E",
+   "niko0038:002C52",
+   "niko0038:002C76",
+   "niko0038:002C9A",
+   "niko0038:002CBE",
+   "niko0038:002CE2",
+   "niko0038:002D06",
+   "niko0038:002D2A",
+   "niko0038:002D4E",
+   "niko0038:002D72",
+   "niko0038:002D96",
+   "niko0038:002DBA",
+   "niko0038:002DDE",
+   "niko0038:002E02",
+   "niko0038:002E26",
+   "niko0038:002E4A",
+   "niko0038:002E6E",
+   "niko0038:002E92"
+  ],
+  "jp": "確かに合理的な手段だ、しかし…！",
+  "en": ""
+ },
+ {
+  "id": "niko0038:002EB6",
+  "event": 1,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:002EB6",
+   "niko0038:002ECC",
+   "niko0038:002EE2",
+   "niko0038:00312A",
+   "niko0038:003140"
+  ],
+  "jp": "何か手はないのか…",
+  "en": ""
+ },
+ {
+  "id": "niko0038:003156",
+  "event": 1,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:003156",
+   "niko0038:003172",
+   "niko0038:00318E",
+   "niko0038:0031C4",
+   "niko0038:0032CA",
+   "niko0038:0032E6",
+   "niko0038:003302",
+   "niko0038:00331E",
+   "niko0038:00333A",
+   "niko0038:003356",
+   "niko0038:003372"
+  ],
+  "jp": "今はこうするしかない…！",
+  "en": ""
+ },
+ {
+  "id": "niko0038:00350E",
+  "event": 1,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:00350E"
+  ],
+  "jp": "バカな…　%PN11……",
+  "en": ""
+ },
+ {
+  "id": "niko0038:003707",
+  "event": 1,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:003707"
+  ],
+  "jp": "やるな…！",
+  "en": ""
+ },
+ {
+  "id": "niko0038:003715",
+  "event": 1,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:003715",
+   "niko0038:003737",
+   "niko0038:003759",
+   "niko0038:00377B",
+   "niko0038:00379D"
+  ],
+  "jp": "このボクが何もできないとは…！",
+  "en": ""
+ },
+ {
+  "id": "niko0038:0037D9",
+  "event": 8,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:0037D9",
+   "niko0038:0037F5",
+   "niko0038:003811",
+   "niko0038:00382D",
+   "niko0038:003849",
+   "niko0038:003865",
+   "niko0038:003881",
+   "niko0038:00389D",
+   "niko0038:0038B9",
+   "niko0038:0038D5",
+   "niko0038:0038F1",
+   "niko0038:00390D",
+   "niko0038:003929",
+   "niko0038:003945",
+   "niko0038:003961",
+   "niko0038:00397D",
+   "niko0038:003999",
+   "niko0038:0039B5"
+  ],
+  "jp": "戦えるわけないじゃない！",
+  "en": ""
+ },
+ {
+  "id": "niko0038:0039D1",
+  "event": 8,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:0039D1",
+   "niko0038:0039E7",
+   "niko0038:0039FD",
+   "niko0038:003C4B",
+   "niko0038:003C61"
+  ],
+  "jp": "どうすればいいの…",
+  "en": ""
+ },
+ {
+  "id": "niko0038:003C77",
+  "event": 8,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:003C77",
+   "niko0038:003C84",
+   "niko0038:003C91",
+   "niko0038:003CBE",
+   "niko0038:003DA7",
+   "niko0038:003DB4",
+   "niko0038:003DC1",
+   "niko0038:003DCE",
+   "niko0038:003DDB",
+   "niko0038:003DE8",
+   "niko0038:003DF5"
+  ],
+  "jp": "%PN11…！",
+  "en": ""
+ },
+ {
+  "id": "niko0038:003F9C",
+  "event": 8,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:003F9C"
+  ],
+  "jp": "%PN11…　やめて……",
+  "en": ""
+ },
+ {
+  "id": "niko0038:0041C5",
+  "event": 8,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:0041C5",
+   "niko0038:0041E1",
+   "niko0038:0041FD",
+   "niko0038:004219",
+   "niko0038:004235"
+  ],
+  "jp": "こんなの…　ひどすぎる…",
+  "en": ""
+ },
+ {
+  "id": "niko0038:00426B",
+  "event": 6,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:00426B",
+   "niko0038:00428D",
+   "niko0038:0042AF",
+   "niko0038:0042D1",
+   "niko0038:0042F3",
+   "niko0038:004315",
+   "niko0038:004337",
+   "niko0038:004359",
+   "niko0038:00437B",
+   "niko0038:00439D",
+   "niko0038:0043BF",
+   "niko0038:0043E1",
+   "niko0038:004403",
+   "niko0038:004425",
+   "niko0038:004447",
+   "niko0038:004469",
+   "niko0038:00448B",
+   "niko0038:0044AD"
+  ],
+  "jp": "ヤダ！　そんなの戦えないよ…！",
+  "en": ""
+ },
+ {
+  "id": "niko0038:0044CF",
+  "event": 6,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:0044CF",
+   "niko0038:0044E3",
+   "niko0038:0044F7",
+   "niko0038:004785",
+   "niko0038:004799"
+  ],
+  "jp": "見てられないよ…",
+  "en": ""
+ },
+ {
+  "id": "niko0038:0047AD",
+  "event": 6,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:0047AD",
+   "niko0038:0047C5",
+   "niko0038:0047DD",
+   "niko0038:004811",
+   "niko0038:004909",
+   "niko0038:004921",
+   "niko0038:004939",
+   "niko0038:004951",
+   "niko0038:004969",
+   "niko0038:004981",
+   "niko0038:004999"
+  ],
+  "jp": "戦いたくないのに…！",
+  "en": ""
+ },
+ {
+  "id": "niko0038:004B73",
+  "event": 6,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:004B73"
+  ],
+  "jp": "%PN11…　やだよ……",
+  "en": ""
+ },
+ {
+  "id": "niko0038:004B8A",
+  "event": 6,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:004B8A"
+  ],
+  "jp": "いたあっ！",
+  "en": ""
+ },
+ {
+  "id": "niko0038:004D88",
+  "event": 6,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:004D88"
+  ],
+  "jp": "まだ大丈夫･･･！",
+  "en": ""
+ },
+ {
+  "id": "niko0038:004D9B",
+  "event": 6,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:004D9B",
+   "niko0038:004DBD",
+   "niko0038:004DDF",
+   "niko0038:004E01",
+   "niko0038:004E23"
+  ],
+  "jp": "バカ…！　あんた、大バカよ…！",
+  "en": ""
+ },
+ {
+  "id": "niko0038:004E5F",
+  "event": 3,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:004E5F",
+   "niko0038:004E7B",
+   "niko0038:004E97",
+   "niko0038:004EB3",
+   "niko0038:004ECF",
+   "niko0038:004EEB",
+   "niko0038:004F07",
+   "niko0038:004F23",
+   "niko0038:004F3F",
+   "niko0038:004F5B",
+   "niko0038:004F77",
+   "niko0038:004F93",
+   "niko0038:004FAF",
+   "niko0038:004FCB",
+   "niko0038:004FE7",
+   "niko0038:005003",
+   "niko0038:00501F",
+   "niko0038:00503B"
+  ],
+  "jp": "o(TﾍTo) 戦イタクナイヨ…",
+  "en": ""
+ },
+ {
+  "id": "niko0038:005057",
+  "event": 3,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:005057",
+   "niko0038:00506B",
+   "niko0038:00507F",
+   "niko0038:0052C1",
+   "niko0038:0052D5"
+  ],
+  "jp": "(p_q＊) アウゥ…",
+  "en": ""
+ },
+ {
+  "id": "niko0038:0052E9",
+  "event": 3,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:0052E9",
+   "niko0038:0052FE",
+   "niko0038:005313",
+   "niko0038:005344",
+   "niko0038:00543A",
+   "niko0038:00544F",
+   "niko0038:005464",
+   "niko0038:005479",
+   "niko0038:00548E",
+   "niko0038:0054A3",
+   "niko0038:0054B8"
+  ],
+  "jp": "(ノд・。) グスン",
+  "en": ""
+ },
+ {
+  "id": "niko0038:0056C0",
+  "event": 3,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:0056C0"
+  ],
+  "jp": "(×ρ×) 誰カトメテ…",
+  "en": ""
+ },
+ {
+  "id": "niko0038:0058D4",
+  "event": 3,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:0058D4",
+   "niko0038:005904",
+   "niko0038:005934",
+   "niko0038:005964",
+   "niko0038:005994"
+  ],
+  "jp": "｡･ﾟﾟ '゜(＊/□＼＊) '゜ﾟﾟ･｡ ウワァァァン！！",
+  "en": ""
+ },
+ {
+  "id": "niko0038:0059DE",
+  "event": 11,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:0059DE",
+   "niko0038:0059FA",
+   "niko0038:005A16",
+   "niko0038:005A32",
+   "niko0038:005A4E",
+   "niko0038:005A6A",
+   "niko0038:005A86",
+   "niko0038:005AA2",
+   "niko0038:005ABE",
+   "niko0038:005ADA",
+   "niko0038:005AF6",
+   "niko0038:005B12",
+   "niko0038:005B2E",
+   "niko0038:005B4A",
+   "niko0038:005B66",
+   "niko0038:005B82",
+   "niko0038:005B9E",
+   "niko0038:005BBA"
+  ],
+  "jp": "覚悟を決めろと言うのか…",
+  "en": ""
+ },
+ {
+  "id": "niko0038:005BD6",
+  "event": 11,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:005BD6",
+   "niko0038:005BEA",
+   "niko0038:005BFE",
+   "niko0038:005E3E",
+   "niko0038:005E52"
+  ],
+  "jp": "眼を背けるな…！",
+  "en": ""
+ },
+ {
+  "id": "niko0038:005E66",
+  "event": 11,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:005E66",
+   "niko0038:005E76",
+   "niko0038:005E86",
+   "niko0038:005EAA",
+   "niko0038:005FA6",
+   "niko0038:005FB6",
+   "niko0038:005FC6",
+   "niko0038:005FD6",
+   "niko0038:005FE6",
+   "niko0038:005FF6",
+   "niko0038:006006"
+  ],
+  "jp": "すまない…！",
+  "en": ""
+ },
+ {
+  "id": "niko0038:0061A8",
+  "event": 11,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:0061A8"
+  ],
+  "jp": "%PN11を…　止めるのだ……",
+  "en": ""
+ },
+ {
+  "id": "niko0038:0063B1",
+  "event": 11,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:0063B1",
+   "niko0038:0063D3",
+   "niko0038:0063F5",
+   "niko0038:006417",
+   "niko0038:006439"
+  ],
+  "jp": "こんなもの…　勝利ではない…！",
+  "en": ""
+ },
+ {
+  "id": "niko0038:006475",
+  "event": 4,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:006475",
+   "niko0038:006491",
+   "niko0038:0064AD",
+   "niko0038:0064C9",
+   "niko0038:0064E5",
+   "niko0038:006501",
+   "niko0038:00651D",
+   "niko0038:006539",
+   "niko0038:006555",
+   "niko0038:006571",
+   "niko0038:00658D",
+   "niko0038:0065A9",
+   "niko0038:0065C5",
+   "niko0038:0065E1",
+   "niko0038:0065FD",
+   "niko0038:006619",
+   "niko0038:006635",
+   "niko0038:006651"
+  ],
+  "jp": "ヤダヤダヤダ！　ヤダよ～",
+  "en": ""
+ },
+ {
+  "id": "niko0038:00666D",
+  "event": 4,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:00666D",
+   "niko0038:006687",
+   "niko0038:0066A1",
+   "niko0038:0068F7",
+   "niko0038:006911"
+  ],
+  "jp": "こんなのってないよぉ…",
+  "en": ""
+ },
+ {
+  "id": "niko0038:00692B",
+  "event": 4,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:00692B",
+   "niko0038:006941",
+   "niko0038:006957",
+   "niko0038:00697F",
+   "niko0038:006A87",
+   "niko0038:006A9D",
+   "niko0038:006AB3",
+   "niko0038:006AC9",
+   "niko0038:006ADF",
+   "niko0038:006AF5",
+   "niko0038:006B0B"
+  ],
+  "jp": "ああ…！　ごめんね",
+  "en": ""
+ },
+ {
+  "id": "niko0038:006CB7",
+  "event": 4,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:006CB7"
+  ],
+  "jp": "そんなぁ…　%PN11……",
+  "en": ""
+ },
+ {
+  "id": "niko0038:006F2C",
+  "event": 4,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:006F2C"
+  ],
+  "jp": "いたいよぅ…",
+  "en": ""
+ },
+ {
+  "id": "niko0038:006F3C",
+  "event": 4,
+  "box": "party_comment",
+  "slots": [
+   "niko0038:006F3C",
+   "niko0038:006F56",
+   "niko0038:006F70",
+   "niko0038:006F8A",
+   "niko0038:006FA4"
+  ],
+  "jp": "うわぁぁぁぁぁぁぁん！",
+  "en": ""
+ }
+]

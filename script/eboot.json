@@ -1,0 +1,7086 @@
+[
+ {
+  "id": "eboot:088F3344",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vをチェックしています",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:088F335C",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%u0%z%x%v本ゲームは、オプション設定やクリアデータの保存用に",
+  "en": "",
+  "bytes": 59
+ },
+ {
+  "id": "eboot:088F3398",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vシステムデータを使用します",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:088F33B8",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v保存には%W003KB以上の空き容量が必要です",
+  "en": "",
+  "bytes": 43
+ },
+ {
+  "id": "eboot:088F33E4",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vシステムデータを作成しますか？",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:088F3408",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%u0%x%z%vメモリースティック%F3TM%F0の空き容量が不足しています",
+  "en": "",
+  "bytes": 63
+ },
+ {
+  "id": "eboot:088F3448",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vシステムデータの保存には%W003KB以上の",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:088F3470",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v空き容量が必要です",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:088F3488",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v空き容量確保のためデータを削除しますか？",
+  "en": "",
+  "bytes": 43
+ },
+ {
+  "id": "eboot:088F34B4",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vスリープモードに移行したため",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:088F34D4",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v処理が中断されました",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:088F34EC",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vシステムデータに",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F3500",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vクリアデータをセーブしました",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:088F3520",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vシステムデータを",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F3534",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vセーブしました",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F3548",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "exit",
+  "en": "",
+  "bytes": 7,
+  "kind": "data"
+ },
+ {
+  "id": "eboot:088F3550",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "power",
+  "en": "",
+  "bytes": 7,
+  "kind": "data"
+ },
+ {
+  "id": "eboot:088F3558",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "sol%02d.",
+  "en": "",
+  "bytes": 11,
+  "kind": "data"
+ },
+ {
+  "id": "eboot:088F3564",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "BIN",
+  "en": "",
+  "bytes": 3,
+  "kind": "data"
+ },
+ {
+  "id": "eboot:088F3568",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "SCR",
+  "en": "",
+  "bytes": 3,
+  "kind": "data"
+ },
+ {
+  "id": "eboot:088F356C",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vメモリースティック%F3TM%F0",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:088F358C",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vが入っていません",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F35A0",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vセーブに失敗しました。",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:088F35BC",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vこのメモリースティック%F3TM%F0は",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:088F35E0",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vロックされています",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:088F35F8",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%z%x%vシステムデータが",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:088F3610",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v%壊れています",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:088F3620",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%z%x%vゲームデータが",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:088F3638",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v壊れています",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:088F3648",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vシステムデータの",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F365C",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vロードに失敗しました",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:088F3674",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vシステムデータの作成に",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:088F3690",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v失敗しました",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:088F36A0",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v存在しません",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:088F36B0",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vメモリースティック%F3TM%F0への",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:088F36D4",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v書込みに失敗しました",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:088F36EC",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vの空き容量が足りません",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:088F3708",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vメモリースティック%F3TM%F0の",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:088F3728",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v読込みに失敗しました",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:088F3740",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vインストールが完了しました",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:088F3760",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vインストール機能を設定しましたので",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:088F3788",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vシステムデータに保存しますか？",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:088F37AC",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%x%z%vシステムデータが",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:088F37C4",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vロードしました",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F37D8",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vメモリースティック%F3TM%F0が",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:088F37F8",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v入っていません",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F380C",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vメモリースティック%F3TM%F0が入っていません",
+  "en": "",
+  "bytes": 47
+ },
+ {
+  "id": "eboot:088F383C",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v現在のシステムデータはデフォルト設定となります",
+  "en": "",
+  "bytes": 51
+ },
+ {
+  "id": "eboot:088F3870",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vこのままゲームを開始しますか？",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:088F3894",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vシステムデータを作成しない場合は",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:088F38B8",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vオプション設定やクリアデータが",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:088F38DC",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v保存されませんので、ご注意下さい",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:088F3900",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vシステムデータを作成しました",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:088F3920",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vシステムデータの保存は、",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:088F393C",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v通常のゲームデータの",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:088F3954",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v保存と同時に行われます",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:088F3970",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%z現在のシステムデータはデフォルト設定となります",
+  "en": "",
+  "bytes": 51
+ },
+ {
+  "id": "eboot:088F39A4",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%u1%x%z%vメモリースティック%F3TM%F0の空き容量が不足しています",
+  "en": "",
+  "bytes": 63
+ },
+ {
+  "id": "eboot:088F39E4",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vゲームデータの保存には%W003KB以上の",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:088F3A0C",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%u1%z%x%vメモリースティック%F3TM%F0の空き容量が不足しています",
+  "en": "",
+  "bytes": 63
+ },
+ {
+  "id": "eboot:088F476C",
+  "box": "save",
+  "storage": "nul",
+  "encoding": "utf8",
+  "jp": "処理が中断されました。",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:088F4790",
+  "box": "save",
+  "storage": "nul",
+  "encoding": "utf8",
+  "jp": "セーブが完了しました。",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:088F47B4",
+  "box": "save",
+  "storage": "nul",
+  "encoding": "utf8",
+  "jp": "空き容量が不足しています。セーブするには空き容量があと %s以上必要です。",
+  "en": "",
+  "bytes": 107
+ },
+ {
+  "id": "eboot:088F4820",
+  "box": "save",
+  "storage": "nul",
+  "encoding": "utf8",
+  "jp": "新規に作成します。よろしいですか？",
+  "en": "",
+  "bytes": 51
+ },
+ {
+  "id": "eboot:088F4854",
+  "box": "save",
+  "storage": "nul",
+  "encoding": "utf8",
+  "jp": "データを上書きします。よろしいですか？",
+  "en": "",
+  "bytes": 59
+ },
+ {
+  "id": "eboot:088F4890",
+  "box": "save",
+  "storage": "nul",
+  "encoding": "utf8",
+  "jp": "新規作成データ",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:088F48A8",
+  "box": "save",
+  "storage": "nul",
+  "encoding": "utf8",
+  "jp": "インストールデータ",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:088F48C4",
+  "box": "save",
+  "storage": "nul",
+  "encoding": "utf8",
+  "jp": "なりそこない英雄譚～太陽と月の物語～[0A]のインストールデータです",
+  "en": "",
+  "bytes": 91
+ },
+ {
+  "id": "eboot:088F4920",
+  "box": "save",
+  "storage": "nul",
+  "encoding": "utf8",
+  "jp": "システムデータ",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:088F4938",
+  "box": "save",
+  "storage": "nul",
+  "encoding": "utf8",
+  "jp": "なりそこない英雄譚～太陽と月の物語～[0A]のシステムデータです",
+  "en": "",
+  "bytes": 87
+ },
+ {
+  "id": "eboot:088F4990",
+  "box": "save",
+  "storage": "nul",
+  "encoding": "utf8",
+  "jp": "なりそこない英雄譚～太陽と月の物語～",
+  "en": "",
+  "bytes": 55
+ },
+ {
+  "id": "eboot:088F49C8",
+  "box": "save",
+  "storage": "nul",
+  "encoding": "utf8",
+  "jp": "%2d:%02d[0A]%s Lv.%d[0A]%s　%s　%s　%s",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:088F4AA0",
+  "box": "name_entry",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "その名前は登録できません。",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:088F4ABC",
+  "box": "name_entry",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "名前が空欄です。",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F4AD0",
+  "box": "name_entry",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "５文字以内で名前を入れて下さい。",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:088F606C",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "気絶",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6074",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%%v%s",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F607C",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "----",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6084",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "+",
+  "en": "",
+  "bytes": 3
+ },
+ {
+  "id": "eboot:088F6088",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "-",
+  "en": "",
+  "bytes": 3
+ },
+ {
+  "id": "eboot:088F608C",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%%v%3d",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6094",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%%v%3d/%3d",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F60A0",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "Ｏ　Ｎ",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F60A8",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "ＯＦＦ",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F60B0",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%2d:%02d",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F60BC",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": " ",
+  "en": "",
+  "bytes": 3
+ },
+ {
+  "id": "eboot:088F60C0",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "まだ習得していません",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:088F60D8",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "・%s",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F60E0",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "受注出来るクエストがありません｡",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:088F6100",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "未解決",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6108",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "解決",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6110",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "受付可",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6118",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "遂行中",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6120",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "遂行済",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6128",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "再受付可",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F6134",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "再遂行中",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F6140",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "％",
+  "en": "",
+  "bytes": 3
+ },
+ {
+  "id": "eboot:088F6144",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "---",
+  "en": "",
+  "bytes": 3
+ },
+ {
+  "id": "eboot:088F6148",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%%vキャンセル料 %d SOLを支払い､",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:088F6168",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v受注中のクエストをキャンセルしますか？",
+  "en": "",
+  "bytes": 43
+ },
+ {
+  "id": "eboot:088F6194",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "タイム %d秒　のこり %d秒",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:088F61B0",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%d×%d＝%d",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F61B8",
+  "box": "menu",
+  "storage": "suffix",
+  "encoding": "cp932",
+  "jp": "%d",
+  "en": "",
+  "parent": "eboot:088F61B0"
+ },
+ {
+  "id": "eboot:088F61BC",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%d SOL",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F61C4",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "の魔法",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F61CC",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "の指令",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F61D4",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "未修得",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F61DC",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "まだ受注していません｡",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:088F61F4",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*男前な",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F61FC",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*かっこいい",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F6208",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*真面目な",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F6214",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*お堅い",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F621C",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*たれ目の",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F6228",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*キツネ目の",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F6234",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*困り顔の",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F6240",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*筋肉質な",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F624C",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*弱そうな",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F6258",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*えくぼの",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F6264",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*そばかすの",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F6270",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*青白い顔の",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F627C",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*優男な",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6284",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*赤ら顔の",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F6290",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*顔色の悪い",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F629C",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*笑顔の",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F62A4",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*初々しい",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F62B0",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*目が大きい",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F62BC",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*大口の",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F62C4",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*しかめ顔の",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F62D0",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*可愛い",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F62D8",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*わし鼻の",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F62E4",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*しかめっ面の",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:088F62F4",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*強面の",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F62FC",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*優しげな",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F6308",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*ハンサムな",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F6314",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*色男な",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F631C",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*優男風の",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F6328",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*カッコいい",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F6334",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*太った",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F633C",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*痩せた",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6344",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*気取った",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F6350",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*ャoカスの",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F635C",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*哀愁の",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6364",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*色白の",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F636C",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*ゲジ眉の",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F6378",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*小さい目の",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F6384",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*男前の",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F638C",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*綺麗な",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6394",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*洒落た",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F639C",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*美人な",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F63A4",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*丸顔",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F63AC",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*元気な",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F63B4",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*楽しい",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F63BC",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*美声の",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F63C4",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*色気の",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F63CC",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*大人の",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F63D4",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*哀愁",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F63DC",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*垂目の",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F63E4",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*猫好き",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F63EC",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*犬好き",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F63F4",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*クールな",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F6400",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*夢見る",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6408",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*不思議な",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F6414",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*歌う",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F641C",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*悩める",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6424",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*笑う",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F642C",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*裸足の",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6434",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*ドキドキ",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F6440",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*惚けた",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6448",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*せっかち",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F6454",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*長身な",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F645C",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*酔いどれ",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F6468",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*ひ弱な",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6470",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*眠そうな",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F647C",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*貧乏な",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6484",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "の鏡",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F648C",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*熟練",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6494",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*若い",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F649C",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*渋い",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F64A4",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*丸顔の",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F64AC",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*日焼けした",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F64B8",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*鼻高",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F64C0",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*色白な",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F64C8",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*色黒な",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F64D0",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*太目の",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F64D8",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*若作り",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F64E0",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*福耳",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F64E8",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*小顔な",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F64F0",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*素朴な",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F64F8",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*ドジな",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6500",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*たぬき顔",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F650C",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*福耳な",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6514",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*無精ひげの",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F6520",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*老けた",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6528",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*茶色い目の",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F6534",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*青い目の",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F6540",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*困り顔",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6548",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*筋肉質",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6550",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*緑の",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6558",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*海の",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6560",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*不安な",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6568",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*敬虔な",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6570",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*気高き",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6578",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*吊目の",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6580",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*お洒落な",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F658C",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*不精な",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6594",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*福耳の",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F659C",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*名高い",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F65A4",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*鼻高い",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F65AC",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*小鼻の",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F65B4",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*二重の",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F65BC",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*金持ち",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F65C4",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*キツネ顔の",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F65D0",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*せっかちな",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F65DC",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*細目の",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F65E4",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*犬好きな",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F65F0",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*猫好きな",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F65FC",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*団子鼻の",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F6608",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*素敵な",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6610",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*たぬき顔の",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F661C",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*か弱い",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6624",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*強そうな",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F6630",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*純朴な",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6638",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*剛毛な",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6640",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*強力な",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6648",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*か細い",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6650",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*知性の",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6658",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*野生の",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6660",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*野暮な",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6668",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*知的な",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6670",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*豪華な",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6678",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*理性の",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6680",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*高貴な",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6688",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*一重の",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6690",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*筋肉質の",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F669C",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*孤独な",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F66A4",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*白い歯の",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F66B0",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*気の良い",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F66BC",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*豪快な",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F66C4",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*怯えた",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F66CC",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*びっくり",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F66D8",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*悩みの",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F66E0",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*酒飲み",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F66E8",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*働く",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F66F0",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*のんきな",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F66FC",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*親切な",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6704",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*若作りな",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F6710",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*かわいい",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F671C",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*美白の",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6724",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*気丈な",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F672C",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*力自慢",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6734",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*武器好き",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F6740",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*信仰豊かな",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F674C",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*悲しみ",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6754",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*勇敢な",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F675C",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*獰猛な",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6764",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*やさしい",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F6770",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*祈りの",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6778",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*青白い",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6780",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*怖がり",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6788",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*のんびり",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F6794",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*笑顔な",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F679C",
+  "box": "nickname",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "*優しい",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F67A4",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%s月%02d日 ",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F67B0",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%sDATA.BIN",
+  "en": "",
+  "bytes": 11,
+  "kind": "data"
+ },
+ {
+  "id": "eboot:088F67BC",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%s%s_%02d",
+  "en": "",
+  "bytes": 11,
+  "kind": "data"
+ },
+ {
+  "id": "eboot:088F67C8",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "wb",
+  "en": "",
+  "bytes": 3,
+  "kind": "data"
+ },
+ {
+  "id": "eboot:088F67CC",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "\\E",
+  "en": "",
+  "bytes": 3,
+  "kind": "data"
+ },
+ {
+  "id": "eboot:088F67D0",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "\\K",
+  "en": "",
+  "bytes": 3,
+  "kind": "data"
+ },
+ {
+  "id": "eboot:088F67D4",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "額に傷のある男",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:088F67E4",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "グラハム",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F67F0",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "\\k",
+  "en": "",
+  "bytes": 3,
+  "kind": "data"
+ },
+ {
+  "id": "eboot:088F67F4",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "\\e",
+  "en": "",
+  "bytes": 3,
+  "kind": "data"
+ },
+ {
+  "id": "eboot:088F67F8",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%S",
+  "en": "",
+  "bytes": 3,
+  "kind": "data"
+ },
+ {
+  "id": "eboot:088F67FC",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%s%s",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F6804",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "　",
+  "en": "",
+  "bytes": 3
+ },
+ {
+  "id": "eboot:088F6808",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%N",
+  "en": "",
+  "bytes": 3,
+  "kind": "data"
+ },
+ {
+  "id": "eboot:088F6884",
+  "box": "trait",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "勇気",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F6898",
+  "box": "trait",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "天運",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F6924",
+  "box": "trait",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "使命感",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F6938",
+  "box": "trait",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "好運",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F69C4",
+  "box": "trait",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "情熱",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F69D8",
+  "box": "trait",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "女運",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F6A64",
+  "box": "trait",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "強欲",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F6A78",
+  "box": "trait",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "商運",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F6B04",
+  "box": "trait",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "探究心",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F6B18",
+  "box": "trait",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "悪運",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F6BA4",
+  "box": "trait",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "強気",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F6BB8",
+  "box": "trait",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "幸運",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F6C44",
+  "box": "trait",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "勝気",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F6C58",
+  "box": "trait",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "運勢",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F6CE4",
+  "box": "trait",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "妄想",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F6CF8",
+  "box": "trait",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "強運",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F6D84",
+  "box": "trait",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "忠節",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F6D98",
+  "box": "trait",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "武運",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F6E24",
+  "box": "trait",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "功名心",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F6E38",
+  "box": "trait",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "加護",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F6EB4",
+  "box": "month",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "種の",
+  "en": "",
+  "bytes": 4
+ },
+ {
+  "id": "eboot:088F6EB9",
+  "box": "month",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "芽の",
+  "en": "",
+  "bytes": 4
+ },
+ {
+  "id": "eboot:088F6EBE",
+  "box": "month",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "双葉",
+  "en": "",
+  "bytes": 4
+ },
+ {
+  "id": "eboot:088F6EC3",
+  "box": "month",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "茎の",
+  "en": "",
+  "bytes": 4
+ },
+ {
+  "id": "eboot:088F6EC8",
+  "box": "month",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "葉の",
+  "en": "",
+  "bytes": 4
+ },
+ {
+  "id": "eboot:088F6ECD",
+  "box": "month",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "蕾の",
+  "en": "",
+  "bytes": 4
+ },
+ {
+  "id": "eboot:088F6ED2",
+  "box": "month",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "花の",
+  "en": "",
+  "bytes": 4
+ },
+ {
+  "id": "eboot:088F6ED7",
+  "box": "month",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "樹の",
+  "en": "",
+  "bytes": 4
+ },
+ {
+  "id": "eboot:088F6EDC",
+  "box": "month",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "枝の",
+  "en": "",
+  "bytes": 4
+ },
+ {
+  "id": "eboot:088F6EE1",
+  "box": "month",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "紅葉",
+  "en": "",
+  "bytes": 4
+ },
+ {
+  "id": "eboot:088F6EE6",
+  "box": "month",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "実の",
+  "en": "",
+  "bytes": 4
+ },
+ {
+  "id": "eboot:088F6EEB",
+  "box": "month",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "枯の",
+  "en": "",
+  "bytes": 4
+ },
+ {
+  "id": "eboot:088F7220",
+  "box": "menu",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "…",
+  "en": "",
+  "bytes": 3
+ },
+ {
+  "id": "eboot:088F75AC",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "剣士系",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F75B4",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "弓使い系",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F75C0",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "魔法使い系",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F75CC",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "格闘家系",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F75D8",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "盗賊系",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F75E0",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "教師系",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F75E8",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "料理人系",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F75F4",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "芸人系",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F75FC",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "競技者系",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F7608",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "農民系",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F7610",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "商人系",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F7618",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "戦士系",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F7620",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "錬金術師系",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F762C",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "忍者系",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F7634",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "大工系",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F763C",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "未装備",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F7644",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "未登録",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F764C",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "効果は無かった",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:088F765C",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "武器",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F7664",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "頭部防具",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F7670",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "胴部防具",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F767C",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "盾",
+  "en": "",
+  "bytes": 3
+ },
+ {
+  "id": "eboot:088F7680",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "足部防具",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F768C",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "装飾",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F7694",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "火属性魔法",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F76A0",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "水属性魔法",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F76AC",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "風属性魔法",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F76B8",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "樹属性魔法",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F76C4",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "作戦",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F76CC",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "アイテム",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:088F76D8",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "攻撃",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F76E0",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "回復",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F76E8",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "補助",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F76F0",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "特別な効果はない",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F7704",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "戦闘開始時に敵を%K眠らせる効果がある",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:088F772C",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "戦闘開始時に全員の%K精神力が上がる",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:088F7750",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "戦闘開始時に敵の%K防御力を下げる",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:088F7774",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "戦闘開始時に敵を%K混乱状態にできる",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:088F7798",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "戦闘開始時に全員の%K体力が小回復する",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:088F77C0",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "戦闘開始時に敵に%K攻撃を仕掛ける",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:088F77E4",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "戦闘開始時に全員の%K素早さが上がる",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:088F7808",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "戦闘開始時に全員の%K魔法防御力が上がる",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:088F7830",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "戦闘開始時に全員の%K魔力が小回復する",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:088F7858",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "戦闘開始時に敵に%K呪いをかける",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:088F7878",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "戦闘開始時に全員の%K防御力が上がる",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:088F789C",
+  "box": "equipment",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "戦闘開始時に全員の%K攻撃力が上がる",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:088F7BB4",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v使用できません",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F7BC8",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vＭＰが足りません",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F7BDC",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "--------------",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:088F7BEC",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v展示する魔物がいません",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:088F7C08",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v%MM8",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F7C10",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v%MM9",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F7C18",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v%MM3",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F7C20",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v%MM4",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:088F7C28",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vこれ以上持てません",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:088F7C40",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v毒を受けてません",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F7C54",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v毒を回復しました",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F7C68",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vアイテムを使った！",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:088F7C80",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%%v現在使用しているため、選択出来ません",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:088F7CA8",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%%v全て登録しているため、選択出来ません",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:088F7CD0",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%%v全て装備しているため、選択出来ません",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:088F7CF8",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%%v職業が[%s]になりました",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:088F7D14",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%z%x%vインストールデータが既に存在します",
+  "en": "",
+  "bytes": 43
+ },
+ {
+  "id": "eboot:088F7D40",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vデータを上書きしますか？",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:088F7D5C",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v%PN01か%PN06のどちらか一方だけ選択可能",
+  "en": "",
+  "bytes": 43
+ },
+ {
+  "id": "eboot:088F7D88",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v保存しました。",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F7D9C",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v失敗しました。",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F7DB0",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v再受付出来ません",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:088F7DC4",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v既に受注しています",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:088F7DDC",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vクエストをキャンセルしました",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:088F7DFC",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vお金がたりません。",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:088F7E14",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vクエストを受注しました",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:088F7E30",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v通達しました",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:088F7E40",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v購入しました",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:088F7E50",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v売却しました",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:088F7E60",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v馬車を変更しました",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:088F7E78",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v魔物を変更しました",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:088F7E90",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vフィールドでしか使えません",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:088F7EB0",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vフィールドにしか置けません",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:0893F4F8",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "自分の頭を捜し求め%K徘徊し続けている霊",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893F520",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "毒茸を食べ続けた霊%K吐息は強力な毒ガス",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893F548",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "亡き船長を探し求め%K彷徨い続けている霊",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893F570",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "元海賊の船長の怨念%K夜に船を徘徊する",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893F598",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "凶悪化してしまった%K戦士の霊",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:0893F5B8",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "体中がコケに覆わた%Kゴーレム",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:0893F5D8",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "白いフサフサの毛皮%K大きな鉤爪が特徴的",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893F600",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "水晶体でできている%Kその体は光を透す",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893F628",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "背中の巨大ゼンマイ%Kが特徴のゴーレム",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893F650",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "音無く忍び寄り    %K毒牙で敵を仕留める",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893F678",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "全身が赤い炎の様な%K皮膚が特徴の大蛇",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893F6A0",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "巨大な体と牙を持ち%K相手を威嚇する",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:0893F6C4",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "葉に毒の養分がある%K不思議な木の魔物",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893F6EC",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "枯木の魔物        %K不思議な力を宿す",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893F714",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "突然変異した木%K根から養分を吸う",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:0893F738",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "鋭い牙が特徴%K狙われたら注意",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:0893F758",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "白い毛皮で覆われた%K神秘的な狼",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:0893F778",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "体中に不思議な模様%Kが浮き出た狼",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:0893F79C",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "相手を毒で麻痺させ%K血を吸おうとする",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893F7C4",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "水辺を好み住み着き%Kなんでも凍らせる",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893F7EC",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "火山地帯に住み着き%K温泉が大好きな魔物",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893F814",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "騒がしさを好み人の%K多い場所を好む魔物",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893F83C",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "暗闇とじめじめした%K場所を好む魔物",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:0893F860",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "船の中を彷徨う亡霊%K成仏できないでいる",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893F888",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "元は人間だった霊%K成仏できないでいる",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893F8B0",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "黒く艶やかな毛並み%K闇を好んで生息する",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893F8D8",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "澄んだ青碧の毛並み%K水辺を好む",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:0893F8F8",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "気性が荒く常に%K威嚇している",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:0893F918",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "体全身の不思議な%K紋様が特徴",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:0893F938",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "頭に羽を宿し風を%K好んで生息する",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:0893F95C",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "強い魔力を内に秘め%Kている不思議な魔物",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893F984",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "革命軍の秘密兵器%K精密にできている",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:0893F9A8",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "小さな見た目とは%K裏腹にかなり凶悪　",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893F9D0",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "月の神殿を守る%K聖なる獣",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:0893F9EC",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "光る珠を持つ魔物%K緑の多い森を好む",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:0893FA10",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "光る珠を持つ魔物%K綺麗な水辺を好む",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:0893FA34",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "光る珠を持つ魔物%K寒い地域を好む",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:0893FA58",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "光る珠を持つ魔物%K灼熱の暑さを好む",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:0893FA7C",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "光る珠を持つ魔物%K聖なる光を好む",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:0893FAA0",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "水辺や寒い地域に%K好んで生息する怪魚",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893FAC8",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "暗くじめじめした所%Kに好んで生息する魚",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893FAF0",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "天空の中を泳ぐ%K不思議な魚",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:0893FB0C",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "マグマの中を泳ぐ%K暑さに強い怪魚",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:0893FB30",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "暖かい地域を好み%K森の中に生息する",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:0893FB54",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "水面や海の上を好み%K生息している魔鳥",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893FB7C",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "七色の翼が特徴的%K強力な魔力を持つ",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:0893FBA0",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "狭く暗い場所を好む%K傷ついても再生する",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893FBC8",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "戦士姿の巨大トカゲ%K自慢の盾で防御する",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893FBF0",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "顔を転がす魔物%K灼熱の暑さを好む",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:0893FC14",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "顔を転がす魔物%K静かな森を好む",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:0893FC34",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "顔を転がす魔物%K火山でも生息できる",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:0893FC58",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "顔を転がす魔物%K緑の多い森を好む",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:0893FC7C",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "世界樹の葉で作った%K面をつけた･･･魔物？",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893FCA4",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "豪華な造りの仮面を%Kつけた･･･魔物？",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:0893FCC8",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "背中のキノコが特徴%K胞子を跳ばす",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:0893FCEC",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "背中のキノコが特徴%K動きが遅い",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:0893FD0C",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "背中のキノコが特徴%Kうねうねしている",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893FD34",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "背中のキノコが特徴%K動かない事が多い",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893FD5C",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "人型の犬の魔物%K戦闘力に長けている",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:0893FD80",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "人型の狼の魔物俊敏%Kな動きで獲物を狙う",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893FDA8",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "不思議な面影をした%K赤と橙色をした魔物",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893FDD0",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "不思議な面影をした%K緑と青色をした魔物",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893FDF8",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "不思議な面影をした%K紫と赤色をした魔物",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893FE20",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "不思議な面影をした%K青と紫色をした魔物",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893FE48",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "凄まじい怪力%K近付く者はなぎ払う",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:0893FE6C",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "怪力がじまんだが%K足は遅い",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:0893FE88",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "柔軟な体を持つ魔物%K水を好んで生息する",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893FEB0",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "柔軟な体を持つ魔物%K湿気の多い所を好む",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893FED8",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "柔軟な体を持つ魔物%K緑の多い森を好む",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893FF00",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "柔軟な体を持つ魔物%K他者と違う力を持つ",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893FF28",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "木の幹が化けた魔物%K半透明の体が特徴",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893FF50",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "木の芽が化けた魔物%K巨大な口で人を襲う",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893FF78",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "海を荒らす船を%K沈没させる水の神様",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:0893FF9C",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "ダイバー姿の魚人%K美脚が自慢",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:0893FFBC",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "ダイバー姿の魚人%K海を自由に駆け回る",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0893FFE4",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "ダイバー姿の魚人%K泳ぎは意外と苦手",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:08940008",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "ダイバー姿の魚人%K水辺に生息する",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:0894002C",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "上半身が女性の魔物%K寄る人を誘惑する",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:08940054",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "美しい姿で惑わし%K近づく者を締上げる",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0894007C",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "恋人への執着心で%K魔物化してしまった",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:089400A4",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "巨大な一つ目が特徴%K湿気の多い所を好む",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:089400CC",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "巨大な一つ目が特徴%Kたまに上下逆になる",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:089400F4",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "巨大な一つ目が特徴%K暖かい所が好き",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:08940118",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "巨大な一つ目が特徴%K睨まれないよう注意",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:08940140",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "盗賊手下%K",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:0894014C",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "盗賊幹部%K",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:08940158",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "顔(？)を転がす魔物%K灼熱の暑さを好む",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:08940180",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "頭に羽を宿し風を%Kを好んで生息する",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:089401A4",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "風の神官の分身",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:089401B4",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "スカルボーンの親玉%K秘密の洞窟が住処",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:089401DC",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "火山にに住み着つく%K温泉が大好きな魔物",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:08940204",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "坑道に住み着ついた%K巨大な虫の魔物",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:08940228",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "ファルフベールに%K現れた不思議な魔物",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:08940250",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "オクトパス",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:0894025C",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "ボスボーンにいつも%Kこき使われている",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:08940284",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "グリンブルド",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:08940294",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "革命軍の秘密を守る%K機械式の魔物",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:089402B8",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "迷いの森の主で%K巨大な魔物",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:089402D4",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "世界樹の実が穢れを%K受け魔物化したもの",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:089402FC",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "水の神官アラネイの%K使い魔　主人を守る",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:08940324",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "泉に住み着いた%K真っ赤なドラゴン",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:08940348",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "世界樹を守り続ける%K聖なるドラゴン",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:0894036C",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "間抜けな顔が特徴的%K足は珍味と称される",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:08940394",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "既に穢れていた種%K魔物化してしまった",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:089403BC",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "灼熱の溶岩に晒され%K魔物化した種",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:089403E0",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "エレンの国の水源を%Kふさいでいた元凶",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:08940408",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "革命軍の兵器として%K魔物化された実",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:0894042C",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "火の神官%K",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:08940438",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "太陽の剣と種の精を%K守っていた魔物",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:0894045C",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "盗賊%K",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:08940464",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "黄昏%K",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:0894046C",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "プティング%K",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:0894047C",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "デニッシュ%K",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:0894048C",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "ピーター%K",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:08940498",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "ブレッド%K",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:089404A4",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "マフィン%K",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:089404B0",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "クロック%K",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:089404B8",
+  "box": "bestiary",
+  "storage": "suffix",
+  "encoding": "cp932",
+  "jp": "%K",
+  "en": "",
+  "parent": "eboot:089404B0",
+  "kind": "data"
+ },
+ {
+  "id": "eboot:089404BC",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "コルネ%K",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:089404C8",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "サヴァラン%K",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:089404D8",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "ロール%K",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:089404E4",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "パニーニ%K",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:089404F0",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "黄昏の国の門番%K心優しい性格",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:08940510",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "黄昏の国の門番%K気性が激しい性格",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:08940534",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "水の神官%K",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:08940540",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "実の穢れを受けて%K魔物化してしまった",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:08940568",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "風の神官%K",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:08940574",
+  "box": "bestiary",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "風の神官２%K",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:08940584",
+  "box": "hero",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "パニーニ",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:08940590",
+  "box": "hero",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "シュナイダー",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:089405A0",
+  "box": "hero",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "見習い冒険者",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:089405B0",
+  "box": "hero",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "　攻撃力が高く、剣などの",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:089405CC",
+  "box": "hero",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "　武器の扱いに優れる",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:089405E4",
+  "box": "hero",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "HP %W002  MP %W102",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:089405F8",
+  "box": "hero",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "攻撃力　%W202　 防御力　%W302",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:08940618",
+  "box": "hero",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "魔攻撃　%W802　 魔防御　%W902",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:08940638",
+  "box": "hero",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "素早さ　%W502　 知力　　%W402",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:08940658",
+  "box": "hero",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "勇気　　%W602　 天運　　%W702",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:08940678",
+  "box": "hero",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "　すばやく行動ができ、",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:08940690",
+  "box": "hero",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "　援護行動に優れる",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:089406A4",
+  "box": "hero",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "強気　　%W602　 幸運　　%W702",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:08940DC8",
+  "box": "travel",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vどこに行きますか？",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:08940DE0",
+  "box": "travel",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vよろしいですか？",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:08940DF4",
+  "box": "travel",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vは　い",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:08940E00",
+  "box": "travel",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vいいえ",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:08940E0C",
+  "box": "travel",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v飛び先を選んで下さい",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:08941320",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vインストール機能が解除されました",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:08941344",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vインストールデータが見つかりません",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0894136C",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vインストールデータの一部が不足しています",
+  "en": "",
+  "bytes": 43
+ },
+ {
+  "id": "eboot:08941398",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vインストールデータが改ざん",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:089413B8",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vされているかもしれません",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:089413D4",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vインストールデータへのアクセス中に",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:089413FC",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vエラーが発生しました",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:08941808",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "レベル",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:08941810",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "ＨＰ",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:08941818",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "ＭＰ",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:08941820",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "魔法攻撃力",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:08941824",
+  "box": "battle",
+  "storage": "suffix",
+  "encoding": "cp932",
+  "jp": "攻撃力",
+  "en": "",
+  "parent": "eboot:08941820"
+ },
+ {
+  "id": "eboot:0894182C",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "魔法防御力",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:08941830",
+  "box": "battle",
+  "storage": "suffix",
+  "encoding": "cp932",
+  "jp": "防御力",
+  "en": "",
+  "parent": "eboot:0894182C"
+ },
+ {
+  "id": "eboot:08941838",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "知力",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:08941840",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "運のよさ",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:0894184C",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "すばやさ",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:08941858",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "回避率",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:08941860",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "精神力",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:08941868",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "やる気",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:08941870",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "何も起きなかった…",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:08941884",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "リーダーの特殊技の効果が切れた！",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:089418A8",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "馬車の援護効果が発動した！",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:089418C4",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "…しかし仲間が力つき、技が使えなかった",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:089418EC",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "盗めなかった！",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:089418FC",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%sを盗んだ！",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:0894190C",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%sは%s",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:08941914",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%sは戦闘に勝利した！",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:0894192C",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%s達は戦闘に勝利した！",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:08941944",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%sのレベルが%dになった",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:0894195C",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%sの%sが%d上がった！",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:08941974",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%sの%sが%d下がった！",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:0894198C",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%sはリーダーレベルが%%C1%s%%C0になった！",
+  "en": "",
+  "bytes": 43
+ },
+ {
+  "id": "eboot:089419B8",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%sは%%C1%s%%C0になった！",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:089419D4",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%sは武技%%C1%s%%C0を覚えた！",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:089419F4",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%sは仲間技%%C1%s%%C0を覚えた！",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:08941A14",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%%C1『%s』%%C0を%s個手に入れた",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:08941A34",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%%C1『%s』%%C0を手に入れた",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:08941A50",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%d SOLを手に入れた",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:08941A64",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "リーダー経験値を%d獲得した",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:08941A6C",
+  "box": "battle",
+  "storage": "suffix",
+  "encoding": "cp932",
+  "jp": "経験値を%d獲得した",
+  "en": "",
+  "parent": "eboot:08941A64"
+ },
+ {
+  "id": "eboot:08941A80",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%sは力つきた…",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:08941A90",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%s達は力つきた…",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:08943224",
+  "box": "digits",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "０",
+  "en": "",
+  "bytes": 3
+ },
+ {
+  "id": "eboot:08943228",
+  "box": "digits",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "１",
+  "en": "",
+  "bytes": 3
+ },
+ {
+  "id": "eboot:0894322C",
+  "box": "digits",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "２",
+  "en": "",
+  "bytes": 3
+ },
+ {
+  "id": "eboot:08943230",
+  "box": "digits",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "３",
+  "en": "",
+  "bytes": 3
+ },
+ {
+  "id": "eboot:08943234",
+  "box": "digits",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "４",
+  "en": "",
+  "bytes": 3
+ },
+ {
+  "id": "eboot:08943238",
+  "box": "digits",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "５",
+  "en": "",
+  "bytes": 3
+ },
+ {
+  "id": "eboot:0894323C",
+  "box": "digits",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "６",
+  "en": "",
+  "bytes": 3
+ },
+ {
+  "id": "eboot:08943240",
+  "box": "digits",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "７",
+  "en": "",
+  "bytes": 3
+ },
+ {
+  "id": "eboot:08943244",
+  "box": "digits",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "８",
+  "en": "",
+  "bytes": 3
+ },
+ {
+  "id": "eboot:08943248",
+  "box": "digits",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "９",
+  "en": "",
+  "bytes": 3
+ },
+ {
+  "id": "eboot:0894324C",
+  "box": "digits",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "－",
+  "en": "",
+  "bytes": 3
+ },
+ {
+  "id": "eboot:089433B0",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "ガンガンいくぜ！！",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:089433C4",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "さっさと倒そうぜ！",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:089433D8",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "みんな、　　　　　気をつけろ！",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:089433F8",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "みんなに　　　　　手をだすな～！",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:0894341C",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "ふう…　　　　　　落ち着いて　　　　落ち着いて…",
+  "en": "",
+  "bytes": 51
+ },
+ {
+  "id": "eboot:08943450",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "負けてられませんね",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:08943464",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "皆さん、気をつけてくださいね！",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:08943484",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "ここはボクが…",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:08943494",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "さっ、　　　　　　やるか！",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:089434B0",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "かる～く　　　　　倒してやるぜ",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:089434D0",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "油断するなよ！",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:089434E0",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "ガラじゃないけどな",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:089434F4",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "俺の命を力に代えて",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:08943508",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "面倒ですねぇ…",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:08943514",
+  "box": "battle_voice",
+  "storage": "suffix",
+  "encoding": "cp932",
+  "jp": "…",
+  "en": "",
+  "parent": "eboot:08943508"
+ },
+ {
+  "id": "eboot:08943518",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "皆さん、ささっと　やっちゃって　　　ください！",
+  "en": "",
+  "bytes": 47
+ },
+ {
+  "id": "eboot:08943548",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "皆さん！　　　　　頼みましたよ！",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:0894356C",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "これは貸しです！",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:08943580",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "特別大サービスです",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:08943594",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "ボクの力を　　　　見せてやるか",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:089435B4",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "片付けるぞ",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:089435C0",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "ほう、興味深い…",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:089435D4",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "ボクの手を　　　　わずらわせるな！",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:089435F8",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "さぁ、　　　　　　いっくわよ～！！",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:0894361C",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "ちゃっちゃと　　　いくわよ",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:08943638",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "みんな！　　　　　気をつけてね！",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:0894365C",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "みんな、　　　　　まかせて！",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:0894367C",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "さぁ、　　　　　　かかってこい！",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:089436A0",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "早く決めるわよ！",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:089436B4",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "集中していくわよ！",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:089436C8",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "もう！　　　　　　しかたないな！",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:089436EC",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "倒しちゃいますよ～",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:08943700",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "飛んで火に入る　　なんとか～",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:08943720",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "う～、こわぁ～いっ",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:08943734",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "神女さま！ラブ！　あた～～～っく！！",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:0894375C",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "油断大敵　　　　　気を抜かずにいくぞ",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:08943784",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "どんな敵にも　　　油断はするな",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:089437A4",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "全力を尽す！",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:089437B4",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "まかせろ！",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:089437C0",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "さっさと　　　　　終わらせるわ",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:089437E0",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "私が出るまでも　　ないわね…",
+  "en": "",
+  "bytes": 31
+ },
+ {
+  "id": "eboot:08943800",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "私の手を　　　　　煩わせるつもり？",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:08943824",
+  "box": "battle_voice",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "神女様、私に力を！",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:089440E0",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "名称未設定",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:0894415C",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "呆ける",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:08944164",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "リーダー技",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:08944170",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "防御",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:08944178",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "守る",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:08944180",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "撤退",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:08944188",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "逃げる",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:08944190",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "仲間を呼ぶ",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:0894419C",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "分身する",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:089441A8",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "召還する",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:089441B4",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "盗む",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:089441BC",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "祈る",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:089441C4",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "●▲×■",
+  "en": "",
+  "bytes": 11,
+  "kind": "data"
+ },
+ {
+  "id": "eboot:089441D0",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "リーダーの命令",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:089441E0",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "○×△□",
+  "en": "",
+  "bytes": 11,
+  "kind": "data"
+ },
+ {
+  "id": "eboot:0894428C",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "どうする？",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:08944298",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "それは使えない",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:089442A8",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "それはまだ使えない",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:089442BC",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "どの魔法を使いますか？",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:089442D4",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "ＭＰが足りません",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:089442E8",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "どの道具を使いますか？",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:08944300",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "そのアイテムは使えません",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:0894431C",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "どの武技を使いますか？",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:08944334",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "その武技は使えません",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:0894434C",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "どの仲間技を使いますか？",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:08944368",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "その仲間技は使えません",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:08944380",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "仲間を選んでください",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:08944398",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "その仲間は選べません",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:089443B0",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "への指示はどうする？",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:089443C8",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "に何をさせる？",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:089443D8",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "にどの魔法を使わせる？",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:089443F0",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "にどの道具を使わせる？",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:08944408",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "にどの武技を使わせる？",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:08944420",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "どの敵",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:08944428",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "選べません",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:08944434",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "どの仲間",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:08944440",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "戦う",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:08944448",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "武技",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:08944450",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "仲間技",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:08944458",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "個",
+  "en": "",
+  "bytes": 3
+ },
+ {
+  "id": "eboot:0894445C",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "〆",
+  "en": "",
+  "bytes": 3
+ },
+ {
+  "id": "eboot:08944460",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "戦　う",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:08944468",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "防　御",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:08944470",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "武　技",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:08944478",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "魔　法",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:08944480",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "道　具",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:08944488",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "行　動",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:08944490",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "命　令",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:08944498",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "リーダーが状態異常で%K命令できません！",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:089444C0",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "道具を持っていない！",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:089444D8",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "魔法が使えない！",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:089444EC",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "魔法を持っていない！",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:08944504",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "あと%s人で技が%%K発動します",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:08944520",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "状態異常なので%K命令できません！",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:08944530",
+  "box": "command",
+  "storage": "suffix",
+  "encoding": "cp932",
+  "jp": "命令できません！",
+  "en": "",
+  "parent": "eboot:08944520"
+ },
+ {
+  "id": "eboot:08944544",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": " 指 示",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:0894454C",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": " 行 動",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:08944554",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "決定",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:0894455C",
+  "box": "command",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "戻る",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:089448F0",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "混乱して",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:089448FC",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "痺れによって",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:0894490C",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "硬直して",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:08944918",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "暗闇によって",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:08944928",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "恐怖から",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:08944934",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "混乱している！",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:08944944",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "仲間の行動を見守っている…",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:08944960",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "呆けている…",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:08944970",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "攻撃をしかけた！",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:08944984",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "攻撃に備えて身構えた！",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:0894499C",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%sを守ろうとした！",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:089449B0",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%sの体勢に入った！",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:089449C4",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "リーダー技の体勢に入った！",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:089449E0",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "魔法が使えなかった！",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:089449F8",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "魔力が足りなかった！",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:08944A10",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "魔法を唱えた！",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:08944A20",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%sを唱えた！",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:08944A30",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "アイテムを使った！",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:08944A44",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%sを使った！",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:08944A54",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "特殊攻撃の体勢に入った！",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:08944A70",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "特殊防御の体勢を取った！",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:08944A8C",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "逃げに入った！",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:08944A9C",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "自分だけ逃げた！",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:08944AB0",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "仲間を呼んた！",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:08944AC0",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "分身した！",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:08944ACC",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "水の使い魔を召喚した！",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:08944AE4",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "盗もうとした！",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:08944AF4",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "祈りをささげた…",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:08944B08",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "体が痺れている…",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:08944B1C",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "眠っている…",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:08944B2C",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "石のように動かない…",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:08944B44",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "おびえている…",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:08944B54",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%sは%dのダメージを受けた",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:08944B70",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%sに%dのダメージを与えた",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:08944B8C",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%sは%dの体力が回復した",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:08944BA4",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%sは魔力が%d減った",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:08944BB8",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%sの魔力を%d減らした",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:08944BD0",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%sは魔力が%d回復した",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:08944BE8",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "知性",
+  "en": "",
+  "bytes": 7
+ },
+ {
+  "id": "eboot:08944BF0",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%sは%sが%d下がった",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:08944C04",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%sの%sを%d下げた",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:08944C18",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%sは%sが%d上がった",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:08944C2C",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%sは攻撃をかわした！",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:08944C44",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%sに攻撃をかわされた！",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:08944C5C",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "毒におかされた",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:08944C6C",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "体から毒が消えた",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:08944C80",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "眠ってしまった",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:08944C90",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "目が覚めた",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:08944C9C",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "呪われた",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:08944CA8",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "呪いが解けた",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:08944CB8",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "魔法が使えなくなった",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:08944CD0",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "魔法が使えるようになった",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:08944CEC",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "混乱した",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:08944CF8",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "正気に戻った",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:08944D08",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "動けない",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:08944D14",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "動けるようになった",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:08944D28",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "麻痺した",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:08944D34",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "痺れがおさまった",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:08944D48",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "暗闇につつまれた",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:08944D5C",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "見えるようになった",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:08944D70",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "おびえている",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:08944D80",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "戦う気力を取り戻した",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:08944D98",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "魔法結界につつまれた",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:08944DB0",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "魔法結界が消えうせた",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:08944DC8",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "不思議な光につつまれた",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:08944DE0",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "不思議な光が消えうせた",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:08944DF8",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%sは%s！",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:08944E04",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "毒によって",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:08944E10",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "眠りから",
+  "en": "",
+  "bytes": 11
+ },
+ {
+  "id": "eboot:08944E1C",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "呪いによって",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:08944E2C",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%sは%s%dのダメージを受けた",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:08944E48",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%sを倒した！",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:08944E58",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%sは戦う気力を取り戻した！",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:08944E74",
+  "box": "battle",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%sは再び起き上がった！",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:08946EF8",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v既存のインストールデータを削除しています",
+  "en": "",
+  "bytes": 43
+ },
+ {
+  "id": "eboot:08946F24",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vメモリースティック%F3TM%F0を抜いたり",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:08946F4C",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v電源をOFFにしたりしないで下さい",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:08946F70",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vデータをインストールしています",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:08946F94",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vキャンセル",
+  "en": "",
+  "bytes": 15
+ },
+ {
+  "id": "eboot:08946FA4",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "99999.bin",
+  "en": "",
+  "bytes": 11,
+  "kind": "data"
+ },
+ {
+  "id": "eboot:08946FB0",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v書込み禁止です",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:08946FC4",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vメモリースティック%F3TM%F0が入って",
+  "en": "",
+  "bytes": 39
+ },
+ {
+  "id": "eboot:08946FEC",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vいません処理を中断します",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:08947008",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vに保存できませんでした",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:08947024",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vインストールを中断します",
+  "en": "",
+  "bytes": 27
+ },
+ {
+  "id": "eboot:08947040",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vインストールを",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:08947054",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vキャンセルします",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:08947068",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vが抜かれました。",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:0894707C",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v処理を中断します",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:08947090",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vインストールデータが",
+  "en": "",
+  "bytes": 23
+ },
+ {
+  "id": "eboot:089470A8",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v改変されています",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:089470BC",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%v見つかりません",
+  "en": "",
+  "bytes": 19
+ },
+ {
+  "id": "eboot:089470D0",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vインストールデータの読込みに失敗しました",
+  "en": "",
+  "bytes": 43
+ },
+ {
+  "id": "eboot:089470FC",
+  "box": "system",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "%vインストールデータが壊れています",
+  "en": "",
+  "bytes": 35
+ },
+ {
+  "id": "eboot:08949BE8",
+  "box": "symbols",
+  "storage": "nul",
+  "encoding": "cp932",
+  "jp": "○△□▽●▲■▼※☆◎",
+  "en": "",
+  "bytes": 23,
+  "kind": "data"
+ }
+]

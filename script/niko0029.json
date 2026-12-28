@@ -1,0 +1,470 @@
+[
+ {
+  "id": "niko0029:00029A",
+  "event": 9,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:00029A",
+   "niko0031:00029A"
+  ],
+  "jp": "邪魔するヤツは切るぞ！",
+  "en": ""
+ },
+ {
+  "id": "niko0029:000604",
+  "event": 9,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:000604",
+   "niko0030:0005A8",
+   "niko0031:000604",
+   "niko0032:0005F0",
+   "niko0033:000602",
+   "niko0034:000638"
+  ],
+  "jp": "邪魔するなっ！",
+  "en": ""
+ },
+ {
+  "id": "niko0029:000C0D",
+  "event": 9,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:000C0D",
+   "niko0030:000BB1",
+   "niko0031:000C0D",
+   "niko0032:000BF9",
+   "niko0033:000C0B",
+   "niko0034:000C41"
+  ],
+  "jp": "こんなのかすり傷さ！",
+  "en": ""
+ },
+ {
+  "id": "niko0029:000C84",
+  "event": 9,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:000C84",
+   "niko0031:000C84"
+  ],
+  "jp": "早く世界樹の実を探そう！",
+  "en": ""
+ },
+ {
+  "id": "niko0029:000F16",
+  "event": 5,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:000F16",
+   "niko0031:000F16"
+  ],
+  "jp": "世界樹の実、本当にあるんでしょうか？",
+  "en": ""
+ },
+ {
+  "id": "niko0029:0012B6",
+  "event": 5,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:0012B6",
+   "niko0030:00125B",
+   "niko0031:0012B6",
+   "niko0032:0012FB",
+   "niko0033:0012A8",
+   "niko0034:001205"
+  ],
+  "jp": "どいてください！",
+  "en": ""
+ },
+ {
+  "id": "niko0029:0018A0",
+  "event": 5,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:0018A0",
+   "niko0030:001845",
+   "niko0031:0018A0",
+   "niko0032:0018E5",
+   "niko0033:001892",
+   "niko0034:0017EF"
+  ],
+  "jp": "や、やられるもんか…！",
+  "en": ""
+ },
+ {
+  "id": "niko0029:001918",
+  "event": 5,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:001918",
+   "niko0031:001918"
+  ],
+  "jp": "世界樹の実が見つかるといいんですけど",
+  "en": ""
+ },
+ {
+  "id": "niko0029:001B90",
+  "event": 7,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:001B90",
+   "niko0031:001B90",
+   "niko0033:001B76"
+  ],
+  "jp": "ザコは引っ込んでろ！",
+  "en": ""
+ },
+ {
+  "id": "niko0029:001EB4",
+  "event": 7,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:001EB4",
+   "niko0030:001E67",
+   "niko0031:001EB4",
+   "niko0032:001E17",
+   "niko0033:001E9A",
+   "niko0034:001D3D"
+  ],
+  "jp": "はああああっ！",
+  "en": ""
+ },
+ {
+  "id": "niko0029:0023B3",
+  "event": 7,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:0023B3",
+   "niko0030:00234E",
+   "niko0031:0023B3",
+   "niko0032:002316",
+   "niko0033:002399",
+   "niko0034:00223C"
+  ],
+  "jp": "調子に乗りやがって…！",
+  "en": ""
+ },
+ {
+  "id": "niko0029:002447",
+  "event": 7,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:002447",
+   "niko0031:002447",
+   "niko0033:00242D"
+  ],
+  "jp": "時間がない　先を急ごうぜ",
+  "en": ""
+ },
+ {
+  "id": "niko0029:00266F",
+  "event": 10,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:00266F",
+   "niko0031:00266F",
+   "niko0033:002655"
+  ],
+  "jp": "こっちは急いでるんです！",
+  "en": ""
+ },
+ {
+  "id": "niko0029:0029ED",
+  "event": 10,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:0029ED",
+   "niko0030:002A04",
+   "niko0031:0029ED",
+   "niko0032:0029C2",
+   "niko0033:0029D3",
+   "niko0034:0028F6"
+  ],
+  "jp": "お釣りは結構です！",
+  "en": ""
+ },
+ {
+  "id": "niko0029:002FF5",
+  "event": 10,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:002FF5",
+   "niko0030:00300C",
+   "niko0031:002FF5",
+   "niko0032:002FCA",
+   "niko0033:002FDB",
+   "niko0034:002EFE"
+  ],
+  "jp": "いたたたたっ…！",
+  "en": ""
+ },
+ {
+  "id": "niko0029:00305F",
+  "event": 10,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:00305F",
+   "niko0031:00305F"
+  ],
+  "jp": "早く世界樹の実を見つけたいものです",
+  "en": ""
+ },
+ {
+  "id": "niko0029:0032C1",
+  "event": 1,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:0032C1",
+   "niko0031:0032C1"
+  ],
+  "jp": "世界樹にまだ実はあるのか…",
+  "en": ""
+ },
+ {
+  "id": "niko0029:003621",
+  "event": 1,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:003621",
+   "niko0031:003621",
+   "niko0032:003682",
+   "niko0033:003607",
+   "niko0034:0034F8"
+  ],
+  "jp": "身の程を知りたまえ！",
+  "en": ""
+ },
+ {
+  "id": "niko0029:003BAB",
+  "event": 1,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:003BAB",
+   "niko0030:003C42",
+   "niko0031:003BAB",
+   "niko0032:003C0C",
+   "niko0033:003B91",
+   "niko0034:003A82"
+  ],
+  "jp": "ボクに触るな！",
+  "en": ""
+ },
+ {
+  "id": "niko0029:003C21",
+  "event": 1,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:003C21",
+   "niko0031:003C21",
+   "niko0033:003C07"
+  ],
+  "jp": "余計な手間を取ったな",
+  "en": ""
+ },
+ {
+  "id": "niko0029:003E89",
+  "event": 8,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:003E89",
+   "niko0031:003E89"
+  ],
+  "jp": "私たちは世界樹の実を見つけるの！",
+  "en": ""
+ },
+ {
+  "id": "niko0029:00420F",
+  "event": 8,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:00420F",
+   "niko0030:00434C",
+   "niko0031:00420F",
+   "niko0033:0041EB",
+   "niko0034:003FE2"
+  ],
+  "jp": "本気でいくわよ！",
+  "en": ""
+ },
+ {
+  "id": "niko0029:0047B3",
+  "event": 8,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:0047B3",
+   "niko0030:0048F0",
+   "niko0031:0047B3",
+   "niko0032:0047FC",
+   "niko0033:00478F",
+   "niko0034:004586",
+   "niko0038:0041B3"
+  ],
+  "jp": "ま、まだよっ！",
+  "en": ""
+ },
+ {
+  "id": "niko0029:004826",
+  "event": 8,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:004826",
+   "niko0031:004826",
+   "niko0033:004802"
+  ],
+  "jp": "グズグズしてられないわね",
+  "en": ""
+ },
+ {
+  "id": "niko0029:004A94",
+  "event": 6,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:004A94",
+   "niko0031:004A94",
+   "niko0033:004A70"
+  ],
+  "jp": "邪魔しないでよ！",
+  "en": ""
+ },
+ {
+  "id": "niko0029:004E36",
+  "event": 6,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:004E36",
+   "niko0030:004E74",
+   "niko0031:004E36",
+   "niko0032:004E32",
+   "niko0033:004E12",
+   "niko0034:004BA8"
+  ],
+  "jp": "いっただきー！",
+  "en": ""
+ },
+ {
+  "id": "niko0029:0053F8",
+  "event": 6,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:0053F8",
+   "niko0030:005436",
+   "niko0031:0053F8",
+   "niko0032:0053F4",
+   "niko0033:0053D4",
+   "niko0034:00516A"
+  ],
+  "jp": "許さないんだから！",
+  "en": ""
+ },
+ {
+  "id": "niko0029:00545E",
+  "event": 6,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:00545E",
+   "niko0031:00545E"
+  ],
+  "jp": "絶対に世界樹の実を見つけないとね",
+  "en": ""
+ },
+ {
+  "id": "niko0029:0056A8",
+  "event": 3,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:0056A8",
+   "niko0031:0056A8",
+   "niko0033:00567E"
+  ],
+  "jp": "(｀×´) 急イデルノニ",
+  "en": ""
+ },
+ {
+  "id": "niko0029:005A1D",
+  "event": 3,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:005A1D",
+   "niko0031:005A1D"
+  ],
+  "jp": "(＊￣ｰ￣)ﾉ ソーレッ！",
+  "en": ""
+ },
+ {
+  "id": "niko0029:006009",
+  "event": 3,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:006009",
+   "niko0031:006009"
+  ],
+  "jp": "(×Д×）アワワワ",
+  "en": ""
+ },
+ {
+  "id": "niko0029:006097",
+  "event": 3,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:006097",
+   "niko0031:006097",
+   "niko0033:00606D"
+  ],
+  "jp": "(￣ー￣) トーゼンデショ♪",
+  "en": ""
+ },
+ {
+  "id": "niko0029:0062B9",
+  "event": 11,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:0062B9",
+   "niko0031:0062B9",
+   "niko0033:00628F"
+  ],
+  "jp": "時間が惜しい、すぐに終わらせる！",
+  "en": ""
+ },
+ {
+  "id": "niko0029:0065CF",
+  "event": 11,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:0065CF",
+   "niko0030:006756",
+   "niko0031:0065CF",
+   "niko0032:006626",
+   "niko0033:0065A5",
+   "niko0034:006338"
+  ],
+  "jp": "決めるっ！",
+  "en": ""
+ },
+ {
+  "id": "niko0029:006AE9",
+  "event": 11,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:006AE9",
+   "niko0031:006AE9",
+   "niko0032:006B40",
+   "niko0033:006ABF",
+   "niko0034:006852"
+  ],
+  "jp": "ここで倒れるわけには…！",
+  "en": ""
+ },
+ {
+  "id": "niko0029:006B69",
+  "event": 11,
+  "box": "party_comment",
+  "slots": [
+   "niko0029:006B69",
+   "niko0031:006B69",
+   "niko0033:006B3F"
+  ],
+  "jp": "世界樹の崩壊が迫っている　急がねば",
+  "en": ""
+ }
+]

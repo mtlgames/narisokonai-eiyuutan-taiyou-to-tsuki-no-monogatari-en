@@ -1,0 +1,96 @@
+[
+ {
+  "id": "niko0012:001294",
+  "event": 5,
+  "box": "party_comment",
+  "slots": [
+   "niko0012:001294",
+   "niko0013:0011D5",
+   "niko0014:001294"
+  ],
+  "jp": "いきますよ！",
+  "en": ""
+ },
+ {
+  "id": "niko0012:00187A",
+  "event": 5,
+  "box": "party_comment",
+  "slots": [
+   "niko0012:00187A",
+   "niko0014:00187A"
+  ],
+  "jp": "ま、まだです…！",
+  "en": ""
+ },
+ {
+  "id": "niko0012:0018EC",
+  "event": 5,
+  "box": "party_comment",
+  "slots": [
+   "niko0012:0018EC",
+   "niko0014:0018EC"
+  ],
+  "jp": "皆さんのお役に立てたでしょうか？",
+  "en": ""
+ },
+ {
+  "id": "niko0012:00240D",
+  "event": 7,
+  "box": "party_comment",
+  "slots": [
+   "niko0012:00240D",
+   "niko0014:0023D7",
+   "niko0035:00241D",
+   "niko0037:00241D",
+   "niko0039:00241D",
+   "niko0041:0023FF"
+  ],
+  "jp": "やれやれ、片付いたな",
+  "en": ""
+ },
+ {
+  "id": "niko0012:004A1C",
+  "event": 6,
+  "box": "party_comment",
+  "slots": [
+   "niko0012:004A1C"
+  ],
+  "jp": "魔物になんか負けないんだから！",
+  "en": ""
+ },
+ {
+  "id": "niko0012:004DCC",
+  "event": 6,
+  "box": "party_comment",
+  "slots": [
+   "niko0012:004DCC",
+   "niko0013:004AEC",
+   "niko0014:004D8A"
+  ],
+  "jp": "そーれっ！",
+  "en": ""
+ },
+ {
+  "id": "niko0012:00538A",
+  "event": 6,
+  "box": "party_comment",
+  "slots": [
+   "niko0012:00538A",
+   "niko0013:0050AA",
+   "niko0014:005348"
+  ],
+  "jp": "いったぁー！",
+  "en": ""
+ },
+ {
+  "id": "niko0012:0053EA",
+  "event": 6,
+  "box": "party_comment",
+  "slots": [
+   "niko0012:0053EA",
+   "niko0014:0053A8"
+  ],
+  "jp": "私たちが負けるわけないでしょ",
+  "en": ""
+ }
+]

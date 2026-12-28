@@ -1,0 +1,405 @@
+[
+ {
+  "id": "niko0021:00029A",
+  "event": 9,
+  "box": "party_comment",
+  "slots": [
+   "niko0021:00029A",
+   "niko0023:00029A",
+   "niko0025:00029A"
+  ],
+  "jp": "かかってこい！",
+  "en": ""
+ },
+ {
+  "id": "niko0021:0005FC",
+  "event": 9,
+  "box": "party_comment",
+  "slots": [
+   "niko0021:0005FC",
+   "niko0022:000584",
+   "niko0023:0005FC",
+   "niko0024:0005CC",
+   "niko0025:0005FC",
+   "niko0043:000608"
+  ],
+  "jp": "どうだっ！",
+  "en": ""
+ },
+ {
+  "id": "niko0021:000C01",
+  "event": 9,
+  "box": "party_comment",
+  "slots": [
+   "niko0021:000C01",
+   "niko0022:000B89",
+   "niko0023:000C01",
+   "niko0024:000BD1",
+   "niko0025:000C01",
+   "niko0043:000C0D"
+  ],
+  "jp": "うあっ！　こいつ！",
+  "en": ""
+ },
+ {
+  "id": "niko0021:000C76",
+  "event": 9,
+  "box": "party_comment",
+  "slots": [
+   "niko0021:000C76",
+   "niko0023:000C76",
+   "niko0025:000C76"
+  ],
+  "jp": "先を急ごう！",
+  "en": ""
+ },
+ {
+  "id": "niko0021:000EFC",
+  "event": 5,
+  "box": "party_comment",
+  "slots": [
+   "niko0021:000EFC",
+   "niko0023:000EFC",
+   "niko0025:000EFC"
+  ],
+  "jp": "現れましたね！",
+  "en": ""
+ },
+ {
+  "id": "niko0021:001286",
+  "event": 5,
+  "box": "party_comment",
+  "slots": [
+   "niko0021:001286",
+   "niko0022:0011DF",
+   "niko0023:001286",
+   "niko0024:001275",
+   "niko0025:001286",
+   "niko0035:00129E",
+   "niko0036:0011AB",
+   "niko0037:00129E",
+   "niko0039:00129E",
+   "niko0040:0011BB",
+   "niko0041:00129E",
+   "niko0042:0012AA",
+   "niko0043:00122F"
+  ],
+  "jp": "ここはボクが！",
+  "en": ""
+ },
+ {
+  "id": "niko0021:00186E",
+  "event": 5,
+  "box": "party_comment",
+  "slots": [
+   "niko0021:00186E",
+   "niko0022:0017C7",
+   "niko0023:00186E",
+   "niko0024:00185D",
+   "niko0025:00186E",
+   "niko0043:001817"
+  ],
+  "jp": "ま、まだまだ！",
+  "en": ""
+ },
+ {
+  "id": "niko0021:0018DE",
+  "event": 5,
+  "box": "party_comment",
+  "slots": [
+   "niko0021:0018DE",
+   "niko0023:0018DE",
+   "niko0025:0018DE",
+   "niko0035:0018F8",
+   "niko0037:0018F8",
+   "niko0039:0018F8",
+   "niko0041:0018F8"
+  ],
+  "jp": "みなさん、大丈夫でしたか？",
+  "en": ""
+ },
+ {
+  "id": "niko0021:001B4C",
+  "event": 7,
+  "box": "party_comment",
+  "slots": [
+   "niko0021:001B4C",
+   "niko0023:001B4C",
+   "niko0025:001B4C"
+  ],
+  "jp": "やれやれ、次から次に…",
+  "en": ""
+ },
+ {
+  "id": "niko0021:001E72",
+  "event": 7,
+  "box": "party_comment",
+  "slots": [
+   "niko0021:001E72",
+   "niko0022:001D75",
+   "niko0023:001E72",
+   "niko0024:001F29",
+   "niko0025:001E72",
+   "niko0035:001E8E",
+   "niko0036:001D23",
+   "niko0037:001E8E",
+   "niko0039:001E8E",
+   "niko0040:001DE3",
+   "niko0041:001E70",
+   "niko0042:001F5A",
+   "niko0043:001DF9"
+  ],
+  "jp": "本気でいくぜ！",
+  "en": ""
+ },
+ {
+  "id": "niko0021:002371",
+  "event": 7,
+  "box": "party_comment",
+  "slots": [
+   "niko0021:002371",
+   "niko0022:002274",
+   "niko0023:002371",
+   "niko0024:002428",
+   "niko0025:002371",
+   "niko0043:0022F8"
+  ],
+  "jp": "つつ…　きいたぜ",
+  "en": ""
+ },
+ {
+  "id": "niko0021:0023FF",
+  "event": 7,
+  "box": "party_comment",
+  "slots": [
+   "niko0021:0023FF",
+   "niko0023:0023FF",
+   "niko0025:0023FF"
+  ],
+  "jp": "俺たちの相手じゃなかったな",
+  "en": ""
+ },
+ {
+  "id": "niko0021:002629",
+  "event": 10,
+  "box": "party_comment",
+  "slots": [
+   "niko0021:002629",
+   "niko0023:002629",
+   "niko0025:002629"
+  ],
+  "jp": "景気良くいきましょう！",
+  "en": ""
+ },
+ {
+  "id": "niko0021:0029A5",
+  "event": 10,
+  "box": "party_comment",
+  "slots": [
+   "niko0021:0029A5",
+   "niko0022:002962",
+   "niko0023:0029A5",
+   "niko0024:002A10",
+   "niko0025:0029A5",
+   "niko0043:0029B8"
+  ],
+  "jp": "さあて、いきますよっ！",
+  "en": ""
+ },
+ {
+  "id": "niko0021:002FB1",
+  "event": 10,
+  "box": "party_comment",
+  "slots": [
+   "niko0021:002FB1",
+   "niko0022:002F6E",
+   "niko0023:002FB1",
+   "niko0024:00301C",
+   "niko0025:002FB1",
+   "niko0043:002FC4"
+  ],
+  "jp": "いたいじゃないですか！",
+  "en": ""
+ },
+ {
+  "id": "niko0021:003021",
+  "event": 10,
+  "box": "party_comment",
+  "slots": [
+   "niko0021:003021",
+   "niko0023:003021",
+   "niko0025:003021"
+  ],
+  "jp": "さ～て、戦利品はなんでしょう？",
+  "en": ""
+ },
+ {
+  "id": "niko0021:003E35",
+  "event": 8,
+  "box": "party_comment",
+  "slots": [
+   "niko0021:003E35",
+   "niko0023:003E35",
+   "niko0025:003E35"
+  ],
+  "jp": "リーダー、どうする？",
+  "en": ""
+ },
+ {
+  "id": "niko0021:0041AF",
+  "event": 8,
+  "box": "party_comment",
+  "slots": [
+   "niko0021:0041AF",
+   "niko0022:0040C2",
+   "niko0023:0041AF",
+   "niko0024:0041AE",
+   "niko0025:0041AF",
+   "niko0043:004180"
+  ],
+  "jp": "えいっ！",
+  "en": ""
+ },
+ {
+  "id": "niko0021:00474B",
+  "event": 8,
+  "box": "party_comment",
+  "slots": [
+   "niko0021:00474B",
+   "niko0022:00465E",
+   "niko0023:00474B",
+   "niko0024:00474A",
+   "niko0025:00474B",
+   "niko0038:003FB3",
+   "niko0043:00471C"
+  ],
+  "jp": "こ、これぐらい！",
+  "en": ""
+ },
+ {
+  "id": "niko0021:004A22",
+  "event": 6,
+  "box": "party_comment",
+  "slots": [
+   "niko0021:004A22",
+   "niko0023:004A22",
+   "niko0025:004A22"
+  ],
+  "jp": "やってやろうじゃない！",
+  "en": ""
+ },
+ {
+  "id": "niko0021:004DCA",
+  "event": 6,
+  "box": "party_comment",
+  "slots": [
+   "niko0021:004DCA",
+   "niko0022:004C20",
+   "niko0023:004DCA",
+   "niko0024:004DA2",
+   "niko0025:004DCA",
+   "niko0043:004CCA"
+  ],
+  "jp": "くっらえー！",
+  "en": ""
+ },
+ {
+  "id": "niko0021:00538A",
+  "event": 6,
+  "box": "party_comment",
+  "slots": [
+   "niko0021:00538A",
+   "niko0022:0051E0",
+   "niko0023:00538A",
+   "niko0024:005362",
+   "niko0025:00538A",
+   "niko0035:0053BA",
+   "niko0036:005232",
+   "niko0037:0053BA",
+   "niko0039:0053BA",
+   "niko0040:005338",
+   "niko0041:00539C",
+   "niko0042:005359",
+   "niko0043:00528A"
+  ],
+  "jp": "やったなー！",
+  "en": ""
+ },
+ {
+  "id": "niko0021:0053EA",
+  "event": 6,
+  "box": "party_comment",
+  "slots": [
+   "niko0021:0053EA",
+   "niko0023:0053EA",
+   "niko0025:0053EA"
+  ],
+  "jp": "今の私たちならグラハムだって…！",
+  "en": ""
+ },
+ {
+  "id": "niko0021:006258",
+  "event": 11,
+  "box": "party_comment",
+  "slots": [
+   "niko0021:006258",
+   "niko0023:006258",
+   "niko0025:006258",
+   "niko0035:00627D",
+   "niko0037:00627D",
+   "niko0039:00627D",
+   "niko0041:00625F"
+  ],
+  "jp": "我らが行く手を阻むものは斬る！",
+  "en": ""
+ },
+ {
+  "id": "niko0021:00656C",
+  "event": 11,
+  "box": "party_comment",
+  "slots": [
+   "niko0021:00656C",
+   "niko0022:0062AE",
+   "niko0023:00656C",
+   "niko0024:0065E8",
+   "niko0025:00656C",
+   "niko0035:006591",
+   "niko0036:0063FE",
+   "niko0037:006591",
+   "niko0039:006591",
+   "niko0040:0064A3",
+   "niko0041:006573",
+   "niko0042:0064F3",
+   "niko0043:0064C6"
+  ],
+  "jp": "我が一撃を受けよ！",
+  "en": ""
+ },
+ {
+  "id": "niko0021:006A8E",
+  "event": 11,
+  "box": "party_comment",
+  "slots": [
+   "niko0021:006A8E",
+   "niko0022:0067D0",
+   "niko0023:006A8E",
+   "niko0024:006B0A",
+   "niko0025:006A8E",
+   "niko0043:0069E8"
+  ],
+  "jp": "反応が遅れた…？",
+  "en": ""
+ },
+ {
+  "id": "niko0021:006B06",
+  "event": 11,
+  "box": "party_comment",
+  "slots": [
+   "niko0021:006B06",
+   "niko0023:006B06",
+   "niko0025:006B06"
+  ],
+  "jp": "早く世界樹の実を見つけねば",
+  "en": ""
+ }
+]

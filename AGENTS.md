@@ -5,6 +5,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 ## Commands (run from repo root)
 - Build:    `python -X utf8 tools/build.py`  -> build/narisokonai_en.iso (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
+- Extract:  `python -X utf8 tools/extract.py check` (original ISO vs script/; `dump` creates missing files only)
 - Smoke:    `python -X utf8 tools/smoke.py`  (builds, then `emu.py --smoke` to the title menu with tools/routes/boot.txt; `--no-build` skips the build)
 - Emulator: `python -X utf8 tools/skill.py emu.py <iso> --out work/qa/<name> --route-str "700 -;6 circle;200 -" --sheet` (never pipe it: the exit code is the result)
 - GUI keys: `python -X utf8 tools/guikeys.py` (proves tools/ppsspp takes keyboard input; takes the foreground for ~3 s)

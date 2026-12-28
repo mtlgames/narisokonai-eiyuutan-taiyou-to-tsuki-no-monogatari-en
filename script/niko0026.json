@@ -1,0 +1,340 @@
+[
+ {
+  "id": "niko0026:00029A",
+  "event": 9,
+  "box": "party_comment",
+  "slots": [
+   "niko0026:00029A"
+  ],
+  "jp": "来たな！",
+  "en": ""
+ },
+ {
+  "id": "niko0026:0005F6",
+  "event": 9,
+  "box": "party_comment",
+  "slots": [
+   "niko0026:0005F6",
+   "niko0027:000560"
+  ],
+  "jp": "やらせない！",
+  "en": ""
+ },
+ {
+  "id": "niko0026:000BFD",
+  "event": 9,
+  "box": "party_comment",
+  "slots": [
+   "niko0026:000BFD",
+   "niko0027:000B67"
+  ],
+  "jp": "まだまだっ！",
+  "en": ""
+ },
+ {
+  "id": "niko0026:000C6C",
+  "event": 9,
+  "box": "party_comment",
+  "slots": [
+   "niko0026:000C6C"
+  ],
+  "jp": "今の戦いぶり、父さんは何て言うかな",
+  "en": ""
+ },
+ {
+  "id": "niko0026:000F08",
+  "event": 5,
+  "box": "party_comment",
+  "slots": [
+   "niko0026:000F08",
+   "niko0035:000F0C",
+   "niko0037:000F0C",
+   "niko0039:000F0C",
+   "niko0041:000F0C"
+  ],
+  "jp": "邪魔しないでください！",
+  "en": ""
+ },
+ {
+  "id": "niko0026:001882",
+  "event": 5,
+  "box": "party_comment",
+  "slots": [
+   "niko0026:001882",
+   "niko0027:001747",
+   "niko0038:0015F5"
+  ],
+  "jp": "へ、平気です…！",
+  "en": ""
+ },
+ {
+  "id": "niko0026:0018F4",
+  "event": 5,
+  "box": "party_comment",
+  "slots": [
+   "niko0026:0018F4"
+  ],
+  "jp": "ボクだってやる時はやります",
+  "en": ""
+ },
+ {
+  "id": "niko0026:001B62",
+  "event": 7,
+  "box": "party_comment",
+  "slots": [
+   "niko0026:001B62"
+  ],
+  "jp": "フォリア、危ないから下がってな",
+  "en": ""
+ },
+ {
+  "id": "niko0026:001E90",
+  "event": 7,
+  "box": "party_comment",
+  "slots": [
+   "niko0026:001E90",
+   "niko0027:001D05"
+  ],
+  "jp": "どけよっ！",
+  "en": ""
+ },
+ {
+  "id": "niko0026:00238B",
+  "event": 7,
+  "box": "party_comment",
+  "slots": [
+   "niko0026:00238B",
+   "niko0027:0021E8"
+  ],
+  "jp": "まだやれるさ！",
+  "en": ""
+ },
+ {
+  "id": "niko0026:002417",
+  "event": 7,
+  "box": "party_comment",
+  "slots": [
+   "niko0026:002417"
+  ],
+  "jp": "ちょっとムキになっちまったな",
+  "en": ""
+ },
+ {
+  "id": "niko0026:002643",
+  "event": 10,
+  "box": "party_comment",
+  "slots": [
+   "niko0026:002643",
+   "niko0035:002641",
+   "niko0037:002641",
+   "niko0039:002641",
+   "niko0041:002623"
+  ],
+  "jp": "受けて立ちますよ！",
+  "en": ""
+ },
+ {
+  "id": "niko0026:0029BB",
+  "event": 10,
+  "box": "party_comment",
+  "slots": [
+   "niko0026:0029BB"
+  ],
+  "jp": "ほいほーい！",
+  "en": ""
+ },
+ {
+  "id": "niko0026:002FBD",
+  "event": 10,
+  "box": "party_comment",
+  "slots": [
+   "niko0026:002FBD"
+  ],
+  "jp": "やってくれましたね…！",
+  "en": ""
+ },
+ {
+  "id": "niko0026:00302D",
+  "event": 10,
+  "box": "party_comment",
+  "slots": [
+   "niko0026:00302D"
+  ],
+  "jp": "みなさん、お怪我は？",
+  "en": ""
+ },
+ {
+  "id": "niko0026:003281",
+  "event": 1,
+  "box": "party_comment",
+  "slots": [
+   "niko0026:003281",
+   "niko0035:00328B",
+   "niko0037:00328B",
+   "niko0039:00328B",
+   "niko0041:00326D"
+  ],
+  "jp": "ほう、ボクの行く手を阻むつもりか",
+  "en": ""
+ },
+ {
+  "id": "niko0026:003E3D",
+  "event": 8,
+  "box": "party_comment",
+  "slots": [
+   "niko0026:003E3D"
+  ],
+  "jp": "相手になるわよ！",
+  "en": ""
+ },
+ {
+  "id": "niko0026:004747",
+  "event": 8,
+  "box": "party_comment",
+  "slots": [
+   "niko0026:004747"
+  ],
+  "jp": "クッ…！　やったわね！",
+  "en": ""
+ },
+ {
+  "id": "niko0026:0047C2",
+  "event": 8,
+  "box": "party_comment",
+  "slots": [
+   "niko0026:0047C2",
+   "niko0035:0047DC",
+   "niko0037:0047DC",
+   "niko0039:0047DC",
+   "niko0041:0047BE"
+  ],
+  "jp": "私たちの相手じゃないわね！",
+  "en": ""
+ },
+ {
+  "id": "niko0026:004A32",
+  "event": 6,
+  "box": "party_comment",
+  "slots": [
+   "niko0026:004A32",
+   "niko0035:004A4C",
+   "niko0037:004A4C",
+   "niko0039:004A4C",
+   "niko0041:004A2E"
+  ],
+  "jp": "返り討ちにしてやるんだから！",
+  "en": ""
+ },
+ {
+  "id": "niko0026:004DE0",
+  "event": 6,
+  "box": "party_comment",
+  "slots": [
+   "niko0026:004DE0",
+   "niko0035:004DFA",
+   "niko0036:004C72",
+   "niko0037:004DFA",
+   "niko0039:004DFA",
+   "niko0040:004D78",
+   "niko0041:004DDC",
+   "niko0042:004D99"
+  ],
+  "jp": "こんのーっ！",
+  "en": ""
+ },
+ {
+  "id": "niko0026:0053A0",
+  "event": 6,
+  "box": "party_comment",
+  "slots": [
+   "niko0026:0053A0"
+  ],
+  "jp": "覚えてなさい！",
+  "en": ""
+ },
+ {
+  "id": "niko0026:005402",
+  "event": 6,
+  "box": "party_comment",
+  "slots": [
+   "niko0026:005402"
+  ],
+  "jp": "何回来たって同じなんだから！",
+  "en": ""
+ },
+ {
+  "id": "niko0026:005648",
+  "event": 3,
+  "box": "party_comment",
+  "slots": [
+   "niko0026:005648"
+  ],
+  "jp": "（￣ﾍ￣） ムムッ",
+  "en": ""
+ },
+ {
+  "id": "niko0026:005FA7",
+  "event": 3,
+  "box": "party_comment",
+  "slots": [
+   "niko0026:005FA7",
+   "niko0038:0058BD"
+  ],
+  "jp": "(ＴｗＴ。) ウゥゥ…",
+  "en": ""
+ },
+ {
+  "id": "niko0026:006037",
+  "event": 3,
+  "box": "party_comment",
+  "slots": [
+   "niko0026:006037"
+  ],
+  "jp": "(^ー^＊ ) フフン",
+  "en": ""
+ },
+ {
+  "id": "niko0026:006250",
+  "event": 11,
+  "box": "party_comment",
+  "slots": [
+   "niko0026:006250"
+  ],
+  "jp": "フォリア様をお護りするのだ！",
+  "en": ""
+ },
+ {
+  "id": "niko0026:006562",
+  "event": 11,
+  "box": "party_comment",
+  "slots": [
+   "niko0026:006562"
+  ],
+  "jp": "斬り捨てるまでだ！",
+  "en": ""
+ },
+ {
+  "id": "niko0026:006A84",
+  "event": 11,
+  "box": "party_comment",
+  "slots": [
+   "niko0026:006A84"
+  ],
+  "jp": "この程度の傷…！",
+  "en": ""
+ },
+ {
+  "id": "niko0026:006AFC",
+  "event": 11,
+  "box": "party_comment",
+  "slots": [
+   "niko0026:006AFC",
+   "niko0035:006B2B",
+   "niko0037:006B2B",
+   "niko0039:006B2B",
+   "niko0041:006B0D"
+  ],
+  "jp": "我らが使命、誰にも邪魔はさせない",
+  "en": ""
+ }
+]

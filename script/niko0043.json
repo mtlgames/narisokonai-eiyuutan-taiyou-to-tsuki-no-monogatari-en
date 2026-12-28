@@ -1,0 +1,6220 @@
+[
+ {
+  "id": "niko0043:0000AE",
+  "event": 9,
+  "box": "party_comment",
+  "slots": [
+   "niko0043:0000AE",
+   "niko0043:0000CC",
+   "niko0043:0000EA",
+   "niko0043:000108",
+   "niko0043:000126",
+   "niko0043:000144",
+   "niko0043:000162",
+   "niko0043:000180",
+   "niko0043:00019E",
+   "niko0043:0001BC",
+   "niko0043:0001DA",
+   "niko0043:0001F8",
+   "niko0043:000216",
+   "niko0043:000234",
+   "niko0043:000252",
+   "niko0043:000270",
+   "niko0043:00028E",
+   "niko0043:0002AC"
+  ],
+  "jp": "力ずくでも返してもらうぜ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:000C23",
+  "event": 9,
+  "box": "party_comment",
+  "slots": [
+   "niko0043:000C23",
+   "niko0043:000C41",
+   "niko0043:000C5F",
+   "niko0043:000C7D",
+   "niko0043:000C9B"
+  ],
+  "jp": "盗んだものは返してもらうぜ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:000CD3",
+  "event": 5,
+  "box": "party_comment",
+  "slots": [
+   "niko0043:000CD3",
+   "niko0043:000CEF",
+   "niko0043:000D0B",
+   "niko0043:000D27",
+   "niko0043:000D43",
+   "niko0043:000D5F",
+   "niko0043:000D7B",
+   "niko0043:000D97",
+   "niko0043:000DB3",
+   "niko0043:000DCF",
+   "niko0043:000DEB",
+   "niko0043:000E07",
+   "niko0043:000E23",
+   "niko0043:000E3F",
+   "niko0043:000E5B",
+   "niko0043:000E77",
+   "niko0043:000E93",
+   "niko0043:000EAF"
+  ],
+  "jp": "仲間だと思っていたのに…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:001829",
+  "event": 5,
+  "box": "party_comment",
+  "slots": [
+   "niko0043:001829",
+   "niko0043:001843",
+   "niko0043:00185D",
+   "niko0043:001877",
+   "niko0043:001891"
+  ],
+  "jp": "よーく反省してください",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0018C5",
+  "event": 7,
+  "box": "party_comment",
+  "slots": [
+   "niko0043:0018C5",
+   "niko0043:0018E5",
+   "niko0043:001905",
+   "niko0043:001925",
+   "niko0043:001945",
+   "niko0043:001965",
+   "niko0043:001985",
+   "niko0043:0019A5",
+   "niko0043:0019C5",
+   "niko0043:0019E5",
+   "niko0043:001A05",
+   "niko0043:001A25",
+   "niko0043:001A45",
+   "niko0043:001A65",
+   "niko0043:001A85",
+   "niko0043:001AA5",
+   "niko0043:001AC5",
+   "niko0043:001AE5"
+  ],
+  "jp": "ったく、やってくれたもんだぜ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00230C",
+  "event": 7,
+  "box": "party_comment",
+  "slots": [
+   "niko0043:00230C",
+   "niko0043:00232A",
+   "niko0043:002348",
+   "niko0043:002366",
+   "niko0043:002384"
+  ],
+  "jp": "馬鹿なことを考えるからだぜ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0023BC",
+  "event": 10,
+  "box": "party_comment",
+  "slots": [
+   "niko0043:0023BC",
+   "niko0043:0023E4",
+   "niko0043:00240C",
+   "niko0043:002434",
+   "niko0043:00245C",
+   "niko0043:002484",
+   "niko0043:0024AC",
+   "niko0043:0024D4",
+   "niko0043:0024FC",
+   "niko0043:002524",
+   "niko0043:00254C",
+   "niko0043:002574",
+   "niko0043:00259C",
+   "niko0043:0025C4",
+   "niko0043:0025EC",
+   "niko0043:002614",
+   "niko0043:00263C",
+   "niko0043:002664"
+  ],
+  "jp": "お宝を持ち逃げするなんて許せません！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:002FDE",
+  "event": 10,
+  "box": "party_comment",
+  "slots": [
+   "niko0043:002FDE",
+   "niko0043:002FF8",
+   "niko0043:003012",
+   "niko0043:00302C",
+   "niko0043:003046"
+  ],
+  "jp": "お宝は無事でしょうね？",
+  "en": ""
+ },
+ {
+  "id": "niko0043:003C00",
+  "event": 8,
+  "box": "party_comment",
+  "slots": [
+   "niko0043:003C00",
+   "niko0043:003C20",
+   "niko0043:003C40",
+   "niko0043:003C60",
+   "niko0043:003C80",
+   "niko0043:003CA0",
+   "niko0043:003CC0",
+   "niko0043:003CE0",
+   "niko0043:003D00",
+   "niko0043:003D20",
+   "niko0043:003D40",
+   "niko0043:003D60",
+   "niko0043:003D80",
+   "niko0043:003DA0",
+   "niko0043:003DC0",
+   "niko0043:003DE0",
+   "niko0043:003E00",
+   "niko0043:003E20"
+  ],
+  "jp": "リーダーの何が不満だったの？",
+  "en": ""
+ },
+ {
+  "id": "niko0043:004730",
+  "event": 8,
+  "box": "party_comment",
+  "slots": [
+   "niko0043:004730",
+   "niko0043:004752",
+   "niko0043:004774",
+   "niko0043:004796",
+   "niko0043:0047B8"
+  ],
+  "jp": "ちょっとやりすぎちゃったかな…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0047F4",
+  "event": 6,
+  "box": "party_comment",
+  "slots": [
+   "niko0043:0047F4",
+   "niko0043:004808",
+   "niko0043:00481C",
+   "niko0043:004830",
+   "niko0043:004844",
+   "niko0043:004858",
+   "niko0043:00486C",
+   "niko0043:004880",
+   "niko0043:004894",
+   "niko0043:0048A8",
+   "niko0043:0048BC",
+   "niko0043:0048D0",
+   "niko0043:0048E4",
+   "niko0043:0048F8",
+   "niko0043:00490C",
+   "niko0043:004920",
+   "niko0043:004934",
+   "niko0043:004948"
+  ],
+  "jp": "逃がさないわよ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00529A",
+  "event": 6,
+  "box": "party_comment",
+  "slots": [
+   "niko0043:00529A",
+   "niko0043:0052BC",
+   "niko0043:0052DE",
+   "niko0043:005300",
+   "niko0043:005322"
+  ],
+  "jp": "フン！　アンタが悪いんだからね",
+  "en": ""
+ },
+ {
+  "id": "niko0043:005FA6",
+  "event": 11,
+  "box": "party_comment",
+  "slots": [
+   "niko0043:005FA6",
+   "niko0043:005FC6",
+   "niko0043:005FE6",
+   "niko0043:006006",
+   "niko0043:006026",
+   "niko0043:006046",
+   "niko0043:006066",
+   "niko0043:006086",
+   "niko0043:0060A6",
+   "niko0043:0060C6",
+   "niko0043:0060E6",
+   "niko0043:006106",
+   "niko0043:006126",
+   "niko0043:006146",
+   "niko0043:006166",
+   "niko0043:006186",
+   "niko0043:0061A6",
+   "niko0043:0061C6"
+  ],
+  "jp": "仲間を裏切るなど…　許せん！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0069FC",
+  "event": 11,
+  "box": "party_comment",
+  "slots": [
+   "niko0043:0069FC",
+   "niko0043:006A16",
+   "niko0043:006A30",
+   "niko0043:006A4A",
+   "niko0043:006A64"
+  ],
+  "jp": "命まで取るつもりはない",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00D6BC",
+  "event": 41,
+  "box": "party_comment",
+  "slots": [
+   "niko0043:00D6BC",
+   "niko0044:00D5B0",
+   "niko0045:00D5AF",
+   "niko0046:00D5AF",
+   "niko0047:00D5AF",
+   "niko0048:00D5AF",
+   "niko0049:00D5AF"
+  ],
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00D6C0",
+  "event": 41,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00D6C0",
+   "niko0043:00D6EC",
+   "niko0044:00D5B4",
+   "niko0044:00D5E0",
+   "niko0045:00D5B3",
+   "niko0045:00D5DF",
+   "niko0046:00D5B3",
+   "niko0046:00D5DF",
+   "niko0047:00D5B3",
+   "niko0047:00D5DF",
+   "niko0048:00D5B3",
+   "niko0048:00D5DF",
+   "niko0049:00D5B3",
+   "niko0049:00D5DF"
+  ],
+  "jp": "#6633CC,1,2,ナーシャ様に頭を垂れなさい！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00D718",
+  "event": 41,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00D718",
+   "niko0043:00D770",
+   "niko0043:00D79C",
+   "niko0043:00D80A",
+   "niko0043:00D836",
+   "niko0043:00D862",
+   "niko0044:00D60C",
+   "niko0044:00D664",
+   "niko0044:00D690",
+   "niko0044:00D6FE",
+   "niko0044:00D72A",
+   "niko0044:00D756",
+   "niko0045:00D60B",
+   "niko0045:00D663",
+   "niko0045:00D68F",
+   "niko0045:00D6FD",
+   "niko0045:00D729",
+   "niko0045:00D755",
+   "niko0046:00D60B",
+   "niko0046:00D663",
+   "niko0046:00D68F",
+   "niko0046:00D6FD",
+   "niko0046:00D729",
+   "niko0046:00D755",
+   "niko0047:00D60B",
+   "niko0047:00D663",
+   "niko0047:00D68F",
+   "niko0047:00D6FD",
+   "niko0047:00D729",
+   "niko0047:00D755",
+   "niko0048:00D60B",
+   "niko0048:00D663",
+   "niko0048:00D68F",
+   "niko0048:00D6FD",
+   "niko0048:00D729",
+   "niko0048:00D755",
+   "niko0049:00D60B",
+   "niko0049:00D663",
+   "niko0049:00D68F",
+   "niko0049:00D6FD",
+   "niko0049:00D729",
+   "niko0049:00D755"
+  ],
+  "jp": "#6633CC,1,2,なぜナーシャ様に逆らうのです",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00D744",
+  "event": 41,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00D744",
+   "niko0044:00D638",
+   "niko0045:00D637",
+   "niko0046:00D637",
+   "niko0047:00D637",
+   "niko0048:00D637",
+   "niko0049:00D637"
+  ],
+  "jp": "#6633CC,1,2,…なぜナーシャ様に逆らう……",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00D7C8",
+  "event": 41,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00D7C8",
+   "niko0044:00D6BC",
+   "niko0045:00D6BB",
+   "niko0046:00D6BB",
+   "niko0047:00D6BB",
+   "niko0048:00D6BB",
+   "niko0049:00D6BB"
+  ],
+  "jp": "#6633CC,1,2,ナーシャ様ナーシャ様ナーシャ様ナーシャ様ナーシャ様",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00D88E",
+  "event": 41,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00D88E",
+   "niko0043:00D8BC",
+   "niko0043:00D8EA",
+   "niko0043:00D918",
+   "niko0043:00D946",
+   "niko0043:00D974",
+   "niko0043:00D9A2",
+   "niko0043:00D9D0",
+   "niko0043:00DA30",
+   "niko0044:00D782",
+   "niko0044:00D7B0",
+   "niko0044:00D7DE",
+   "niko0044:00D80C",
+   "niko0044:00D83A",
+   "niko0044:00D868",
+   "niko0044:00D896",
+   "niko0044:00D8C4",
+   "niko0044:00D924",
+   "niko0045:00D781",
+   "niko0045:00D7AF",
+   "niko0045:00D7DD",
+   "niko0045:00D80B",
+   "niko0045:00D839",
+   "niko0045:00D867",
+   "niko0045:00D895",
+   "niko0045:00D8C3",
+   "niko0045:00D923",
+   "niko0046:00D781",
+   "niko0046:00D7AF",
+   "niko0046:00D7DD",
+   "niko0046:00D80B",
+   "niko0046:00D839",
+   "niko0046:00D867",
+   "niko0046:00D895",
+   "niko0046:00D8C3",
+   "niko0046:00D923",
+   "niko0047:00D781",
+   "niko0047:00D7AF",
+   "niko0047:00D7DD",
+   "niko0047:00D80B",
+   "niko0047:00D839",
+   "niko0047:00D867",
+   "niko0047:00D895",
+   "niko0047:00D8C3",
+   "niko0047:00D923",
+   "niko0048:00D781",
+   "niko0048:00D7AF",
+   "niko0048:00D7DD",
+   "niko0048:00D80B",
+   "niko0048:00D839",
+   "niko0048:00D867",
+   "niko0048:00D895",
+   "niko0048:00D8C3",
+   "niko0048:00D923",
+   "niko0049:00D781",
+   "niko0049:00D7AF",
+   "niko0049:00D7DD",
+   "niko0049:00D80B",
+   "niko0049:00D839",
+   "niko0049:00D867",
+   "niko0049:00D895",
+   "niko0049:00D8C3",
+   "niko0049:00D923"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT0%H9さん、頭が高いですよ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00D9FE",
+  "event": 41,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00D9FE",
+   "niko0044:00D8F2",
+   "niko0045:00D8F1",
+   "niko0046:00D8F1",
+   "niko0047:00D8F1",
+   "niko0048:00D8F1",
+   "niko0049:00D8F1"
+  ],
+  "jp": "#6633CC,1,2,ナーシャ様の邪魔をするつもりですか",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00DA5E",
+  "event": 41,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00DA5E",
+   "niko0044:00D952",
+   "niko0045:00D951",
+   "niko0046:00D951",
+   "niko0047:00D951",
+   "niko0048:00D951",
+   "niko0049:00D951"
+  ],
+  "jp": "#6633CC,1,2,全ての民がナーシャ様の前にひざまずくのです！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00DA9A",
+  "event": 41,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00DA9A",
+   "niko0044:00D98E",
+   "niko0045:00D98D",
+   "niko0046:00D98D",
+   "niko0047:00D98D",
+   "niko0048:00D98D",
+   "niko0049:00D98D"
+  ],
+  "jp": "#6633CC,1,2,ナーシャ様の名を恐れぬとは無礼な",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00DACA",
+  "event": 41,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00DACA",
+   "niko0044:00D9BE",
+   "niko0045:00D9BD",
+   "niko0046:00D9BD",
+   "niko0047:00D9BD",
+   "niko0048:00D9BD",
+   "niko0049:00D9BD"
+  ],
+  "jp": "#6633CC,1,2,ナーシャ様、私にお恵みを",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00DAF2",
+  "event": 41,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00DAF2",
+   "niko0044:00D9E6",
+   "niko0045:00D9E5",
+   "niko0046:00D9E5",
+   "niko0047:00D9E5",
+   "niko0048:00D9E5",
+   "niko0049:00D9E5"
+  ],
+  "jp": "#6633CC,1,2,退却しないと",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00DB0E",
+  "event": 41,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00DB0E",
+   "niko0044:00DA02",
+   "niko0045:00DA01",
+   "niko0046:00DA01",
+   "niko0047:00DA01",
+   "niko0048:00DA01",
+   "niko0049:00DA01"
+  ],
+  "jp": "#6633CC,1,2,ナーシャ様こそ月の神女に相応しいのです",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00DB44",
+  "event": 41,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00DB44",
+   "niko0044:00DA38",
+   "niko0045:00DA37",
+   "niko0046:00DA37",
+   "niko0047:00DA37",
+   "niko0048:00DA37",
+   "niko0049:00DA37"
+  ],
+  "jp": "#6633CC,1,2,ナーシャ様…こそ…月…神女に…なるべき…お方……",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00DB9A",
+  "event": 42,
+  "box": "party_comment",
+  "slots": [
+   "niko0043:00DB9A",
+   "niko0044:00DA8E",
+   "niko0045:00DA8D",
+   "niko0046:00DA8D",
+   "niko0047:00DA8D",
+   "niko0048:00DA8D",
+   "niko0049:00DA8D"
+  ],
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00DB9E",
+  "event": 42,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00DB9E",
+   "niko0043:00DBC6",
+   "niko0044:00DA92",
+   "niko0044:00DABA",
+   "niko0045:00DA91",
+   "niko0045:00DAB9",
+   "niko0046:00DA91",
+   "niko0046:00DAB9",
+   "niko0047:00DA91",
+   "niko0047:00DAB9",
+   "niko0048:00DA91",
+   "niko0048:00DAB9",
+   "niko0049:00DA91",
+   "niko0049:00DAB9"
+  ],
+  "jp": "#6633CC,1,2,ミンナ…遠慮シナイデ……",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00DBEE",
+  "event": 42,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00DBEE",
+   "niko0043:00DC30",
+   "niko0043:00DCA0",
+   "niko0044:00DAE2",
+   "niko0044:00DB24",
+   "niko0044:00DB94",
+   "niko0045:00DAE1",
+   "niko0045:00DB23",
+   "niko0045:00DB93",
+   "niko0046:00DAE1",
+   "niko0046:00DB23",
+   "niko0046:00DB93",
+   "niko0047:00DAE1",
+   "niko0047:00DB23",
+   "niko0047:00DB93",
+   "niko0048:00DAE1",
+   "niko0048:00DB23",
+   "niko0048:00DB93",
+   "niko0049:00DAE1",
+   "niko0049:00DB23",
+   "niko0049:00DB93"
+  ],
+  "jp": "#6633CC,1,2,ク、苦シイヨ…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00DC0C",
+  "event": 42,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00DC0C",
+   "niko0044:00DB00",
+   "niko0045:00DAFF",
+   "niko0046:00DAFF",
+   "niko0047:00DAFF",
+   "niko0048:00DAFF",
+   "niko0049:00DAFF"
+  ],
+  "jp": "#6633CC,1,2,ミンナ、大好キダヨ…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00DC4E",
+  "event": 42,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00DC4E",
+   "niko0044:00DB42",
+   "niko0045:00DB41",
+   "niko0046:00DB41",
+   "niko0047:00DB41",
+   "niko0048:00DB41",
+   "niko0049:00DB41"
+  ],
+  "jp": "#6633CC,1,2,オモイダセナイヨ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00DC6E",
+  "event": 42,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00DC6E",
+   "niko0044:00DB62",
+   "niko0045:00DB61",
+   "niko0046:00DB61",
+   "niko0047:00DB61",
+   "niko0048:00DB61",
+   "niko0049:00DB61"
+  ],
+  "jp": "#6633CC,1,2,…ミンナ…フォリア…ボクガ…護ル…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00DCBE",
+  "event": 42,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00DCBE",
+   "niko0044:00DBB2",
+   "niko0045:00DBB1",
+   "niko0046:00DBB1",
+   "niko0047:00DBB1",
+   "niko0048:00DBB1",
+   "niko0049:00DBB1"
+  ],
+  "jp": "#6633CC,1,2,え～、身体がおもいよぉぉぉ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00DCE8",
+  "event": 42,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00DCE8",
+   "niko0044:00DBDC",
+   "niko0045:00DBDB",
+   "niko0046:00DBDB",
+   "niko0047:00DBDB",
+   "niko0048:00DBDB",
+   "niko0049:00DBDB"
+  ],
+  "jp": "#6633CC,1,2,ミンナガ見エナイヨ…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00DD0C",
+  "event": 42,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00DD0C",
+   "niko0043:00DD42",
+   "niko0043:00DD78",
+   "niko0043:00DDAE",
+   "niko0043:00DDE4",
+   "niko0043:00DE1A",
+   "niko0043:00DE50",
+   "niko0043:00DE86",
+   "niko0043:00DEE4",
+   "niko0044:00DC00",
+   "niko0044:00DC36",
+   "niko0044:00DC6C",
+   "niko0044:00DCA2",
+   "niko0044:00DCD8",
+   "niko0044:00DD0E",
+   "niko0044:00DD44",
+   "niko0044:00DD7A",
+   "niko0044:00DDD8",
+   "niko0045:00DBFF",
+   "niko0045:00DC35",
+   "niko0045:00DC6B",
+   "niko0045:00DCA1",
+   "niko0045:00DCD7",
+   "niko0045:00DD0D",
+   "niko0045:00DD43",
+   "niko0045:00DD79",
+   "niko0045:00DDD7",
+   "niko0046:00DBFF",
+   "niko0046:00DC35",
+   "niko0046:00DC6B",
+   "niko0046:00DCA1",
+   "niko0046:00DCD7",
+   "niko0046:00DD0D",
+   "niko0046:00DD43",
+   "niko0046:00DD79",
+   "niko0046:00DDD7",
+   "niko0047:00DBFF",
+   "niko0047:00DC35",
+   "niko0047:00DC6B",
+   "niko0047:00DCA1",
+   "niko0047:00DCD7",
+   "niko0047:00DD0D",
+   "niko0047:00DD43",
+   "niko0047:00DD79",
+   "niko0047:00DDD7",
+   "niko0048:00DBFF",
+   "niko0048:00DC35",
+   "niko0048:00DC6B",
+   "niko0048:00DCA1",
+   "niko0048:00DCD7",
+   "niko0048:00DD0D",
+   "niko0048:00DD43",
+   "niko0048:00DD79",
+   "niko0048:00DDD7",
+   "niko0049:00DBFF",
+   "niko0049:00DC35",
+   "niko0049:00DC6B",
+   "niko0049:00DCA1",
+   "niko0049:00DCD7",
+   "niko0049:00DD0D",
+   "niko0049:00DD43",
+   "niko0049:00DD79",
+   "niko0049:00DDD7"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT0%H9、ボクノコト…忘レナイデネ…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00DEBC",
+  "event": 42,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00DEBC",
+   "niko0044:00DDB0",
+   "niko0045:00DDAF",
+   "niko0046:00DDAF",
+   "niko0047:00DDAF",
+   "niko0048:00DDAF",
+   "niko0049:00DDAF"
+  ],
+  "jp": "#6633CC,1,2,ハヤク…ボクヲ止メテ……",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00DF1A",
+  "event": 42,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00DF1A",
+   "niko0044:00DE0E",
+   "niko0045:00DE0D",
+   "niko0046:00DE0D",
+   "niko0047:00DE0D",
+   "niko0048:00DE0D",
+   "niko0049:00DE0D"
+  ],
+  "jp": "#6633CC,1,2,ミンナト一緒ニイレテ楽シカッタヨ…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00DF4C",
+  "event": 42,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00DF4C",
+   "niko0044:00DE40",
+   "niko0045:00DE3F",
+   "niko0046:00DE3F",
+   "niko0047:00DE3F",
+   "niko0048:00DE3F",
+   "niko0049:00DE3F"
+  ],
+  "jp": "#6633CC,1,2,今ノウチニ…ハヤク…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00DF70",
+  "event": 42,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00DF70",
+   "niko0044:00DE64",
+   "niko0045:00DE63",
+   "niko0046:00DE63",
+   "niko0047:00DE63",
+   "niko0048:00DE63",
+   "niko0049:00DE63"
+  ],
+  "jp": "#6633CC,1,2,ミンナ…ゴメン…体ガ勝手ニ…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00DF9C",
+  "event": 42,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00DF9C",
+   "niko0044:00DE90",
+   "niko0045:00DE8F",
+   "niko0046:00DE8F",
+   "niko0047:00DE8F",
+   "niko0048:00DE8F",
+   "niko0049:00DE8F"
+  ],
+  "jp": "#6633CC,1,2,逃げてもいいかな",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00DFBC",
+  "event": 42,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00DFBC",
+   "niko0044:00DEB0",
+   "niko0045:00DEAF",
+   "niko0046:00DEAF",
+   "niko0047:00DEAF",
+   "niko0048:00DEAF",
+   "niko0049:00DEAF"
+  ],
+  "jp": "#6633CC,1,2,フォリアヲ護ッテアゲテネ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00DFE4",
+  "event": 42,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00DFE4",
+   "niko0044:00DED8",
+   "niko0045:00DED7",
+   "niko0046:00DED7",
+   "niko0047:00DED7",
+   "niko0048:00DED7",
+   "niko0049:00DED7"
+  ],
+  "jp": "#6633CC,1,2,マダダ…ヨ…　ミンナ…気ヲツケテ……",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E02E",
+  "event": 43,
+  "box": "party_comment",
+  "slots": [
+   "niko0043:00E02E",
+   "niko0044:00DF22",
+   "niko0045:00DF21",
+   "niko0046:00DF21",
+   "niko0047:00DF21",
+   "niko0048:00DF21",
+   "niko0049:00DF21"
+  ],
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E032",
+  "event": 43,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00E032",
+   "niko0043:00E05A",
+   "niko0044:00DF26",
+   "niko0044:00DF4E",
+   "niko0045:00DF25",
+   "niko0045:00DF4D",
+   "niko0046:00DF25",
+   "niko0046:00DF4D",
+   "niko0047:00DF25",
+   "niko0047:00DF4D",
+   "niko0048:00DF25",
+   "niko0048:00DF4D",
+   "niko0049:00DF25",
+   "niko0049:00DF4D"
+  ],
+  "jp": "#6633CC,1,2,ミンナ…ハヤク止メテ……",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E082",
+  "event": 43,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00E082",
+   "niko0043:00E0C4",
+   "niko0043:00E134",
+   "niko0044:00DF76",
+   "niko0044:00DFB8",
+   "niko0044:00E028",
+   "niko0045:00DF75",
+   "niko0045:00DFB7",
+   "niko0045:00E027",
+   "niko0046:00DF75",
+   "niko0046:00DFB7",
+   "niko0046:00E027",
+   "niko0047:00DF75",
+   "niko0047:00DFB7",
+   "niko0047:00E027",
+   "niko0048:00DF75",
+   "niko0048:00DFB7",
+   "niko0048:00E027",
+   "niko0049:00DF75",
+   "niko0049:00DFB7",
+   "niko0049:00E027"
+  ],
+  "jp": "#6633CC,1,2,ク、苦シイヨ…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E0A0",
+  "event": 43,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00E0A0",
+   "niko0044:00DF94",
+   "niko0045:00DF93",
+   "niko0046:00DF93",
+   "niko0047:00DF93",
+   "niko0048:00DF93",
+   "niko0049:00DF93"
+  ],
+  "jp": "#6633CC,1,2,ミンナ、大好キダヨ…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E0E2",
+  "event": 43,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00E0E2",
+   "niko0044:00DFD6",
+   "niko0045:00DFD5",
+   "niko0046:00DFD5",
+   "niko0047:00DFD5",
+   "niko0048:00DFD5",
+   "niko0049:00DFD5"
+  ],
+  "jp": "#6633CC,1,2,オモイダセナイヨ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E102",
+  "event": 43,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00E102",
+   "niko0044:00DFF6",
+   "niko0045:00DFF5",
+   "niko0046:00DFF5",
+   "niko0047:00DFF5",
+   "niko0048:00DFF5",
+   "niko0049:00DFF5"
+  ],
+  "jp": "#6633CC,1,2,…ミンナ…フォリア…ボクガ…護ル…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E152",
+  "event": 43,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00E152",
+   "niko0044:00E046",
+   "niko0045:00E045",
+   "niko0046:00E045",
+   "niko0047:00E045",
+   "niko0048:00E045",
+   "niko0049:00E045"
+  ],
+  "jp": "#6633CC,1,2,え～、身体がおもいよぉぉぉ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E17C",
+  "event": 43,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00E17C",
+   "niko0044:00E070",
+   "niko0045:00E06F",
+   "niko0046:00E06F",
+   "niko0047:00E06F",
+   "niko0048:00E06F",
+   "niko0049:00E06F"
+  ],
+  "jp": "#6633CC,1,2,ミンナガ見エナイヨ…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E1A0",
+  "event": 43,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00E1A0",
+   "niko0043:00E1D6",
+   "niko0043:00E20C",
+   "niko0043:00E242",
+   "niko0043:00E278",
+   "niko0043:00E2AE",
+   "niko0043:00E2E4",
+   "niko0043:00E31A",
+   "niko0043:00E382",
+   "niko0044:00E094",
+   "niko0044:00E0CA",
+   "niko0044:00E100",
+   "niko0044:00E136",
+   "niko0044:00E16C",
+   "niko0044:00E1A2",
+   "niko0044:00E1D8",
+   "niko0044:00E20E",
+   "niko0044:00E276",
+   "niko0045:00E093",
+   "niko0045:00E0C9",
+   "niko0045:00E0FF",
+   "niko0045:00E135",
+   "niko0045:00E16B",
+   "niko0045:00E1A1",
+   "niko0045:00E1D7",
+   "niko0045:00E20D",
+   "niko0045:00E275",
+   "niko0046:00E093",
+   "niko0046:00E0C9",
+   "niko0046:00E0FF",
+   "niko0046:00E135",
+   "niko0046:00E16B",
+   "niko0046:00E1A1",
+   "niko0046:00E1D7",
+   "niko0046:00E20D",
+   "niko0046:00E275",
+   "niko0047:00E093",
+   "niko0047:00E0C9",
+   "niko0047:00E0FF",
+   "niko0047:00E135",
+   "niko0047:00E16B",
+   "niko0047:00E1A1",
+   "niko0047:00E1D7",
+   "niko0047:00E20D",
+   "niko0047:00E275",
+   "niko0048:00E093",
+   "niko0048:00E0C9",
+   "niko0048:00E0FF",
+   "niko0048:00E135",
+   "niko0048:00E16B",
+   "niko0048:00E1A1",
+   "niko0048:00E1D7",
+   "niko0048:00E20D",
+   "niko0048:00E275",
+   "niko0049:00E093",
+   "niko0049:00E0C9",
+   "niko0049:00E0FF",
+   "niko0049:00E135",
+   "niko0049:00E16B",
+   "niko0049:00E1A1",
+   "niko0049:00E1D7",
+   "niko0049:00E20D",
+   "niko0049:00E275"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT0%H9、ボクノコト…忘レナイデネ…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E350",
+  "event": 43,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00E350",
+   "niko0044:00E244",
+   "niko0045:00E243",
+   "niko0046:00E243",
+   "niko0047:00E243",
+   "niko0048:00E243",
+   "niko0049:00E243"
+  ],
+  "jp": "#6633CC,1,2,モウ少シ…　ミンナト…イタイナ……",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E3B8",
+  "event": 43,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00E3B8",
+   "niko0044:00E2AC",
+   "niko0045:00E2AB",
+   "niko0046:00E2AB",
+   "niko0047:00E2AB",
+   "niko0048:00E2AB",
+   "niko0049:00E2AB"
+  ],
+  "jp": "#6633CC,1,2,ミンナト一緒ニイレテ楽シカッタヨ…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E3EA",
+  "event": 43,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00E3EA",
+   "niko0044:00E2DE",
+   "niko0045:00E2DD",
+   "niko0046:00E2DD",
+   "niko0047:00E2DD",
+   "niko0048:00E2DD",
+   "niko0049:00E2DD"
+  ],
+  "jp": "#6633CC,1,2,今ノウチニ…ハヤク…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E40E",
+  "event": 43,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00E40E",
+   "niko0044:00E302",
+   "niko0045:00E301",
+   "niko0046:00E301",
+   "niko0047:00E301",
+   "niko0048:00E301",
+   "niko0049:00E301"
+  ],
+  "jp": "#6633CC,1,2,ミンナ…ゴメン…体ガ勝手ニ…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E43A",
+  "event": 43,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00E43A",
+   "niko0044:00E32E",
+   "niko0045:00E32D",
+   "niko0046:00E32D",
+   "niko0047:00E32D",
+   "niko0048:00E32D",
+   "niko0049:00E32D"
+  ],
+  "jp": "#6633CC,1,2,逃げてもいいかな",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E45A",
+  "event": 43,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00E45A",
+   "niko0044:00E34E",
+   "niko0045:00E34D",
+   "niko0046:00E34D",
+   "niko0047:00E34D",
+   "niko0048:00E34D",
+   "niko0049:00E34D"
+  ],
+  "jp": "#6633CC,1,2,フォリアヲ護ッテアゲテネ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E482",
+  "event": 43,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00E482",
+   "niko0044:00E376",
+   "niko0045:00E375",
+   "niko0046:00E375",
+   "niko0047:00E375",
+   "niko0048:00E375",
+   "niko0049:00E375"
+  ],
+  "jp": "#6633CC,1,2,ウウ……　イタイヨォ……",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E4C0",
+  "event": 44,
+  "box": "party_comment",
+  "slots": [
+   "niko0043:00E4C0",
+   "niko0044:00E3B4",
+   "niko0045:00E3B3",
+   "niko0046:00E3B3",
+   "niko0047:00E3B3",
+   "niko0048:00E3B3",
+   "niko0049:00E3B3"
+  ],
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E4C4",
+  "event": 44,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00E4C4",
+   "niko0043:00E4F8",
+   "niko0044:00E3B8",
+   "niko0044:00E3EC",
+   "niko0045:00E3B7",
+   "niko0045:00E3EB",
+   "niko0046:00E3B7",
+   "niko0046:00E3EB",
+   "niko0047:00E3B7",
+   "niko0047:00E3EB",
+   "niko0048:00E3B7",
+   "niko0048:00E3EB",
+   "niko0049:00E3B7",
+   "niko0049:00E3EB"
+  ],
+  "jp": "#6633CC,1,2,ハヤク…ミンナヲ…覚エテイル間ニ……",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E52C",
+  "event": 44,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00E52C",
+   "niko0043:00E56E",
+   "niko0043:00E5DE",
+   "niko0044:00E420",
+   "niko0044:00E462",
+   "niko0044:00E4D2",
+   "niko0045:00E41F",
+   "niko0045:00E461",
+   "niko0045:00E4D1",
+   "niko0046:00E41F",
+   "niko0046:00E461",
+   "niko0046:00E4D1",
+   "niko0047:00E41F",
+   "niko0047:00E461",
+   "niko0047:00E4D1",
+   "niko0048:00E41F",
+   "niko0048:00E461",
+   "niko0048:00E4D1",
+   "niko0049:00E41F",
+   "niko0049:00E461",
+   "niko0049:00E4D1"
+  ],
+  "jp": "#6633CC,1,2,ク、苦シイヨ…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E54A",
+  "event": 44,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00E54A",
+   "niko0044:00E43E",
+   "niko0045:00E43D",
+   "niko0046:00E43D",
+   "niko0047:00E43D",
+   "niko0048:00E43D",
+   "niko0049:00E43D"
+  ],
+  "jp": "#6633CC,1,2,ミンナ、大好キダヨ…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E58C",
+  "event": 44,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00E58C",
+   "niko0044:00E480",
+   "niko0045:00E47F",
+   "niko0046:00E47F",
+   "niko0047:00E47F",
+   "niko0048:00E47F",
+   "niko0049:00E47F"
+  ],
+  "jp": "#6633CC,1,2,オモイダセナイヨ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E5AC",
+  "event": 44,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00E5AC",
+   "niko0044:00E4A0",
+   "niko0045:00E49F",
+   "niko0046:00E49F",
+   "niko0047:00E49F",
+   "niko0048:00E49F",
+   "niko0049:00E49F"
+  ],
+  "jp": "#6633CC,1,2,…ミンナ…フォリア…ボクガ…護ル…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E5FC",
+  "event": 44,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00E5FC",
+   "niko0044:00E4F0",
+   "niko0045:00E4EF",
+   "niko0046:00E4EF",
+   "niko0047:00E4EF",
+   "niko0048:00E4EF",
+   "niko0049:00E4EF"
+  ],
+  "jp": "#6633CC,1,2,え～、身体がおもいよぉぉぉ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E626",
+  "event": 44,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00E626",
+   "niko0044:00E51A",
+   "niko0045:00E519",
+   "niko0046:00E519",
+   "niko0047:00E519",
+   "niko0048:00E519",
+   "niko0049:00E519"
+  ],
+  "jp": "#6633CC,1,2,ミンナガ見エナイヨ…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E64A",
+  "event": 44,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00E64A",
+   "niko0043:00E680",
+   "niko0043:00E6B6",
+   "niko0043:00E6EC",
+   "niko0043:00E722",
+   "niko0043:00E758",
+   "niko0043:00E78E",
+   "niko0043:00E7C4",
+   "niko0043:00E826",
+   "niko0044:00E53E",
+   "niko0044:00E574",
+   "niko0044:00E5AA",
+   "niko0044:00E5E0",
+   "niko0044:00E616",
+   "niko0044:00E64C",
+   "niko0044:00E682",
+   "niko0044:00E6B8",
+   "niko0044:00E71A",
+   "niko0045:00E53D",
+   "niko0045:00E573",
+   "niko0045:00E5A9",
+   "niko0045:00E5DF",
+   "niko0045:00E615",
+   "niko0045:00E64B",
+   "niko0045:00E681",
+   "niko0045:00E6B7",
+   "niko0045:00E719",
+   "niko0046:00E53D",
+   "niko0046:00E573",
+   "niko0046:00E5A9",
+   "niko0046:00E5DF",
+   "niko0046:00E615",
+   "niko0046:00E64B",
+   "niko0046:00E681",
+   "niko0046:00E6B7",
+   "niko0046:00E719",
+   "niko0047:00E53D",
+   "niko0047:00E573",
+   "niko0047:00E5A9",
+   "niko0047:00E5DF",
+   "niko0047:00E615",
+   "niko0047:00E64B",
+   "niko0047:00E681",
+   "niko0047:00E6B7",
+   "niko0047:00E719",
+   "niko0048:00E53D",
+   "niko0048:00E573",
+   "niko0048:00E5A9",
+   "niko0048:00E5DF",
+   "niko0048:00E615",
+   "niko0048:00E64B",
+   "niko0048:00E681",
+   "niko0048:00E6B7",
+   "niko0048:00E719",
+   "niko0049:00E53D",
+   "niko0049:00E573",
+   "niko0049:00E5A9",
+   "niko0049:00E5DF",
+   "niko0049:00E615",
+   "niko0049:00E64B",
+   "niko0049:00E681",
+   "niko0049:00E6B7",
+   "niko0049:00E719"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT0%H9、ボクノコト…忘レナイデネ…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E7FA",
+  "event": 44,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00E7FA",
+   "niko0044:00E6EE",
+   "niko0045:00E6ED",
+   "niko0046:00E6ED",
+   "niko0047:00E6ED",
+   "niko0048:00E6ED",
+   "niko0049:00E6ED"
+  ],
+  "jp": "#6633CC,1,2,ミンナト…戦イタクナイヨ……",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E85C",
+  "event": 44,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00E85C",
+   "niko0044:00E750",
+   "niko0045:00E74F",
+   "niko0046:00E74F",
+   "niko0047:00E74F",
+   "niko0048:00E74F",
+   "niko0049:00E74F"
+  ],
+  "jp": "#6633CC,1,2,ミンナト一緒ニイレテ楽シカッタヨ…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E88E",
+  "event": 44,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00E88E",
+   "niko0044:00E782",
+   "niko0045:00E781",
+   "niko0046:00E781",
+   "niko0047:00E781",
+   "niko0048:00E781",
+   "niko0049:00E781"
+  ],
+  "jp": "#6633CC,1,2,今ノウチニ…ハヤク…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E8B2",
+  "event": 44,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00E8B2",
+   "niko0044:00E7A6",
+   "niko0045:00E7A5",
+   "niko0046:00E7A5",
+   "niko0047:00E7A5",
+   "niko0048:00E7A5",
+   "niko0049:00E7A5"
+  ],
+  "jp": "#6633CC,1,2,ミンナ…ゴメン…体ガ勝手ニ…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E8DE",
+  "event": 44,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00E8DE",
+   "niko0044:00E7D2",
+   "niko0045:00E7D1",
+   "niko0046:00E7D1",
+   "niko0047:00E7D1",
+   "niko0048:00E7D1",
+   "niko0049:00E7D1"
+  ],
+  "jp": "#6633CC,1,2,逃げてもいいかな",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E8FE",
+  "event": 44,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00E8FE",
+   "niko0044:00E7F2",
+   "niko0045:00E7F1",
+   "niko0046:00E7F1",
+   "niko0047:00E7F1",
+   "niko0048:00E7F1",
+   "niko0049:00E7F1"
+  ],
+  "jp": "#6633CC,1,2,フォリアヲ護ッテアゲテネ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E926",
+  "event": 44,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00E926",
+   "niko0044:00E81A",
+   "niko0045:00E819",
+   "niko0046:00E819",
+   "niko0047:00E819",
+   "niko0048:00E819",
+   "niko0049:00E819"
+  ],
+  "jp": "#6633CC,1,2,ソノ…調子……　ボクヲ…シテ……",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E96C",
+  "event": 45,
+  "box": "party_comment",
+  "slots": [
+   "niko0043:00E96C",
+   "niko0044:00E860",
+   "niko0045:00E85F",
+   "niko0046:00E85F",
+   "niko0047:00E85F",
+   "niko0048:00E85F",
+   "niko0049:00E85F"
+  ],
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E970",
+  "event": 45,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00E970",
+   "niko0043:00E9A4",
+   "niko0044:00E864",
+   "niko0044:00E898",
+   "niko0045:00E863",
+   "niko0045:00E897",
+   "niko0046:00E863",
+   "niko0046:00E897",
+   "niko0047:00E863",
+   "niko0047:00E897",
+   "niko0048:00E863",
+   "niko0048:00E897",
+   "niko0049:00E863",
+   "niko0049:00E897"
+  ],
+  "jp": "#6633CC,1,2,ハヤク…ミンナヲ…覚エテイル間ニ……",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E9D8",
+  "event": 45,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00E9D8",
+   "niko0043:00EA1A",
+   "niko0043:00EA8A",
+   "niko0044:00E8CC",
+   "niko0044:00E90E",
+   "niko0044:00E97E",
+   "niko0045:00E8CB",
+   "niko0045:00E90D",
+   "niko0045:00E97D",
+   "niko0046:00E8CB",
+   "niko0046:00E90D",
+   "niko0046:00E97D",
+   "niko0047:00E8CB",
+   "niko0047:00E90D",
+   "niko0047:00E97D",
+   "niko0048:00E8CB",
+   "niko0048:00E90D",
+   "niko0048:00E97D",
+   "niko0049:00E8CB",
+   "niko0049:00E90D",
+   "niko0049:00E97D"
+  ],
+  "jp": "#6633CC,1,2,ク、苦シイヨ…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00E9F6",
+  "event": 45,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00E9F6",
+   "niko0044:00E8EA",
+   "niko0045:00E8E9",
+   "niko0046:00E8E9",
+   "niko0047:00E8E9",
+   "niko0048:00E8E9",
+   "niko0049:00E8E9"
+  ],
+  "jp": "#6633CC,1,2,ミンナ、大好キダヨ…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00EA38",
+  "event": 45,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00EA38",
+   "niko0044:00E92C",
+   "niko0045:00E92B",
+   "niko0046:00E92B",
+   "niko0047:00E92B",
+   "niko0048:00E92B",
+   "niko0049:00E92B"
+  ],
+  "jp": "#6633CC,1,2,オモイダセナイヨ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00EA58",
+  "event": 45,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00EA58",
+   "niko0044:00E94C",
+   "niko0045:00E94B",
+   "niko0046:00E94B",
+   "niko0047:00E94B",
+   "niko0048:00E94B",
+   "niko0049:00E94B"
+  ],
+  "jp": "#6633CC,1,2,…ミンナ…フォリア…ボクガ…護ル…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00EAA8",
+  "event": 45,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00EAA8",
+   "niko0044:00E99C",
+   "niko0045:00E99B",
+   "niko0046:00E99B",
+   "niko0047:00E99B",
+   "niko0048:00E99B",
+   "niko0049:00E99B"
+  ],
+  "jp": "#6633CC,1,2,え～、身体がおもいよぉぉぉ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00EAD2",
+  "event": 45,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00EAD2",
+   "niko0044:00E9C6",
+   "niko0045:00E9C5",
+   "niko0046:00E9C5",
+   "niko0047:00E9C5",
+   "niko0048:00E9C5",
+   "niko0049:00E9C5"
+  ],
+  "jp": "#6633CC,1,2,ミンナガ見エナイヨ…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00EAF6",
+  "event": 45,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00EAF6",
+   "niko0043:00EB2C",
+   "niko0043:00EB62",
+   "niko0043:00EB98",
+   "niko0043:00EBCE",
+   "niko0043:00EC04",
+   "niko0043:00EC3A",
+   "niko0043:00EC70",
+   "niko0043:00ECD4",
+   "niko0044:00E9EA",
+   "niko0044:00EA20",
+   "niko0044:00EA56",
+   "niko0044:00EA8C",
+   "niko0044:00EAC2",
+   "niko0044:00EAF8",
+   "niko0044:00EB2E",
+   "niko0044:00EB64",
+   "niko0044:00EBC8",
+   "niko0045:00E9E9",
+   "niko0045:00EA1F",
+   "niko0045:00EA55",
+   "niko0045:00EA8B",
+   "niko0045:00EAC1",
+   "niko0045:00EAF7",
+   "niko0045:00EB2D",
+   "niko0045:00EB63",
+   "niko0045:00EBC7",
+   "niko0046:00E9E9",
+   "niko0046:00EA1F",
+   "niko0046:00EA55",
+   "niko0046:00EA8B",
+   "niko0046:00EAC1",
+   "niko0046:00EAF7",
+   "niko0046:00EB2D",
+   "niko0046:00EB63",
+   "niko0046:00EBC7",
+   "niko0047:00E9E9",
+   "niko0047:00EA1F",
+   "niko0047:00EA55",
+   "niko0047:00EA8B",
+   "niko0047:00EAC1",
+   "niko0047:00EAF7",
+   "niko0047:00EB2D",
+   "niko0047:00EB63",
+   "niko0047:00EBC7",
+   "niko0048:00E9E9",
+   "niko0048:00EA1F",
+   "niko0048:00EA55",
+   "niko0048:00EA8B",
+   "niko0048:00EAC1",
+   "niko0048:00EAF7",
+   "niko0048:00EB2D",
+   "niko0048:00EB63",
+   "niko0048:00EBC7",
+   "niko0049:00E9E9",
+   "niko0049:00EA1F",
+   "niko0049:00EA55",
+   "niko0049:00EA8B",
+   "niko0049:00EAC1",
+   "niko0049:00EAF7",
+   "niko0049:00EB2D",
+   "niko0049:00EB63",
+   "niko0049:00EBC7"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT0%H9、ボクノコト…忘レナイデネ…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00ECA6",
+  "event": 45,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00ECA6",
+   "niko0044:00EB9A",
+   "niko0045:00EB99",
+   "niko0046:00EB99",
+   "niko0047:00EB99",
+   "niko0048:00EB99",
+   "niko0049:00EB99"
+  ],
+  "jp": "#6633CC,1,2,ミンナ…ボク…ココニイルヨ……",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00ED0A",
+  "event": 45,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00ED0A",
+   "niko0044:00EBFE",
+   "niko0045:00EBFD",
+   "niko0046:00EBFD",
+   "niko0047:00EBFD",
+   "niko0048:00EBFD",
+   "niko0049:00EBFD"
+  ],
+  "jp": "#6633CC,1,2,ミンナト一緒ニイレテ楽シカッタヨ…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00ED3C",
+  "event": 45,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00ED3C",
+   "niko0044:00EC30",
+   "niko0045:00EC2F",
+   "niko0046:00EC2F",
+   "niko0047:00EC2F",
+   "niko0048:00EC2F",
+   "niko0049:00EC2F"
+  ],
+  "jp": "#6633CC,1,2,今ノウチニ…ハヤク…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00ED60",
+  "event": 45,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00ED60",
+   "niko0044:00EC54",
+   "niko0045:00EC53",
+   "niko0046:00EC53",
+   "niko0047:00EC53",
+   "niko0048:00EC53",
+   "niko0049:00EC53"
+  ],
+  "jp": "#6633CC,1,2,ミンナ…ゴメン…体ガ勝手ニ…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00ED8C",
+  "event": 45,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00ED8C",
+   "niko0044:00EC80",
+   "niko0045:00EC7F",
+   "niko0046:00EC7F",
+   "niko0047:00EC7F",
+   "niko0048:00EC7F",
+   "niko0049:00EC7F"
+  ],
+  "jp": "#6633CC,1,2,逃げてもいいかな",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00EDAC",
+  "event": 45,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00EDAC",
+   "niko0044:00ECA0",
+   "niko0045:00EC9F",
+   "niko0046:00EC9F",
+   "niko0047:00EC9F",
+   "niko0048:00EC9F",
+   "niko0049:00EC9F"
+  ],
+  "jp": "#6633CC,1,2,フォリアヲ護ッテアゲテネ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00EDD4",
+  "event": 45,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00EDD4",
+   "niko0044:00ECC8",
+   "niko0045:00ECC7",
+   "niko0046:00ECC7",
+   "niko0047:00ECC7",
+   "niko0048:00ECC7",
+   "niko0049:00ECC7"
+  ],
+  "jp": "#6633CC,1,2,忘レナイデ…忘レナイデ…忘レ…イ……デ………",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00EE26",
+  "event": 46,
+  "box": "party_comment",
+  "slots": [
+   "niko0043:00EE26",
+   "niko0044:00ED1A",
+   "niko0045:00ED19",
+   "niko0046:00ED19",
+   "niko0047:00ED19",
+   "niko0048:00ED19",
+   "niko0049:00ED19"
+  ],
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00EE2A",
+  "event": 46,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00EE2A",
+   "niko0043:00EE64",
+   "niko0044:00ED1E",
+   "niko0044:00ED58",
+   "niko0045:00ED1D",
+   "niko0045:00ED57",
+   "niko0046:00ED1D",
+   "niko0046:00ED57",
+   "niko0047:00ED1D",
+   "niko0047:00ED57",
+   "niko0048:00ED1D",
+   "niko0048:00ED57",
+   "niko0049:00ED1D",
+   "niko0049:00ED57"
+  ],
+  "jp": "#6633CC,1,2,世界樹に囚われているあなた達に何が出来る！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00EE9E",
+  "event": 46,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00EE9E",
+   "niko0043:00EED2",
+   "niko0043:00EF06",
+   "niko0043:00EF3A",
+   "niko0043:00EF6E",
+   "niko0043:00EFA2",
+   "niko0043:00EFD6",
+   "niko0043:00F00A",
+   "niko0044:00ED92",
+   "niko0044:00EDC6",
+   "niko0044:00EDFA",
+   "niko0044:00EE2E",
+   "niko0044:00EE62",
+   "niko0044:00EE96",
+   "niko0044:00EECA",
+   "niko0044:00EEFE",
+   "niko0045:00ED91",
+   "niko0045:00EDC5",
+   "niko0045:00EDF9",
+   "niko0045:00EE2D",
+   "niko0045:00EE61",
+   "niko0045:00EE95",
+   "niko0045:00EEC9",
+   "niko0045:00EEFD",
+   "niko0046:00ED91",
+   "niko0046:00EDC5",
+   "niko0046:00EDF9",
+   "niko0046:00EE2D",
+   "niko0046:00EE61",
+   "niko0046:00EE95",
+   "niko0046:00EEC9",
+   "niko0046:00EEFD",
+   "niko0047:00ED91",
+   "niko0047:00EDC5",
+   "niko0047:00EDF9",
+   "niko0047:00EE2D",
+   "niko0047:00EE61",
+   "niko0047:00EE95",
+   "niko0047:00EEC9",
+   "niko0047:00EEFD",
+   "niko0048:00ED91",
+   "niko0048:00EDC5",
+   "niko0048:00EDF9",
+   "niko0048:00EE2D",
+   "niko0048:00EE61",
+   "niko0048:00EE95",
+   "niko0048:00EEC9",
+   "niko0048:00EEFD",
+   "niko0049:00ED91",
+   "niko0049:00EDC5",
+   "niko0049:00EDF9",
+   "niko0049:00EE2D",
+   "niko0049:00EE61",
+   "niko0049:00EE95",
+   "niko0049:00EEC9",
+   "niko0049:00EEFD"
+  ],
+  "jp": "#6633CC,1,2,私の心の声も聞こえているのでしょう？",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00F03E",
+  "event": 46,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00F03E",
+   "niko0043:00F074",
+   "niko0043:00F0AA",
+   "niko0043:00F0E0",
+   "niko0043:00F116",
+   "niko0043:00F14C",
+   "niko0043:00F182",
+   "niko0043:00F1B8",
+   "niko0043:00F21E",
+   "niko0044:00EF32",
+   "niko0044:00EF68",
+   "niko0044:00EF9E",
+   "niko0044:00EFD4",
+   "niko0044:00F00A",
+   "niko0044:00F040",
+   "niko0044:00F076",
+   "niko0044:00F0AC",
+   "niko0044:00F112",
+   "niko0045:00EF31",
+   "niko0045:00EF67",
+   "niko0045:00EF9D",
+   "niko0045:00EFD3",
+   "niko0045:00F009",
+   "niko0045:00F03F",
+   "niko0045:00F075",
+   "niko0045:00F0AB",
+   "niko0045:00F111",
+   "niko0046:00EF31",
+   "niko0046:00EF67",
+   "niko0046:00EF9D",
+   "niko0046:00EFD3",
+   "niko0046:00F009",
+   "niko0046:00F03F",
+   "niko0046:00F075",
+   "niko0046:00F0AB",
+   "niko0046:00F111",
+   "niko0047:00EF31",
+   "niko0047:00EF67",
+   "niko0047:00EF9D",
+   "niko0047:00EFD3",
+   "niko0047:00F009",
+   "niko0047:00F03F",
+   "niko0047:00F075",
+   "niko0047:00F0AB",
+   "niko0047:00F111",
+   "niko0048:00EF31",
+   "niko0048:00EF67",
+   "niko0048:00EF9D",
+   "niko0048:00EFD3",
+   "niko0048:00F009",
+   "niko0048:00F03F",
+   "niko0048:00F075",
+   "niko0048:00F0AB",
+   "niko0048:00F111",
+   "niko0049:00EF31",
+   "niko0049:00EF67",
+   "niko0049:00EF9D",
+   "niko0049:00EFD3",
+   "niko0049:00F009",
+   "niko0049:00F03F",
+   "niko0049:00F075",
+   "niko0049:00F0AB",
+   "niko0049:00F111"
+  ],
+  "jp": "#6633CC,1,2,%NT0さん、あなたの心の声が聞こえますよ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00F1EE",
+  "event": 46,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00F1EE",
+   "niko0044:00F0E2",
+   "niko0045:00F0E1",
+   "niko0046:00F0E1",
+   "niko0047:00F0E1",
+   "niko0048:00F0E1",
+   "niko0049:00F0E1"
+  ],
+  "jp": "#6633CC,1,2,世界樹の存在が人を弱くするのです",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00F254",
+  "event": 46,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00F254",
+   "niko0044:00F148",
+   "niko0045:00F147",
+   "niko0046:00F147",
+   "niko0047:00F147",
+   "niko0048:00F147",
+   "niko0049:00F147"
+  ],
+  "jp": "#6633CC,1,2,皆さんの心の声を聞かせてもらいますよ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00F288",
+  "event": 46,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00F288",
+   "niko0043:00F2F2",
+   "niko0044:00F17C",
+   "niko0044:00F1E6",
+   "niko0045:00F17B",
+   "niko0045:00F1E5",
+   "niko0046:00F17B",
+   "niko0046:00F1E5",
+   "niko0047:00F17B",
+   "niko0047:00F1E5",
+   "niko0048:00F17B",
+   "niko0048:00F1E5",
+   "niko0049:00F17B",
+   "niko0049:00F1E5"
+  ],
+  "jp": "#6633CC,1,2,人の心など醜いものです",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00F2AE",
+  "event": 46,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00F2AE",
+   "niko0044:00F1A2",
+   "niko0045:00F1A1",
+   "niko0046:00F1A1",
+   "niko0047:00F1A1",
+   "niko0048:00F1A1",
+   "niko0049:00F1A1"
+  ],
+  "jp": "#6633CC,1,2,私はグラハムとは違います",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00F2D6",
+  "event": 46,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00F2D6",
+   "niko0044:00F1CA",
+   "niko0045:00F1C9",
+   "niko0046:00F1C9",
+   "niko0047:00F1C9",
+   "niko0048:00F1C9",
+   "niko0049:00F1C9"
+  ],
+  "jp": "#6633CC,1,2,退却しないと",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00F318",
+  "event": 46,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00F318",
+   "niko0044:00F20C",
+   "niko0045:00F20B",
+   "niko0046:00F20B",
+   "niko0047:00F20B",
+   "niko0048:00F20B",
+   "niko0049:00F20B"
+  ],
+  "jp": "#6633CC,1,2,…心の声を聞きながら…なぜ…人を信じる…のだ……",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00F36E",
+  "event": 47,
+  "box": "party_comment",
+  "slots": [
+   "niko0043:00F36E",
+   "niko0044:00F262",
+   "niko0045:00F261",
+   "niko0046:00F261",
+   "niko0047:00F261",
+   "niko0048:00F261",
+   "niko0049:00F261"
+  ],
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00F372",
+  "event": 47,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00F372",
+   "niko0043:00F3A4",
+   "niko0044:00F266",
+   "niko0044:00F298",
+   "niko0045:00F265",
+   "niko0045:00F297",
+   "niko0046:00F265",
+   "niko0046:00F297",
+   "niko0047:00F265",
+   "niko0047:00F297",
+   "niko0048:00F265",
+   "niko0048:00F297",
+   "niko0049:00F265",
+   "niko0049:00F297"
+  ],
+  "jp": "#6633CC,1,2,世界樹に囚われ続ける愚か者どもが！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00F3D6",
+  "event": 47,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00F3D6",
+   "niko0043:00F3F8",
+   "niko0043:00F41A",
+   "niko0043:00F43C",
+   "niko0043:00F45E",
+   "niko0043:00F480",
+   "niko0043:00F4A2",
+   "niko0043:00F4C4",
+   "niko0044:00F2CA",
+   "niko0044:00F2EC",
+   "niko0044:00F30E",
+   "niko0044:00F330",
+   "niko0044:00F352",
+   "niko0044:00F374",
+   "niko0044:00F396",
+   "niko0044:00F3B8",
+   "niko0045:00F2C9",
+   "niko0045:00F2EB",
+   "niko0045:00F30D",
+   "niko0045:00F32F",
+   "niko0045:00F351",
+   "niko0045:00F373",
+   "niko0045:00F395",
+   "niko0045:00F3B7",
+   "niko0046:00F2C9",
+   "niko0046:00F2EB",
+   "niko0046:00F30D",
+   "niko0046:00F32F",
+   "niko0046:00F351",
+   "niko0046:00F373",
+   "niko0046:00F395",
+   "niko0046:00F3B7",
+   "niko0047:00F2C9",
+   "niko0047:00F2EB",
+   "niko0047:00F30D",
+   "niko0047:00F32F",
+   "niko0047:00F351",
+   "niko0047:00F373",
+   "niko0047:00F395",
+   "niko0047:00F3B7",
+   "niko0048:00F2C9",
+   "niko0048:00F2EB",
+   "niko0048:00F30D",
+   "niko0048:00F32F",
+   "niko0048:00F351",
+   "niko0048:00F373",
+   "niko0048:00F395",
+   "niko0048:00F3B7",
+   "niko0049:00F2C9",
+   "niko0049:00F2EB",
+   "niko0049:00F30D",
+   "niko0049:00F32F",
+   "niko0049:00F351",
+   "niko0049:00F373",
+   "niko0049:00F395",
+   "niko0049:00F3B7"
+  ],
+  "jp": "#6633CC,1,2,世界樹などいらぬ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00F4E6",
+  "event": 47,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00F4E6",
+   "niko0043:00F528",
+   "niko0043:00F56A",
+   "niko0043:00F5AC",
+   "niko0043:00F5EE",
+   "niko0043:00F630",
+   "niko0043:00F672",
+   "niko0043:00F6B4",
+   "niko0043:00F72E",
+   "niko0044:00F3DA",
+   "niko0044:00F41C",
+   "niko0044:00F45E",
+   "niko0044:00F4A0",
+   "niko0044:00F4E2",
+   "niko0044:00F524",
+   "niko0044:00F566",
+   "niko0044:00F5A8",
+   "niko0044:00F622",
+   "niko0045:00F3D9",
+   "niko0045:00F41B",
+   "niko0045:00F45D",
+   "niko0045:00F49F",
+   "niko0045:00F4E1",
+   "niko0045:00F523",
+   "niko0045:00F565",
+   "niko0045:00F5A7",
+   "niko0045:00F621",
+   "niko0046:00F3D9",
+   "niko0046:00F41B",
+   "niko0046:00F45D",
+   "niko0046:00F49F",
+   "niko0046:00F4E1",
+   "niko0046:00F523",
+   "niko0046:00F565",
+   "niko0046:00F5A7",
+   "niko0046:00F621",
+   "niko0047:00F3D9",
+   "niko0047:00F41B",
+   "niko0047:00F45D",
+   "niko0047:00F49F",
+   "niko0047:00F4E1",
+   "niko0047:00F523",
+   "niko0047:00F565",
+   "niko0047:00F5A7",
+   "niko0047:00F621",
+   "niko0048:00F3D9",
+   "niko0048:00F41B",
+   "niko0048:00F45D",
+   "niko0048:00F49F",
+   "niko0048:00F4E1",
+   "niko0048:00F523",
+   "niko0048:00F565",
+   "niko0048:00F5A7",
+   "niko0048:00F621",
+   "niko0049:00F3D9",
+   "niko0049:00F41B",
+   "niko0049:00F45D",
+   "niko0049:00F49F",
+   "niko0049:00F4E1",
+   "niko0049:00F523",
+   "niko0049:00F565",
+   "niko0049:00F5A7",
+   "niko0049:00F621"
+  ],
+  "jp": "#6633CC,1,2,%NT1よ　心の声を聞きながら、なぜ私の思いが解らぬ？",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00F6F6",
+  "event": 47,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00F6F6",
+   "niko0044:00F5EA",
+   "niko0045:00F5E9",
+   "niko0046:00F5E9",
+   "niko0047:00F5E9",
+   "niko0048:00F5E9",
+   "niko0049:00F5E9"
+  ],
+  "jp": "#6633CC,1,2,他人の心の声など、私は聞きたくなかった！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00F770",
+  "event": 47,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00F770",
+   "niko0044:00F664",
+   "niko0045:00F663",
+   "niko0046:00F663",
+   "niko0047:00F663",
+   "niko0048:00F663",
+   "niko0049:00F663"
+  ],
+  "jp": "#6633CC,1,2,私は人々を世界樹の呪縛から解き放つのだ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00F7A8",
+  "event": 47,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00F7A8",
+   "niko0044:00F69C",
+   "niko0045:00F69B",
+   "niko0046:00F69B",
+   "niko0047:00F69B",
+   "niko0048:00F69B",
+   "niko0049:00F69B"
+  ],
+  "jp": "#6633CC,1,2,我らは強くならなければならぬのだ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00F7DA",
+  "event": 47,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00F7DA",
+   "niko0044:00F6CE",
+   "niko0045:00F6CD",
+   "niko0046:00F6CD",
+   "niko0047:00F6CD",
+   "niko0048:00F6CD",
+   "niko0049:00F6CD"
+  ],
+  "jp": "#6633CC,1,2,我らの運命は世界樹が握っている…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00F80A",
+  "event": 47,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00F80A",
+   "niko0044:00F6FE",
+   "niko0045:00F6FD",
+   "niko0046:00F6FD",
+   "niko0047:00F6FD",
+   "niko0048:00F6FD",
+   "niko0049:00F6FD"
+  ],
+  "jp": "#6633CC,1,2,退却しないと",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00F826",
+  "event": 47,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00F826",
+   "niko0044:00F71A",
+   "niko0045:00F719",
+   "niko0046:00F719",
+   "niko0047:00F719",
+   "niko0048:00F719",
+   "niko0049:00F719"
+  ],
+  "jp": "#6633CC,1,2,我らは世界樹に生かされる存在に過ぎん…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00F85C",
+  "event": 47,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00F85C",
+   "niko0044:00F750",
+   "niko0045:00F74F",
+   "niko0046:00F74F",
+   "niko0047:00F74F",
+   "niko0048:00F74F",
+   "niko0049:00F74F"
+  ],
+  "jp": "#6633CC,1,2,バカ…な……私は…間違って……ない………",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00F8AA",
+  "event": 48,
+  "box": "party_comment",
+  "slots": [
+   "niko0043:00F8AA",
+   "niko0044:00F79E",
+   "niko0045:00F79D",
+   "niko0046:00F79D",
+   "niko0047:00F79D",
+   "niko0048:00F79D",
+   "niko0049:00F79D"
+  ],
+  "jp": "",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00F8AE",
+  "event": 48,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00F8AE",
+   "niko0043:00F8DC",
+   "niko0044:00F7A2",
+   "niko0044:00F7D0",
+   "niko0045:00F7A1",
+   "niko0045:00F7CF",
+   "niko0046:00F7A1",
+   "niko0046:00F7CF",
+   "niko0047:00F7A1",
+   "niko0047:00F7CF",
+   "niko0048:00F7A1",
+   "niko0048:00F7CF",
+   "niko0049:00F7A1",
+   "niko0049:00F7CF"
+  ],
+  "jp": "#6633CC,1,2,我が民の恨み、思い知るがいい！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00F90A",
+  "event": 48,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00F90A",
+   "niko0044:00F7FE",
+   "niko0045:00F7FD",
+   "niko0046:00F7FD",
+   "niko0047:00F7FD",
+   "niko0048:00F7FD",
+   "niko0049:00F7FD"
+  ],
+  "jp": "#6633CC,1,2,毒など、この身に何の意味があろう",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00F93A",
+  "event": 48,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00F93A",
+   "niko0044:00F82E",
+   "niko0045:00F82D",
+   "niko0046:00F82D",
+   "niko0047:00F82D",
+   "niko0048:00F82D",
+   "niko0049:00F82D"
+  ],
+  "jp": "#6633CC,1,2,…安らかな眠りなぞ、この身には訪れぬ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00F96E",
+  "event": 48,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00F96E",
+   "niko0044:00F862",
+   "niko0045:00F861",
+   "niko0046:00F861",
+   "niko0047:00F861",
+   "niko0048:00F861",
+   "niko0049:00F861"
+  ],
+  "jp": "#6633CC,1,2,呪いなど、この身に何の意味があろう",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00F9A0",
+  "event": 48,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00F9A0",
+   "niko0044:00F894",
+   "niko0045:00F893",
+   "niko0046:00F893",
+   "niko0047:00F893",
+   "niko0048:00F893",
+   "niko0049:00F893"
+  ],
+  "jp": "#6633CC,1,2,封呪など、この身に何の意味があろう",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00F9D2",
+  "event": 48,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00F9D2",
+   "niko0044:00F8C6",
+   "niko0045:00F8C5",
+   "niko0046:00F8C5",
+   "niko0047:00F8C5",
+   "niko0048:00F8C5",
+   "niko0049:00F8C5"
+  ],
+  "jp": "#6633CC,1,2,世界樹よ、民よ、渇く、何故だ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00F9FE",
+  "event": 48,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00F9FE",
+   "niko0044:00F8F2",
+   "niko0045:00F8F1",
+   "niko0046:00F8F1",
+   "niko0047:00F8F1",
+   "niko0048:00F8F1",
+   "niko0049:00F8F1"
+  ],
+  "jp": "#6633CC,1,2,痺れなど、この身に何の意味があろう",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00FA30",
+  "event": 48,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00FA30",
+   "niko0044:00F924",
+   "niko0045:00F923",
+   "niko0046:00F923",
+   "niko0047:00F923",
+   "niko0048:00F923",
+   "niko0049:00F923"
+  ],
+  "jp": "#6633CC,1,2,石化だと、馬鹿にするな",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00FA56",
+  "event": 48,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00FA56",
+   "niko0044:00F94A",
+   "niko0045:00F949",
+   "niko0046:00F949",
+   "niko0047:00F949",
+   "niko0048:00F949",
+   "niko0049:00F949"
+  ],
+  "jp": "#6633CC,1,2,暗闇こそ我らに相応しい",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00FA7C",
+  "event": 48,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00FA7C",
+   "niko0044:00F970",
+   "niko0045:00F96F",
+   "niko0046:00F96F",
+   "niko0047:00F96F",
+   "niko0048:00F96F",
+   "niko0049:00F96F"
+  ],
+  "jp": "#6633CC,1,2,身を毒される苦しみを知るがいい",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00FAAA",
+  "event": 48,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00FAAA",
+   "niko0044:00F99E",
+   "niko0045:00F99D",
+   "niko0046:00F99D",
+   "niko0047:00F99D",
+   "niko0048:00F99D",
+   "niko0049:00F99D"
+  ],
+  "jp": "#6633CC,1,2,眠りに落ち、我らの糧となれ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00FAD4",
+  "event": 48,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00FAD4",
+   "niko0044:00F9C8",
+   "niko0045:00F9C7",
+   "niko0046:00F9C7",
+   "niko0047:00F9C7",
+   "niko0048:00F9C7",
+   "niko0049:00F9C7"
+  ],
+  "jp": "#6633CC,1,2,我らの怨念を受けよ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00FAF8",
+  "event": 48,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00FAF8",
+   "niko0044:00F9EC",
+   "niko0045:00F9EB",
+   "niko0046:00F9EB",
+   "niko0047:00F9EB",
+   "niko0048:00F9EB",
+   "niko0049:00F9EB"
+  ],
+  "jp": "#6633CC,1,2,沈黙をもって我らに従え",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00FB1E",
+  "event": 48,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00FB1E",
+   "niko0044:00FA12",
+   "niko0045:00FA11",
+   "niko0046:00FA11",
+   "niko0047:00FA11",
+   "niko0048:00FA11",
+   "niko0049:00FA11"
+  ],
+  "jp": "#6633CC,1,2,正気を失う苦しみを知るがいい",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00FB4A",
+  "event": 48,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00FB4A",
+   "niko0044:00FA3E",
+   "niko0045:00FA3D",
+   "niko0046:00FA3D",
+   "niko0047:00FA3D",
+   "niko0048:00FA3D",
+   "niko0049:00FA3D"
+  ],
+  "jp": "#6633CC,1,2,己が身の自由を奪われる苦しみを知るがいい",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00FB82",
+  "event": 48,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00FB82",
+   "niko0044:00FA76",
+   "niko0045:00FA75",
+   "niko0046:00FA75",
+   "niko0047:00FA75",
+   "niko0048:00FA75",
+   "niko0049:00FA75"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は、%H1固ま%H9って、そこで見ておれ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00FBBE",
+  "event": 48,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00FBBE",
+   "niko0044:00FAB2",
+   "niko0045:00FAB1",
+   "niko0046:00FAB1",
+   "niko0047:00FAB1",
+   "niko0048:00FAB1",
+   "niko0049:00FAB1"
+  ],
+  "jp": "#6633CC,1,2,闇に染まるがいい",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00FBDE",
+  "event": 48,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00FBDE",
+   "niko0044:00FAD2",
+   "niko0045:00FAD1",
+   "niko0046:00FAD1",
+   "niko0047:00FAD1",
+   "niko0048:00FAD1",
+   "niko0049:00FAD1"
+  ],
+  "jp": "#6633CC,1,2,この呪われた身の苦しみがわかるか",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00FC0E",
+  "event": 48,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00FC0E",
+   "niko0044:00FB02",
+   "niko0045:00FB01",
+   "niko0046:00FB01",
+   "niko0047:00FB01",
+   "niko0048:00FB01",
+   "niko0049:00FB01"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9よ、民の悲しみ受けるがよい",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00FC42",
+  "event": 48,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00FC42",
+   "niko0044:00FB36",
+   "niko0045:00FB35",
+   "niko0046:00FB35",
+   "niko0047:00FB35",
+   "niko0048:00FB35",
+   "niko0049:00FB35"
+  ],
+  "jp": "#6633CC,1,2,人間どもに我らが苦しみを思い知らせてくれる",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00FC7C",
+  "event": 48,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00FC7C",
+   "niko0044:00FB70",
+   "niko0045:00FB6F",
+   "niko0046:00FB6F",
+   "niko0047:00FB6F",
+   "niko0048:00FB6F",
+   "niko0049:00FB6F"
+  ],
+  "jp": "#6633CC,1,2,愚かな",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00FC92",
+  "event": 48,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00FC92",
+   "niko0044:00FB86",
+   "niko0045:00FB85",
+   "niko0046:00FB85",
+   "niko0047:00FB85",
+   "niko0048:00FB85",
+   "niko0049:00FB85"
+  ],
+  "jp": "#6633CC,1,2,遊びはここまでだ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00FCB2",
+  "event": 48,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00FCB2",
+   "niko0044:00FBA6",
+   "niko0045:00FBA5",
+   "niko0046:00FBA5",
+   "niko0047:00FBA5",
+   "niko0048:00FBA5",
+   "niko0049:00FBA5"
+  ],
+  "jp": "#6633CC,1,2,退却しないと",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00FCCE",
+  "event": 48,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00FCCE",
+   "niko0044:00FBC2",
+   "niko0045:00FBC1",
+   "niko0046:00FBC1",
+   "niko0047:00FBC1",
+   "niko0048:00FBC1",
+   "niko0049:00FBC1"
+  ],
+  "jp": "#6633CC,1,2,世界樹よ、何故我らがこのような運命に…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00FD04",
+  "event": 48,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00FD04",
+   "niko0044:00FBF8",
+   "niko0045:00FBF7",
+   "niko0046:00FBF7",
+   "niko0047:00FBF7",
+   "niko0048:00FBF7",
+   "niko0049:00FBF7"
+  ],
+  "jp": "#6633CC,1,2,我が民よ～、安らかに共に眠ろうぅぅぅぅ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00FD54",
+  "event": 33,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00FD54",
+   "niko0044:00FC48",
+   "niko0045:00FC47",
+   "niko0046:00FC47",
+   "niko0047:00FC47",
+   "niko0048:00FC47",
+   "niko0049:00FC47"
+  ],
+  "jp": "#6633CC,1,2,けっ、まだリーダーぶってんのかよ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00FD84",
+  "event": 33,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00FD84",
+   "niko0044:00FC78",
+   "niko0045:00FC77",
+   "niko0046:00FC77",
+   "niko0047:00FC77",
+   "niko0048:00FC77",
+   "niko0049:00FC77"
+  ],
+  "jp": "#6633CC,1,2,ふん、おまえなんか信じられるもんか！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00FDB8",
+  "event": 33,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00FDB8",
+   "niko0044:00FCAC",
+   "niko0045:00FCAB",
+   "niko0046:00FCAB",
+   "niko0047:00FCAB",
+   "niko0048:00FCAB",
+   "niko0049:00FCAB"
+  ],
+  "jp": "#6633CC,1,2,毒がまわって…　気持ち悪い…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00FDE4",
+  "event": 33,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00FDE4",
+   "niko0044:00FCD8",
+   "niko0045:00FCD7",
+   "niko0046:00FCD7",
+   "niko0047:00FCD7",
+   "niko0048:00FCD7",
+   "niko0049:00FCD7"
+  ],
+  "jp": "#6633CC,1,2,父さん…　むにゃむにゃ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00FE0A",
+  "event": 33,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00FE0A",
+   "niko0044:00FCFE",
+   "niko0045:00FCFD",
+   "niko0046:00FCFD",
+   "niko0047:00FCFD",
+   "niko0048:00FCFD",
+   "niko0049:00FCFD"
+  ],
+  "jp": "#6633CC,1,2,はあ…　最低の気分だ…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00FE30",
+  "event": 33,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00FE30",
+   "niko0044:00FD24",
+   "niko0045:00FD23",
+   "niko0046:00FD23",
+   "niko0047:00FD23",
+   "niko0048:00FD23",
+   "niko0049:00FD23"
+  ],
+  "jp": "#6633CC,1,2,う、うまく言葉が出て来ない…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00FE5C",
+  "event": 33,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00FE5C",
+   "niko0044:00FD50",
+   "niko0045:00FD4F",
+   "niko0046:00FD4F",
+   "niko0047:00FD4F",
+   "niko0048:00FD4F",
+   "niko0049:00FD4F"
+  ],
+  "jp": "#6633CC,1,2,クケーッ！　み、みんなボクの敵だあ…！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00FE92",
+  "event": 33,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00FE92",
+   "niko0044:00FD86",
+   "niko0045:00FD85",
+   "niko0046:00FD85",
+   "niko0047:00FD85",
+   "niko0048:00FD85",
+   "niko0049:00FD85"
+  ],
+  "jp": "#6633CC,1,2,ダ、ダメだ　どんどん体がしびれて…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00FEC4",
+  "event": 33,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00FEC4",
+   "niko0044:00FDB8",
+   "niko0045:00FDB7",
+   "niko0046:00FDB7",
+   "niko0047:00FDB7",
+   "niko0048:00FDB7",
+   "niko0049:00FDB7"
+  ],
+  "jp": "#6633CC,1,2,か、体が動かない…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00FEE6",
+  "event": 33,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00FEE6",
+   "niko0044:00FDDA",
+   "niko0045:00FDD9",
+   "niko0046:00FDD9",
+   "niko0047:00FDD9",
+   "niko0048:00FDD9",
+   "niko0049:00FDD9"
+  ],
+  "jp": "#6633CC,1,2,クッ…　敵はどこだ…？",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00FF0C",
+  "event": 33,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00FF0C",
+   "niko0044:00FE00",
+   "niko0045:00FDFF",
+   "niko0046:00FDFF",
+   "niko0047:00FDFF",
+   "niko0048:00FDFF",
+   "niko0049:00FDFF"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1毒でも%H9くらえ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00FF3C",
+  "event": 33,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00FF3C",
+   "niko0044:00FE30",
+   "niko0045:00FE2F",
+   "niko0046:00FE2F",
+   "niko0047:00FE2F",
+   "niko0048:00FE2F",
+   "niko0049:00FE2F"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1眠って%H9しまえ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00FF6C",
+  "event": 33,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00FF6C",
+   "niko0044:00FE60",
+   "niko0045:00FE5F",
+   "niko0046:00FE5F",
+   "niko0047:00FE5F",
+   "niko0048:00FE5F",
+   "niko0049:00FE5F"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1呪いを%H9うけろ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00FF9C",
+  "event": 33,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00FF9C",
+   "niko0044:00FE90",
+   "niko0045:00FE8F",
+   "niko0046:00FE8F",
+   "niko0047:00FE8F",
+   "niko0048:00FE8F",
+   "niko0049:00FE8F"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1黙ってろ%H9！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00FFC8",
+  "event": 33,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00FFC8",
+   "niko0044:00FEBC",
+   "niko0045:00FEBB",
+   "niko0046:00FEBB",
+   "niko0047:00FEBB",
+   "niko0048:00FEBB",
+   "niko0049:00FEBB"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1混乱して%H9ろ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:00FFF6",
+  "event": 33,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:00FFF6",
+   "niko0044:00FEEA",
+   "niko0045:00FEE9",
+   "niko0046:00FEE9",
+   "niko0047:00FEE9",
+   "niko0048:00FEE9",
+   "niko0049:00FEE9"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1痺れて%H9ろ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010022",
+  "event": 33,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010022",
+   "niko0044:00FF16",
+   "niko0045:00FF15",
+   "niko0046:00FF15",
+   "niko0047:00FF15",
+   "niko0048:00FF15",
+   "niko0049:00FF15"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1動くな%H9！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:01004C",
+  "event": 33,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:01004C",
+   "niko0044:00FF40",
+   "niko0045:00FF3F",
+   "niko0046:00FF3F",
+   "niko0047:00FF3F",
+   "niko0048:00FF3F",
+   "niko0049:00FF3F"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1暗闇を%H9見てろ！！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:01007E",
+  "event": 33,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:01007E",
+   "niko0044:00FF72",
+   "niko0045:00FF71",
+   "niko0046:00FF71",
+   "niko0047:00FF71",
+   "niko0048:00FF71",
+   "niko0049:00FF71"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9なんか、信じられるか！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0100AE",
+  "event": 33,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0100AE",
+   "niko0044:00FFA2",
+   "niko0045:00FFA1",
+   "niko0046:00FFA1",
+   "niko0047:00FFA1",
+   "niko0048:00FFA1",
+   "niko0049:00FFA1"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9なんか、へでもないぜ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0100DE",
+  "event": 33,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0100DE",
+   "niko0044:00FFD2",
+   "niko0045:00FFD1",
+   "niko0046:00FFD1",
+   "niko0047:00FFD1",
+   "niko0048:00FFD1",
+   "niko0049:00FFD1"
+  ],
+  "jp": "#6633CC,1,2,こうしてやる！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0100FC",
+  "event": 33,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0100FC",
+   "niko0044:00FFF0",
+   "niko0045:00FFEF",
+   "niko0046:00FFEF",
+   "niko0047:00FFEF",
+   "niko0048:00FFEF",
+   "niko0049:00FFEF"
+  ],
+  "jp": "#6633CC,1,2,無駄だね",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010114",
+  "event": 33,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010114",
+   "niko0044:010008",
+   "niko0045:010007",
+   "niko0046:010007",
+   "niko0047:010007",
+   "niko0048:010007",
+   "niko0049:010007"
+  ],
+  "jp": "#6633CC,1,2,ちょっと回復するぜ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010136",
+  "event": 33,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010136",
+   "niko0044:01002A",
+   "niko0045:010029",
+   "niko0046:010029",
+   "niko0047:010029",
+   "niko0048:010029",
+   "niko0049:010029"
+  ],
+  "jp": "#6633CC,1,2,ま、まった！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010152",
+  "event": 33,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010152",
+   "niko0044:010046",
+   "niko0045:010045",
+   "niko0046:010045",
+   "niko0047:010045",
+   "niko0048:010045",
+   "niko0049:010045"
+  ],
+  "jp": "#6633CC,1,2,おまえなんかに、これ以上ついていけるかよ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:01018C",
+  "event": 33,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:01018C",
+   "niko0044:010080",
+   "niko0045:01007F",
+   "niko0046:01007F",
+   "niko0047:01007F",
+   "niko0048:01007F",
+   "niko0049:01007F"
+  ],
+  "jp": "#6633CC,1,2,わかった、大地の鎧はかえす、ごめんよぉ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0101DC",
+  "event": 34,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0101DC",
+   "niko0044:0100D0",
+   "niko0045:0100CF",
+   "niko0046:0100CF",
+   "niko0047:0100CF",
+   "niko0048:0100CF",
+   "niko0049:0100CF"
+  ],
+  "jp": "#6633CC,1,2,もう、あなたは信じられないんです",
+  "en": ""
+ },
+ {
+  "id": "niko0043:01020C",
+  "event": 34,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:01020C",
+   "niko0044:010100",
+   "niko0045:0100FF",
+   "niko0046:0100FF",
+   "niko0047:0100FF",
+   "niko0048:0100FF",
+   "niko0049:0100FF"
+  ],
+  "jp": "#6633CC,1,2,ごめんなさい、あなたにはこれ以上ついて行けない！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:01024C",
+  "event": 34,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:01024C",
+   "niko0044:010140",
+   "niko0045:01013F",
+   "niko0046:01013F",
+   "niko0047:01013F",
+   "niko0048:01013F",
+   "niko0049:01013F"
+  ],
+  "jp": "#6633CC,1,2,く、苦しい…　毒がまわってきました…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010280",
+  "event": 34,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010280",
+   "niko0044:010174",
+   "niko0045:010173",
+   "niko0046:010173",
+   "niko0047:010173",
+   "niko0048:010173",
+   "niko0049:010173"
+  ],
+  "jp": "#6633CC,1,2,ＺＺＺＺＺ…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:01029C",
+  "event": 34,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:01029C",
+   "niko0044:010190",
+   "niko0045:01018F",
+   "niko0046:01018F",
+   "niko0047:01018F",
+   "niko0048:01018F",
+   "niko0049:01018F"
+  ],
+  "jp": "#6633CC,1,2,はあ…　なんだか滅入りますね…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0102CA",
+  "event": 34,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0102CA",
+   "niko0044:0101BE",
+   "niko0045:0101BD",
+   "niko0046:0101BD",
+   "niko0047:0101BD",
+   "niko0048:0101BD",
+   "niko0049:0101BD"
+  ],
+  "jp": "#6633CC,1,2,わわっ！　しゃべれませんよ！？",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0102F8",
+  "event": 34,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0102F8",
+   "niko0044:0101EC",
+   "niko0045:0101EB",
+   "niko0046:0101EB",
+   "niko0047:0101EB",
+   "niko0048:0101EB",
+   "niko0049:0101EB"
+  ],
+  "jp": "#6633CC,1,2,エヘヘヘヘヘヘヘヘ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:01031C",
+  "event": 34,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:01031C",
+   "niko0044:010210",
+   "niko0045:01020F",
+   "niko0046:01020F",
+   "niko0047:01020F",
+   "niko0048:01020F",
+   "niko0049:01020F"
+  ],
+  "jp": "#6633CC,1,2,かっ体が…　しびれて…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010342",
+  "event": 34,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010342",
+   "niko0044:010236",
+   "niko0045:010235",
+   "niko0046:010235",
+   "niko0047:010235",
+   "niko0048:010235",
+   "niko0049:010235"
+  ],
+  "jp": "#6633CC,1,2,か、体が動きません…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010366",
+  "event": 34,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010366",
+   "niko0044:01025A",
+   "niko0045:010259",
+   "niko0046:010259",
+   "niko0047:010259",
+   "niko0048:010259",
+   "niko0049:010259"
+  ],
+  "jp": "#6633CC,1,2,な、何にも見えませんよ…！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010390",
+  "event": 34,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010390",
+   "niko0044:010284",
+   "niko0045:010283",
+   "niko0046:010283",
+   "niko0047:010283",
+   "niko0048:010283",
+   "niko0049:010283"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1毒でも%H9どうぞ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0103C0",
+  "event": 34,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0103C0",
+   "niko0044:0102B4",
+   "niko0045:0102B3",
+   "niko0046:0102B3",
+   "niko0047:0102B3",
+   "niko0048:0102B3",
+   "niko0049:0102B3"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1眠って%H9ください！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0103F2",
+  "event": 34,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0103F2",
+   "niko0044:0102E6",
+   "niko0045:0102E5",
+   "niko0046:0102E5",
+   "niko0047:0102E5",
+   "niko0048:0102E5",
+   "niko0049:0102E5"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1呪いを%H9うけてください！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:01042A",
+  "event": 34,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:01042A",
+   "niko0044:01031E",
+   "niko0045:01031D",
+   "niko0046:01031D",
+   "niko0047:01031D",
+   "niko0048:01031D",
+   "niko0049:01031D"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1黙って%H9ください！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:01045C",
+  "event": 34,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:01045C",
+   "niko0044:010350",
+   "niko0045:01034F",
+   "niko0046:01034F",
+   "niko0047:01034F",
+   "niko0048:01034F",
+   "niko0049:01034F"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1混乱して%H9ください！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010490",
+  "event": 34,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010490",
+   "niko0044:010384",
+   "niko0045:010383",
+   "niko0046:010383",
+   "niko0047:010383",
+   "niko0048:010383",
+   "niko0049:010383"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1痺れて%H9ください！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0104C2",
+  "event": 34,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0104C2",
+   "niko0044:0103B6",
+   "niko0045:0103B5",
+   "niko0046:0103B5",
+   "niko0047:0103B5",
+   "niko0048:0103B5",
+   "niko0049:0103B5"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1動かないで%H9！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0104F0",
+  "event": 34,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0104F0",
+   "niko0044:0103E4",
+   "niko0045:0103E3",
+   "niko0046:0103E3",
+   "niko0047:0103E3",
+   "niko0048:0103E3",
+   "niko0049:0103E3"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1暗闇を%H9見てください！！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010528",
+  "event": 34,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010528",
+   "niko0044:01041C",
+   "niko0045:01041B",
+   "niko0046:01041B",
+   "niko0047:01041B",
+   "niko0048:01041B",
+   "niko0049:01041B"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9なんか、信じられませんよ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:01055A",
+  "event": 34,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:01055A",
+   "niko0044:01044E",
+   "niko0045:01044D",
+   "niko0046:01044D",
+   "niko0047:01044D",
+   "niko0048:01044D",
+   "niko0049:01044D"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9、邪魔しないでください！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:01058C",
+  "event": 34,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:01058C",
+   "niko0044:010480",
+   "niko0045:01047F",
+   "niko0046:01047F",
+   "niko0047:01047F",
+   "niko0048:01047F",
+   "niko0049:01047F"
+  ],
+  "jp": "#6633CC,1,2,この呪いの深さを知るがよい",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0105B6",
+  "event": 34,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0105B6",
+   "niko0044:0104AA",
+   "niko0045:0104A9",
+   "niko0046:0104A9",
+   "niko0047:0104A9",
+   "niko0048:0104A9",
+   "niko0049:0104A9"
+  ],
+  "jp": "#6633CC,1,2,無駄ですよ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0105D0",
+  "event": 34,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0105D0",
+   "niko0044:0104C4",
+   "niko0045:0104C3",
+   "niko0046:0104C3",
+   "niko0047:0104C3",
+   "niko0048:0104C3",
+   "niko0049:0104C3"
+  ],
+  "jp": "#6633CC,1,2,回復しますね",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0105EC",
+  "event": 34,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0105EC",
+   "niko0044:0104E0",
+   "niko0045:0104DF",
+   "niko0046:0104DF",
+   "niko0047:0104DF",
+   "niko0048:0104DF",
+   "niko0049:0104DF"
+  ],
+  "jp": "#6633CC,1,2,ま、まってください！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010610",
+  "event": 34,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010610",
+   "niko0044:010504",
+   "niko0045:010503",
+   "niko0046:010503",
+   "niko0047:010503",
+   "niko0048:010503",
+   "niko0049:010503"
+  ],
+  "jp": "#6633CC,1,2,あなたなんかに、これ以上ついていけるかよ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:01064A",
+  "event": 34,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:01064A",
+   "niko0044:01053E",
+   "niko0045:01053D",
+   "niko0046:01053D",
+   "niko0047:01053D",
+   "niko0048:01053D",
+   "niko0049:01053D"
+  ],
+  "jp": "#6633CC,1,2,わかりました、大地の鎧はかえします、ごめんなさい",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0106A4",
+  "event": 35,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0106A4",
+   "niko0044:010598",
+   "niko0045:010597",
+   "niko0046:010597",
+   "niko0047:010597",
+   "niko0048:010597",
+   "niko0049:010597"
+  ],
+  "jp": "#6633CC,1,2,チッ、リーダー様は、えらいねぇ～",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0106D4",
+  "event": 35,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0106D4",
+   "niko0044:0105C8",
+   "niko0045:0105C7",
+   "niko0046:0105C7",
+   "niko0047:0105C7",
+   "niko0048:0105C7",
+   "niko0049:0105C7"
+  ],
+  "jp": "#6633CC,1,2,いつまでも、リーダーぶってんじゃないぜ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:01070A",
+  "event": 35,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:01070A",
+   "niko0044:0105FE",
+   "niko0045:0105FD",
+   "niko0046:0105FD",
+   "niko0047:0105FD",
+   "niko0048:0105FD",
+   "niko0049:0105FD"
+  ],
+  "jp": "#6633CC,1,2,チッ　毒かよ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010726",
+  "event": 35,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010726",
+   "niko0044:01061A",
+   "niko0045:010619",
+   "niko0046:010619",
+   "niko0047:010619",
+   "niko0048:010619",
+   "niko0049:010619"
+  ],
+  "jp": "#6633CC,1,2,う、う～ん……",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010744",
+  "event": 35,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010744",
+   "niko0044:010638",
+   "niko0045:010637",
+   "niko0046:010637",
+   "niko0047:010637",
+   "niko0048:010637",
+   "niko0049:010637"
+  ],
+  "jp": "#6633CC,1,2,これが呪いってやつか…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:01076A",
+  "event": 35,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:01076A",
+   "niko0044:01065E",
+   "niko0045:01065D",
+   "niko0046:01065D",
+   "niko0047:01065D",
+   "niko0048:01065D",
+   "niko0049:01065D"
+  ],
+  "jp": "#6633CC,1,2,魔法を封じられたのか？",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010790",
+  "event": 35,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010790",
+   "niko0044:010684",
+   "niko0045:010683",
+   "niko0046:010683",
+   "niko0047:010683",
+   "niko0048:010683",
+   "niko0049:010683"
+  ],
+  "jp": "#6633CC,1,2,ハーッハッハッ！　女は！？　女はどこだ！！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0107CA",
+  "event": 35,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0107CA",
+   "niko0044:0106BE",
+   "niko0045:0106BD",
+   "niko0046:0106BD",
+   "niko0047:0106BD",
+   "niko0048:0106BD",
+   "niko0049:0106BD"
+  ],
+  "jp": "#6633CC,1,2,くっそ～、　しびれてきた",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0107F2",
+  "event": 35,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0107F2",
+   "niko0044:0106E6",
+   "niko0045:0106E5",
+   "niko0046:0106E5",
+   "niko0047:0106E5",
+   "niko0048:0106E5",
+   "niko0049:0106E5"
+  ],
+  "jp": "#6633CC,1,2,う、動けねえ…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010810",
+  "event": 35,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010810",
+   "niko0044:010704",
+   "niko0045:010703",
+   "niko0046:010703",
+   "niko0047:010703",
+   "niko0048:010703",
+   "niko0049:010703"
+  ],
+  "jp": "#6633CC,1,2,クッ　覚えとけよぉ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010832",
+  "event": 35,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010832",
+   "niko0044:010726",
+   "niko0045:010725",
+   "niko0046:010725",
+   "niko0047:010725",
+   "niko0048:010725",
+   "niko0049:010725"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1毒でも%H9くらえ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010862",
+  "event": 35,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010862",
+   "niko0044:010756",
+   "niko0045:010755",
+   "niko0046:010755",
+   "niko0047:010755",
+   "niko0048:010755",
+   "niko0049:010755"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1眠って%H9しまえ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010892",
+  "event": 35,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010892",
+   "niko0044:010786",
+   "niko0045:010785",
+   "niko0046:010785",
+   "niko0047:010785",
+   "niko0048:010785",
+   "niko0049:010785"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1呪いを%H9うけろ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0108C2",
+  "event": 35,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0108C2",
+   "niko0044:0107B6",
+   "niko0045:0107B5",
+   "niko0046:0107B5",
+   "niko0047:0107B5",
+   "niko0048:0107B5",
+   "niko0049:0107B5"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1黙ってろ%H9！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0108EE",
+  "event": 35,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0108EE",
+   "niko0044:0107E2",
+   "niko0045:0107E1",
+   "niko0046:0107E1",
+   "niko0047:0107E1",
+   "niko0048:0107E1",
+   "niko0049:0107E1"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1混乱して%H9ろ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:01091C",
+  "event": 35,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:01091C",
+   "niko0044:010810",
+   "niko0045:01080F",
+   "niko0046:01080F",
+   "niko0047:01080F",
+   "niko0048:01080F",
+   "niko0049:01080F"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1痺れて%H9ろ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010948",
+  "event": 35,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010948",
+   "niko0044:01083C",
+   "niko0045:01083B",
+   "niko0046:01083B",
+   "niko0047:01083B",
+   "niko0048:01083B",
+   "niko0049:01083B"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1動くな%H9！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010972",
+  "event": 35,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010972",
+   "niko0044:010866",
+   "niko0045:010865",
+   "niko0046:010865",
+   "niko0047:010865",
+   "niko0048:010865",
+   "niko0049:010865"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1暗闇を%H9見てろ！！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0109A4",
+  "event": 35,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0109A4",
+   "niko0044:010898",
+   "niko0045:010897",
+   "niko0046:010897",
+   "niko0047:010897",
+   "niko0048:010897",
+   "niko0049:010897"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9なんか、信じられるか？",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0109D4",
+  "event": 35,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0109D4",
+   "niko0044:0108C8",
+   "niko0045:0108C7",
+   "niko0046:0108C7",
+   "niko0047:0108C7",
+   "niko0048:0108C7",
+   "niko0049:0108C7"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は、偉いねぇ～、はいはい",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010A06",
+  "event": 35,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010A06",
+   "niko0044:0108FA",
+   "niko0045:0108F9",
+   "niko0046:0108F9",
+   "niko0047:0108F9",
+   "niko0048:0108F9",
+   "niko0049:0108F9"
+  ],
+  "jp": "#6633CC,1,2,この呪いの深さを知るがよい",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010A30",
+  "event": 35,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010A30",
+   "niko0044:010924",
+   "niko0045:010923",
+   "niko0046:010923",
+   "niko0047:010923",
+   "niko0048:010923",
+   "niko0049:010923"
+  ],
+  "jp": "#6633CC,1,2,無駄だね",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010A48",
+  "event": 35,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010A48",
+   "niko0044:01093C",
+   "niko0045:01093B",
+   "niko0046:01093B",
+   "niko0047:01093B",
+   "niko0048:01093B",
+   "niko0049:01093B"
+  ],
+  "jp": "#6633CC,1,2,ちょっと回復するぜ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010A6A",
+  "event": 35,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010A6A",
+   "niko0044:01095E",
+   "niko0045:01095D",
+   "niko0046:01095D",
+   "niko0047:01095D",
+   "niko0048:01095D",
+   "niko0049:01095D"
+  ],
+  "jp": "#6633CC,1,2,ま、まった！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010A86",
+  "event": 35,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010A86",
+   "niko0044:01097A",
+   "niko0045:010979",
+   "niko0046:010979",
+   "niko0047:010979",
+   "niko0048:010979",
+   "niko0049:010979"
+  ],
+  "jp": "#6633CC,1,2,おまえなんかに、これ以上ついていけるかよ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010AC0",
+  "event": 35,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010AC0",
+   "niko0044:0109B4",
+   "niko0045:0109B3",
+   "niko0046:0109B3",
+   "niko0047:0109B3",
+   "niko0048:0109B3",
+   "niko0049:0109B3"
+  ],
+  "jp": "#6633CC,1,2,大地の鎧はかえす！　マ…マジで勘弁してくれよ…！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010B1A",
+  "event": 36,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010B1A",
+   "niko0044:010A0E",
+   "niko0045:010A0D",
+   "niko0046:010A0D",
+   "niko0047:010A0D",
+   "niko0048:010A0D",
+   "niko0049:010A0D"
+  ],
+  "jp": "#6633CC,1,2,やれやれ、あなたより金を取っただけなんですけどね",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010B5A",
+  "event": 36,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010B5A",
+   "niko0044:010A4E",
+   "niko0045:010A4D",
+   "niko0046:010A4D",
+   "niko0047:010A4D",
+   "niko0048:010A4D",
+   "niko0049:010A4D"
+  ],
+  "jp": "#6633CC,1,2,身銭が切れないと、世の中、渡っていけませんよ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010B98",
+  "event": 36,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010B98",
+   "niko0044:010A8C",
+   "niko0045:010A8B",
+   "niko0046:010A8B",
+   "niko0047:010A8B",
+   "niko0048:010A8B",
+   "niko0049:010A8B"
+  ],
+  "jp": "#6633CC,1,2,毒は苦手です",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010BB4",
+  "event": 36,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010BB4",
+   "niko0044:010AA8",
+   "niko0045:010AA7",
+   "niko0046:010AA7",
+   "niko0047:010AA7",
+   "niko0048:010AA7",
+   "niko0049:010AA7"
+  ],
+  "jp": "#6633CC,1,2,ふぁ～ね、眠い",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010BD2",
+  "event": 36,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010BD2",
+   "niko0044:010AC6",
+   "niko0045:010AC5",
+   "niko0046:010AC5",
+   "niko0047:010AC5",
+   "niko0048:010AC5",
+   "niko0049:010AC5"
+  ],
+  "jp": "#6633CC,1,2,呪いは苦手なんですけどね",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010BFA",
+  "event": 36,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010BFA",
+   "niko0044:010AEE",
+   "niko0045:010AED",
+   "niko0046:010AED",
+   "niko0047:010AED",
+   "niko0048:010AED",
+   "niko0049:010AED"
+  ],
+  "jp": "#6633CC,1,2,呪文封じってわけですね",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010C20",
+  "event": 36,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010C20",
+   "niko0044:010B14",
+   "niko0045:010B13",
+   "niko0046:010B13",
+   "niko0047:010B13",
+   "niko0048:010B13",
+   "niko0049:010B13"
+  ],
+  "jp": "#6633CC,1,2,あれ、お勘定まちがえてましたっけ？",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010C52",
+  "event": 36,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010C52",
+   "niko0044:010B46",
+   "niko0045:010B45",
+   "niko0046:010B45",
+   "niko0047:010B45",
+   "niko0048:010B45",
+   "niko0049:010B45"
+  ],
+  "jp": "#6633CC,1,2,あれれ、あれれ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010C70",
+  "event": 36,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010C70",
+   "niko0044:010B64",
+   "niko0045:010B63",
+   "niko0046:010B63",
+   "niko0047:010B63",
+   "niko0048:010B63",
+   "niko0049:010B63"
+  ],
+  "jp": "#6633CC,1,2,うぐっ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010C86",
+  "event": 36,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010C86",
+   "niko0044:010B7A",
+   "niko0045:010B79",
+   "niko0046:010B79",
+   "niko0047:010B79",
+   "niko0048:010B79",
+   "niko0049:010B79"
+  ],
+  "jp": "#6633CC,1,2,あれ、目が見えない！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010CAA",
+  "event": 36,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010CAA",
+   "niko0044:010B9E",
+   "niko0045:010B9D",
+   "niko0046:010B9D",
+   "niko0047:010B9D",
+   "niko0048:010B9D",
+   "niko0049:010B9D"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9には%H1毒でも%H9どうですか？",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010CE0",
+  "event": 36,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010CE0",
+   "niko0044:010BD4",
+   "niko0045:010BD3",
+   "niko0046:010BD3",
+   "niko0047:010BD3",
+   "niko0048:010BD3",
+   "niko0049:010BD3"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9には%H1いい枕が%H9ありますよ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010D18",
+  "event": 36,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010D18",
+   "niko0044:010C0C",
+   "niko0045:010C0B",
+   "niko0046:010C0B",
+   "niko0047:010C0B",
+   "niko0048:010C0B",
+   "niko0049:010C0B"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9には%H1この呪いを%H9サービスしますね！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010D58",
+  "event": 36,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010D58",
+   "niko0044:010C4C",
+   "niko0045:010C4B",
+   "niko0046:010C4B",
+   "niko0047:010C4B",
+   "niko0048:010C4B",
+   "niko0049:010C4B"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9には%H1黙ってもらいましょうか%H9！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010D94",
+  "event": 36,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010D94",
+   "niko0044:010C88",
+   "niko0045:010C87",
+   "niko0046:010C87",
+   "niko0047:010C87",
+   "niko0048:010C87",
+   "niko0049:010C87"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9には%H1混乱して%H9もらいます",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010DCA",
+  "event": 36,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010DCA",
+   "niko0044:010CBE",
+   "niko0045:010CBD",
+   "niko0046:010CBD",
+   "niko0047:010CBD",
+   "niko0048:010CBD",
+   "niko0049:010CBD"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9には%H1痺れ薬は%H9いかがでしょう",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010E04",
+  "event": 36,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010E04",
+   "niko0044:010CF8",
+   "niko0045:010CF7",
+   "niko0046:010CF7",
+   "niko0047:010CF7",
+   "niko0048:010CF7",
+   "niko0049:010CF7"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9には%H1石化を%H9サービスしますね！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010E40",
+  "event": 36,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010E40",
+   "niko0044:010D34",
+   "niko0045:010D33",
+   "niko0046:010D33",
+   "niko0047:010D33",
+   "niko0048:010D33",
+   "niko0049:010D33"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9には%H1暗闇を%H9プレゼント！！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010E78",
+  "event": 36,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010E78",
+   "niko0044:010D6C",
+   "niko0045:010D6B",
+   "niko0046:010D6B",
+   "niko0047:010D6B",
+   "niko0048:010D6B",
+   "niko0049:010D6B"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9さん、そろそろ諦めませんか？",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010EAE",
+  "event": 36,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010EAE",
+   "niko0044:010DA2",
+   "niko0045:010DA1",
+   "niko0046:010DA1",
+   "niko0047:010DA1",
+   "niko0048:010DA1",
+   "niko0049:010DA1"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9さん、コレもサービスしておきます",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010EE8",
+  "event": 36,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010EE8",
+   "niko0044:010DDC",
+   "niko0045:010DDB",
+   "niko0046:010DDB",
+   "niko0047:010DDB",
+   "niko0048:010DDB",
+   "niko0049:010DDB"
+  ],
+  "jp": "#6633CC,1,2,この呪いの深さを知るがよい",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010F12",
+  "event": 36,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010F12",
+   "niko0044:010E06",
+   "niko0045:010E05",
+   "niko0046:010E05",
+   "niko0047:010E05",
+   "niko0048:010E05",
+   "niko0049:010E05"
+  ],
+  "jp": "#6633CC,1,2,はぁ～、無駄な事してるなぁ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010F3C",
+  "event": 36,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010F3C",
+   "niko0044:010E30",
+   "niko0045:010E2F",
+   "niko0046:010E2F",
+   "niko0047:010E2F",
+   "niko0048:010E2F",
+   "niko0049:010E2F"
+  ],
+  "jp": "#6633CC,1,2,ちょっと気合いれますか",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010F62",
+  "event": 36,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010F62",
+   "niko0044:010E56",
+   "niko0045:010E55",
+   "niko0046:010E55",
+   "niko0047:010E55",
+   "niko0048:010E55",
+   "niko0049:010E55"
+  ],
+  "jp": "#6633CC,1,2,はい、降参降参",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010F80",
+  "event": 36,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010F80",
+   "niko0044:010E74",
+   "niko0045:010E73",
+   "niko0046:010E73",
+   "niko0047:010E73",
+   "niko0048:010E73",
+   "niko0049:010E73"
+  ],
+  "jp": "#6633CC,1,2,世の中、渡っていくには、お金の使い方をもう少し知った方がいいですよ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:010FD2",
+  "event": 36,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:010FD2",
+   "niko0044:010EC6",
+   "niko0045:010EC5",
+   "niko0046:010EC5",
+   "niko0047:010EC5",
+   "niko0048:010EC5",
+   "niko0049:010EC5"
+  ],
+  "jp": "#6633CC,1,2,待った、降参、降参、ストップ、ストップ、これ以上は",
+  "en": ""
+ },
+ {
+  "id": "niko0043:01102E",
+  "event": 37,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:01102E",
+   "niko0044:010F22",
+   "niko0045:010F21",
+   "niko0046:010F21",
+   "niko0047:010F21",
+   "niko0048:010F21",
+   "niko0049:010F21"
+  ],
+  "jp": "#6633CC,1,2,やれやれ、あなたより金を取っただけなんですけどね",
+  "en": ""
+ },
+ {
+  "id": "niko0043:01106E",
+  "event": 37,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:01106E",
+   "niko0044:010F62",
+   "niko0045:010F61",
+   "niko0046:010F61",
+   "niko0047:010F61",
+   "niko0048:010F61",
+   "niko0049:010F61"
+  ],
+  "jp": "#6633CC,1,2,身銭が切れないと、世の中、渡っていけませんよ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0110AC",
+  "event": 37,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0110AC",
+   "niko0044:010FA0",
+   "niko0045:010F9F",
+   "niko0046:010F9F",
+   "niko0047:010F9F",
+   "niko0048:010F9F",
+   "niko0049:010F9F"
+  ],
+  "jp": "#6633CC,1,2,毒は苦手です",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0110C8",
+  "event": 37,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0110C8",
+   "niko0044:010FBC",
+   "niko0045:010FBB",
+   "niko0046:010FBB",
+   "niko0047:010FBB",
+   "niko0048:010FBB",
+   "niko0049:010FBB"
+  ],
+  "jp": "#6633CC,1,2,ふぁ～ね、眠い",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0110E6",
+  "event": 37,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0110E6",
+   "niko0044:010FDA",
+   "niko0045:010FD9",
+   "niko0046:010FD9",
+   "niko0047:010FD9",
+   "niko0048:010FD9",
+   "niko0049:010FD9"
+  ],
+  "jp": "#6633CC,1,2,呪いは苦手なんですけどね",
+  "en": ""
+ },
+ {
+  "id": "niko0043:01110E",
+  "event": 37,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:01110E",
+   "niko0044:011002",
+   "niko0045:011001",
+   "niko0046:011001",
+   "niko0047:011001",
+   "niko0048:011001",
+   "niko0049:011001"
+  ],
+  "jp": "#6633CC,1,2,呪文封じってわけですね",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011134",
+  "event": 37,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011134",
+   "niko0044:011028",
+   "niko0045:011027",
+   "niko0046:011027",
+   "niko0047:011027",
+   "niko0048:011027",
+   "niko0049:011027"
+  ],
+  "jp": "#6633CC,1,2,あれ、お勘定まちがえてましたっけ？",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011166",
+  "event": 37,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011166",
+   "niko0044:01105A",
+   "niko0045:011059",
+   "niko0046:011059",
+   "niko0047:011059",
+   "niko0048:011059",
+   "niko0049:011059"
+  ],
+  "jp": "#6633CC,1,2,あれれ、あれれ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011184",
+  "event": 37,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011184",
+   "niko0044:011078",
+   "niko0045:011077",
+   "niko0046:011077",
+   "niko0047:011077",
+   "niko0048:011077",
+   "niko0049:011077"
+  ],
+  "jp": "#6633CC,1,2,うぐっ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:01119A",
+  "event": 37,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:01119A",
+   "niko0044:01108E",
+   "niko0045:01108D",
+   "niko0046:01108D",
+   "niko0047:01108D",
+   "niko0048:01108D",
+   "niko0049:01108D"
+  ],
+  "jp": "#6633CC,1,2,あれ、目が見えない！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0111BE",
+  "event": 37,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0111BE",
+   "niko0044:0110B2",
+   "niko0045:0110B1",
+   "niko0046:0110B1",
+   "niko0047:0110B1",
+   "niko0048:0110B1",
+   "niko0049:0110B1"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9には%H1毒でも%H9どうですか？",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0111F4",
+  "event": 37,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0111F4",
+   "niko0044:0110E8",
+   "niko0045:0110E7",
+   "niko0046:0110E7",
+   "niko0047:0110E7",
+   "niko0048:0110E7",
+   "niko0049:0110E7"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9には%H1いい枕が%H9ありますよ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:01122C",
+  "event": 37,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:01122C",
+   "niko0044:011120",
+   "niko0045:01111F",
+   "niko0046:01111F",
+   "niko0047:01111F",
+   "niko0048:01111F",
+   "niko0049:01111F"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9には%H1この呪いを%H9サービスしますね！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:01126C",
+  "event": 37,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:01126C",
+   "niko0044:011160",
+   "niko0045:01115F",
+   "niko0046:01115F",
+   "niko0047:01115F",
+   "niko0048:01115F",
+   "niko0049:01115F"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9には%H1黙ってもらいましょうか%H9！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0112A8",
+  "event": 37,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0112A8",
+   "niko0044:01119C",
+   "niko0045:01119B",
+   "niko0046:01119B",
+   "niko0047:01119B",
+   "niko0048:01119B",
+   "niko0049:01119B"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9には%H1混乱して%H9もらいます",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0112DE",
+  "event": 37,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0112DE",
+   "niko0044:0111D2",
+   "niko0045:0111D1",
+   "niko0046:0111D1",
+   "niko0047:0111D1",
+   "niko0048:0111D1",
+   "niko0049:0111D1"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9には%H1痺れ薬は%H9いかがでしょう",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011318",
+  "event": 37,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011318",
+   "niko0044:01120C",
+   "niko0045:01120B",
+   "niko0046:01120B",
+   "niko0047:01120B",
+   "niko0048:01120B",
+   "niko0049:01120B"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9には%H1石化を%H9サービスしますね！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011354",
+  "event": 37,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011354",
+   "niko0044:011248",
+   "niko0045:011247",
+   "niko0046:011247",
+   "niko0047:011247",
+   "niko0048:011247",
+   "niko0049:011247"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9には%H1暗闇を%H9プレゼント！！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:01138C",
+  "event": 37,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:01138C",
+   "niko0044:011280",
+   "niko0045:01127F",
+   "niko0046:01127F",
+   "niko0047:01127F",
+   "niko0048:01127F",
+   "niko0049:01127F"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9さん、そろそろ諦めませんか？",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0113C2",
+  "event": 37,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0113C2",
+   "niko0044:0112B6",
+   "niko0045:0112B5",
+   "niko0046:0112B5",
+   "niko0047:0112B5",
+   "niko0048:0112B5",
+   "niko0049:0112B5"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9さん、コレもサービスしておきます",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0113FC",
+  "event": 37,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0113FC",
+   "niko0044:0112F0",
+   "niko0045:0112EF",
+   "niko0046:0112EF",
+   "niko0047:0112EF",
+   "niko0048:0112EF",
+   "niko0049:0112EF"
+  ],
+  "jp": "#6633CC,1,2,この呪いの深さを知るがよい",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011426",
+  "event": 37,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011426",
+   "niko0044:01131A",
+   "niko0045:011319",
+   "niko0046:011319",
+   "niko0047:011319",
+   "niko0048:011319",
+   "niko0049:011319"
+  ],
+  "jp": "#6633CC,1,2,はぁ～、無駄な事してるなぁ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011450",
+  "event": 37,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011450",
+   "niko0044:011344",
+   "niko0045:011343",
+   "niko0046:011343",
+   "niko0047:011343",
+   "niko0048:011343",
+   "niko0049:011343"
+  ],
+  "jp": "#6633CC,1,2,ちょっと気合いれますか",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011476",
+  "event": 37,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011476",
+   "niko0044:01136A",
+   "niko0045:011369",
+   "niko0046:011369",
+   "niko0047:011369",
+   "niko0048:011369",
+   "niko0049:011369"
+  ],
+  "jp": "#6633CC,1,2,はい、降参降参",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011494",
+  "event": 37,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011494",
+   "niko0044:011388",
+   "niko0045:011387",
+   "niko0046:011387",
+   "niko0047:011387",
+   "niko0048:011387",
+   "niko0049:011387"
+  ],
+  "jp": "#6633CC,1,2,世の中、渡っていくには、お金の使い方をもう少し知った方がいいですよ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0114E6",
+  "event": 37,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0114E6",
+   "niko0044:0113DA",
+   "niko0045:0113D9",
+   "niko0046:0113D9",
+   "niko0047:0113D9",
+   "niko0048:0113D9",
+   "niko0049:0113D9"
+  ],
+  "jp": "#6633CC,1,2,待った、降参、降参、ストップ、ストップ、これ以上は",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011542",
+  "event": 38,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011542",
+   "niko0044:011436",
+   "niko0045:011435",
+   "niko0046:011435",
+   "niko0047:011435",
+   "niko0048:011435",
+   "niko0049:011435"
+  ],
+  "jp": "#6633CC,1,2,もう、あんたなんか、信じられないわ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011576",
+  "event": 38,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011576",
+   "niko0044:01146A",
+   "niko0045:011469",
+   "niko0046:011469",
+   "niko0047:011469",
+   "niko0048:011469",
+   "niko0049:011469"
+  ],
+  "jp": "#6633CC,1,2,しつこい人って、嫌われるのよ、わかってる？",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0115B0",
+  "event": 38,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0115B0",
+   "niko0044:0114A4",
+   "niko0045:0114A3",
+   "niko0046:0114A3",
+   "niko0047:0114A3",
+   "niko0048:0114A3",
+   "niko0049:0114A3"
+  ],
+  "jp": "#6633CC,1,2,あ～　毒でクラクラする",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0115D6",
+  "event": 38,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0115D6",
+   "niko0044:0114CA",
+   "niko0045:0114C9",
+   "niko0046:0114C9",
+   "niko0047:0114C9",
+   "niko0048:0114C9",
+   "niko0049:0114C9"
+  ],
+  "jp": "#6633CC,1,2,ＺＺＺＺＺＺＺＺＺＺＺＺＺ…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011602",
+  "event": 38,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011602",
+   "niko0044:0114F6",
+   "niko0045:0114F5",
+   "niko0046:0114F5",
+   "niko0047:0114F5",
+   "niko0048:0114F5",
+   "niko0049:0114F5"
+  ],
+  "jp": "#6633CC,1,2,呪いだなんて最悪ね…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011626",
+  "event": 38,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011626",
+   "niko0044:01151A",
+   "niko0045:011519",
+   "niko0046:011519",
+   "niko0047:011519",
+   "niko0048:011519",
+   "niko0049:011519"
+  ],
+  "jp": "#6633CC,1,2,魔法が使えなくったって！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:01164E",
+  "event": 38,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:01164E",
+   "niko0044:011542",
+   "niko0045:011541",
+   "niko0046:011541",
+   "niko0047:011541",
+   "niko0048:011541",
+   "niko0049:011541"
+  ],
+  "jp": "#6633CC,1,2,アッハッハッハッ！　みんな敵よ～！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011680",
+  "event": 38,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011680",
+   "niko0044:011574",
+   "niko0045:011573",
+   "niko0046:011573",
+   "niko0047:011573",
+   "niko0048:011573",
+   "niko0049:011573"
+  ],
+  "jp": "#6633CC,1,2,し、しびれが…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:01169E",
+  "event": 38,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:01169E",
+   "niko0044:011592",
+   "niko0045:011591",
+   "niko0046:011591",
+   "niko0047:011591",
+   "niko0048:011591",
+   "niko0049:011591"
+  ],
+  "jp": "#6633CC,1,2,い、石のままじゃ、動けない…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0116CA",
+  "event": 38,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0116CA",
+   "niko0044:0115BE",
+   "niko0045:0115BD",
+   "niko0046:0115BD",
+   "niko0047:0115BD",
+   "niko0048:0115BD",
+   "niko0049:0115BD"
+  ],
+  "jp": "#6633CC,1,2,どこ？　どこなの？",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0116EC",
+  "event": 38,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0116EC",
+   "niko0044:0115E0",
+   "niko0045:0115DF",
+   "niko0046:0115DF",
+   "niko0047:0115DF",
+   "niko0048:0115DF",
+   "niko0049:0115DF"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1毒でも%H9どうぞ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:01171C",
+  "event": 38,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:01171C",
+   "niko0044:011610",
+   "niko0045:01160F",
+   "niko0046:01160F",
+   "niko0047:01160F",
+   "niko0048:01160F",
+   "niko0049:01160F"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1眠って%H9なさい！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:01174C",
+  "event": 38,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:01174C",
+   "niko0044:011640",
+   "niko0045:01163F",
+   "niko0046:01163F",
+   "niko0047:01163F",
+   "niko0048:01163F",
+   "niko0049:01163F"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1呪いを%H9どうぞ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:01177C",
+  "event": 38,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:01177C",
+   "niko0044:011670",
+   "niko0045:01166F",
+   "niko0046:01166F",
+   "niko0047:01166F",
+   "niko0048:01166F",
+   "niko0049:01166F"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1黙ってね%H9！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0117A8",
+  "event": 38,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0117A8",
+   "niko0044:01169C",
+   "niko0045:01169B",
+   "niko0046:01169B",
+   "niko0047:01169B",
+   "niko0048:01169B",
+   "niko0049:01169B"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1混乱して%H9ね！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0117D6",
+  "event": 38,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0117D6",
+   "niko0044:0116CA",
+   "niko0045:0116C9",
+   "niko0046:0116C9",
+   "niko0047:0116C9",
+   "niko0048:0116C9",
+   "niko0049:0116C9"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1痺れて%H9ね！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011802",
+  "event": 38,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011802",
+   "niko0044:0116F6",
+   "niko0045:0116F5",
+   "niko0046:0116F5",
+   "niko0047:0116F5",
+   "niko0048:0116F5",
+   "niko0049:0116F5"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1動かないで%H9！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011830",
+  "event": 38,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011830",
+   "niko0044:011724",
+   "niko0045:011723",
+   "niko0046:011723",
+   "niko0047:011723",
+   "niko0048:011723",
+   "niko0049:011723"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1暗闇を%H9見てて！！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011862",
+  "event": 38,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011862",
+   "niko0044:011756",
+   "niko0045:011755",
+   "niko0046:011755",
+   "niko0047:011755",
+   "niko0048:011755",
+   "niko0049:011755"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9なんか、信じられないわ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011894",
+  "event": 38,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011894",
+   "niko0044:011788",
+   "niko0045:011787",
+   "niko0046:011787",
+   "niko0047:011787",
+   "niko0048:011787",
+   "niko0049:011787"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9しつこくしないで！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0118C0",
+  "event": 38,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0118C0",
+   "niko0044:0117B4",
+   "niko0045:0117B3",
+   "niko0046:0117B3",
+   "niko0047:0117B3",
+   "niko0048:0117B3",
+   "niko0049:0117B3"
+  ],
+  "jp": "#6633CC,1,2,この呪いの深さを知るがよい",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0118EA",
+  "event": 38,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0118EA",
+   "niko0044:0117DE",
+   "niko0045:0117DD",
+   "niko0046:0117DD",
+   "niko0047:0117DD",
+   "niko0048:0117DD",
+   "niko0049:0117DD"
+  ],
+  "jp": "#6633CC,1,2,無駄よ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011900",
+  "event": 38,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011900",
+   "niko0044:0117F4",
+   "niko0045:0117F3",
+   "niko0046:0117F3",
+   "niko0047:0117F3",
+   "niko0048:0117F3",
+   "niko0049:0117F3"
+  ],
+  "jp": "#6633CC,1,2,ちょっと回復するわよ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011924",
+  "event": 38,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011924",
+   "niko0044:011818",
+   "niko0045:011817",
+   "niko0046:011817",
+   "niko0047:011817",
+   "niko0048:011817",
+   "niko0049:011817"
+  ],
+  "jp": "#6633CC,1,2,ま、まって！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011940",
+  "event": 38,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011940",
+   "niko0044:011834",
+   "niko0045:011833",
+   "niko0046:011833",
+   "niko0047:011833",
+   "niko0048:011833",
+   "niko0049:011833"
+  ],
+  "jp": "#6633CC,1,2,あんたなんか、べ～っだ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011968",
+  "event": 38,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011968",
+   "niko0044:01185C",
+   "niko0045:01185B",
+   "niko0046:01185B",
+   "niko0047:01185B",
+   "niko0048:01185B",
+   "niko0049:01185B"
+  ],
+  "jp": "#6633CC,1,2,わかった、大地の鎧はかえすわよ、ごめんなさい",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0119BE",
+  "event": 39,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0119BE",
+   "niko0044:0118B2",
+   "niko0045:0118B1",
+   "niko0046:0118B1",
+   "niko0047:0118B1",
+   "niko0048:0118B1",
+   "niko0049:0118B1"
+  ],
+  "jp": "#6633CC,1,2,まだ命令する気？　もう、ヤダヤダ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0119EE",
+  "event": 39,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0119EE",
+   "niko0044:0118E2",
+   "niko0045:0118E1",
+   "niko0046:0118E1",
+   "niko0047:0118E1",
+   "niko0048:0118E1",
+   "niko0049:0118E1"
+  ],
+  "jp": "#6633CC,1,2,実力もないのにリーダーぶって、はぁ～偉いわね～",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011A2C",
+  "event": 39,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011A2C",
+   "niko0044:011920",
+   "niko0045:01191F",
+   "niko0046:01191F",
+   "niko0047:01191F",
+   "niko0048:01191F",
+   "niko0049:01191F"
+  ],
+  "jp": "#6633CC,1,2,毒ですって！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011A48",
+  "event": 39,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011A48",
+   "niko0044:01193C",
+   "niko0045:01193B",
+   "niko0046:01193B",
+   "niko0047:01193B",
+   "niko0048:01193B",
+   "niko0049:01193B"
+  ],
+  "jp": "#6633CC,1,2,いやっ！、眠い、お兄ちゃん…助けて",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011A7A",
+  "event": 39,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011A7A",
+   "niko0044:01196E",
+   "niko0045:01196D",
+   "niko0046:01196D",
+   "niko0047:01196D",
+   "niko0048:01196D",
+   "niko0049:01196D"
+  ],
+  "jp": "#6633CC,1,2,いやっ！、気持ち悪い、お父さん…助けて",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011AB0",
+  "event": 39,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011AB0",
+   "niko0044:0119A4",
+   "niko0045:0119A3",
+   "niko0046:0119A3",
+   "niko0047:0119A3",
+   "niko0048:0119A3",
+   "niko0049:0119A3"
+  ],
+  "jp": "#6633CC,1,2,いやっ！　お母さん、助けて！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011ADC",
+  "event": 39,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011ADC",
+   "niko0044:0119D0",
+   "niko0045:0119CF",
+   "niko0046:0119CF",
+   "niko0047:0119CF",
+   "niko0048:0119CF",
+   "niko0049:0119CF"
+  ],
+  "jp": "#6633CC,1,2,うそ、そんな、仇を、仇を",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011B04",
+  "event": 39,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011B04",
+   "niko0043:011B2E",
+   "niko0044:0119F8",
+   "niko0044:011A22",
+   "niko0045:0119F7",
+   "niko0045:011A21",
+   "niko0046:0119F7",
+   "niko0046:011A21",
+   "niko0047:0119F7",
+   "niko0047:011A21",
+   "niko0048:0119F7",
+   "niko0048:011A21",
+   "niko0049:0119F7",
+   "niko0049:011A21"
+  ],
+  "jp": "#6633CC,1,2,いやっ！　身体が動かない…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011B58",
+  "event": 39,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011B58",
+   "niko0044:011A4C",
+   "niko0045:011A4B",
+   "niko0046:011A4B",
+   "niko0047:011A4B",
+   "niko0048:011A4B",
+   "niko0049:011A4B"
+  ],
+  "jp": "#6633CC,1,2,いやっ！　見えない…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011B7C",
+  "event": 39,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011B7C",
+   "niko0044:011A70",
+   "niko0045:011A6F",
+   "niko0046:011A6F",
+   "niko0047:011A6F",
+   "niko0048:011A6F",
+   "niko0049:011A6F"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9なんか、毒でもくらえ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011BAC",
+  "event": 39,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011BAC",
+   "niko0044:011AA0",
+   "niko0045:011A9F",
+   "niko0046:011A9F",
+   "niko0047:011A9F",
+   "niko0048:011A9F",
+   "niko0049:011A9F"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9なんか、眠れ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011BD4",
+  "event": 39,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011BD4",
+   "niko0044:011AC8",
+   "niko0045:011AC7",
+   "niko0046:011AC7",
+   "niko0047:011AC7",
+   "niko0048:011AC7",
+   "niko0049:011AC7"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9なんか、呪われろ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011C00",
+  "event": 39,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011C00",
+   "niko0044:011AF4",
+   "niko0045:011AF3",
+   "niko0046:011AF3",
+   "niko0047:011AF3",
+   "niko0048:011AF3",
+   "niko0049:011AF3"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9なんか、黙れ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011C28",
+  "event": 39,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011C28",
+   "niko0044:011B1C",
+   "niko0045:011B1B",
+   "niko0046:011B1B",
+   "niko0047:011B1B",
+   "niko0048:011B1B",
+   "niko0049:011B1B"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9なんか、狂っちゃえ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011C56",
+  "event": 39,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011C56",
+   "niko0044:011B4A",
+   "niko0045:011B49",
+   "niko0046:011B49",
+   "niko0047:011B49",
+   "niko0048:011B49",
+   "niko0049:011B49"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9なんか、痺れろ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011C80",
+  "event": 39,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011C80",
+   "niko0044:011B74",
+   "niko0045:011B73",
+   "niko0046:011B73",
+   "niko0047:011B73",
+   "niko0048:011B73",
+   "niko0049:011B73"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9なんか、石になれ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011CAC",
+  "event": 39,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011CAC",
+   "niko0044:011BA0",
+   "niko0045:011B9F",
+   "niko0046:011B9F",
+   "niko0047:011B9F",
+   "niko0048:011B9F",
+   "niko0049:011B9F"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9なんか、闇に包まれれろ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011CDE",
+  "event": 39,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011CDE",
+   "niko0044:011BD2",
+   "niko0045:011BD1",
+   "niko0046:011BD1",
+   "niko0047:011BD1",
+   "niko0048:011BD1",
+   "niko0049:011BD1"
+  ],
+  "jp": "#6633CC,1,2,自分の実力のなさを　思い知れ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011D0C",
+  "event": 39,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011D0C",
+   "niko0044:011C00",
+   "niko0045:011BFF",
+   "niko0046:011BFF",
+   "niko0047:011BFF",
+   "niko0048:011BFF",
+   "niko0049:011BFF"
+  ],
+  "jp": "#6633CC,1,2,あんたなんか信じられるものですか！！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011D40",
+  "event": 39,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011D40",
+   "niko0044:011C34",
+   "niko0045:011C33",
+   "niko0046:011C33",
+   "niko0047:011C33",
+   "niko0048:011C33",
+   "niko0049:011C33"
+  ],
+  "jp": "#6633CC,1,2,この呪いの深さを知るがよい",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011D6A",
+  "event": 39,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011D6A",
+   "niko0044:011C5E",
+   "niko0045:011C5D",
+   "niko0046:011C5D",
+   "niko0047:011C5D",
+   "niko0048:011C5D",
+   "niko0049:011C5D"
+  ],
+  "jp": "#6633CC,1,2,お父さん、お母さん、お願い守って！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011D9C",
+  "event": 39,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011D9C",
+   "niko0044:011C90",
+   "niko0045:011C8F",
+   "niko0046:011C8F",
+   "niko0047:011C8F",
+   "niko0048:011C8F",
+   "niko0049:011C8F"
+  ],
+  "jp": "#6633CC,1,2,こんな事で負けないわ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011DC2",
+  "event": 39,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011DC2",
+   "niko0044:011CB6",
+   "niko0045:011CB5",
+   "niko0046:011CB5",
+   "niko0047:011CB5",
+   "niko0048:011CB5",
+   "niko0049:011CB5"
+  ],
+  "jp": "#6633CC,1,2,いやだ、逃げたくない！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011DE8",
+  "event": 39,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011DE8",
+   "niko0044:011CDC",
+   "niko0045:011CDB",
+   "niko0046:011CDB",
+   "niko0047:011CDB",
+   "niko0048:011CDB",
+   "niko0049:011CDB"
+  ],
+  "jp": "#6633CC,1,2,お父さんとお母さんの仇！お父さんとお母さんの仇！お父さんとお母さんの仇！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011E40",
+  "event": 39,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011E40",
+   "niko0044:011D34",
+   "niko0045:011D33",
+   "niko0046:011D33",
+   "niko0047:011D33",
+   "niko0048:011D33",
+   "niko0049:011D33"
+  ],
+  "jp": "#6633CC,1,2,いやぁぁぁん、ごめんなさい！　こんなもの返すわ！、",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011E9C",
+  "event": 40,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011E9C",
+   "niko0044:011D90",
+   "niko0045:011D8F",
+   "niko0046:011D8F",
+   "niko0047:011D8F",
+   "niko0048:011D8F",
+   "niko0049:011D8F"
+  ],
+  "jp": "#6633CC,1,2,すまないが、信頼できない相手に命は預けられん！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011EDA",
+  "event": 40,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011EDA",
+   "niko0044:011DCE",
+   "niko0045:011DCD",
+   "niko0046:011DCD",
+   "niko0047:011DCD",
+   "niko0048:011DCD",
+   "niko0049:011DCD"
+  ],
+  "jp": "#6633CC,1,2,実力のないものほど、吼えるものだな",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011F0C",
+  "event": 40,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011F0C",
+   "niko0044:011E00",
+   "niko0045:011DFF",
+   "niko0046:011DFF",
+   "niko0047:011DFF",
+   "niko0048:011DFF",
+   "niko0049:011DFF"
+  ],
+  "jp": "#6633CC,1,2,この程度の毒など！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011F2E",
+  "event": 40,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011F2E",
+   "niko0044:011E22",
+   "niko0045:011E21",
+   "niko0046:011E21",
+   "niko0047:011E21",
+   "niko0048:011E21",
+   "niko0049:011E21"
+  ],
+  "jp": "#6633CC,1,2,ＺＺＺＺＺＺＺＺＺＺＺＺＺ…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011F5A",
+  "event": 40,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011F5A",
+   "niko0044:011E4E",
+   "niko0045:011E4D",
+   "niko0046:011E4D",
+   "niko0047:011E4D",
+   "niko0048:011E4D",
+   "niko0049:011E4D"
+  ],
+  "jp": "#6633CC,1,2,呪いだなんて最悪ね…",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011F7E",
+  "event": 40,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011F7E",
+   "niko0044:011E72",
+   "niko0045:011E71",
+   "niko0046:011E71",
+   "niko0047:011E71",
+   "niko0048:011E71",
+   "niko0049:011E71"
+  ],
+  "jp": "#6633CC,1,2,魔法などなくとも！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011FA0",
+  "event": 40,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011FA0",
+   "niko0044:011E94",
+   "niko0045:011E93",
+   "niko0046:011E93",
+   "niko0047:011E93",
+   "niko0048:011E93",
+   "niko0049:011E93"
+  ],
+  "jp": "#6633CC,1,2,私はなぜ戦っている…？",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011FC6",
+  "event": 40,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011FC6",
+   "niko0044:011EBA",
+   "niko0045:011EB9",
+   "niko0046:011EB9",
+   "niko0047:011EB9",
+   "niko0048:011EB9",
+   "niko0049:011EB9"
+  ],
+  "jp": "#6633CC,1,2,体は痺れているが、負けぬ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:011FF0",
+  "event": 40,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:011FF0",
+   "niko0044:011EE4",
+   "niko0045:011EE3",
+   "niko0046:011EE3",
+   "niko0047:011EE3",
+   "niko0048:011EE3",
+   "niko0049:011EE3"
+  ],
+  "jp": "#6633CC,1,2,負けぬ！負けぬ！負けぬ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:012018",
+  "event": 40,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:012018",
+   "niko0044:011F0C",
+   "niko0045:011F0B",
+   "niko0046:011F0B",
+   "niko0047:011F0B",
+   "niko0048:011F0B",
+   "niko0049:011F0B"
+  ],
+  "jp": "#6633CC,1,2,どこ？　どこだ？",
+  "en": ""
+ },
+ {
+  "id": "niko0043:012038",
+  "event": 40,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:012038",
+   "niko0044:011F2C",
+   "niko0045:011F2B",
+   "niko0046:011F2B",
+   "niko0047:011F2B",
+   "niko0048:011F2B",
+   "niko0049:011F2B"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1毒でも%H9くらえ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:012068",
+  "event": 40,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:012068",
+   "niko0044:011F5C",
+   "niko0045:011F5B",
+   "niko0046:011F5B",
+   "niko0047:011F5B",
+   "niko0048:011F5B",
+   "niko0049:011F5B"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1眠って%H9しまえ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:012098",
+  "event": 40,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:012098",
+   "niko0044:011F8C",
+   "niko0045:011F8B",
+   "niko0046:011F8B",
+   "niko0047:011F8B",
+   "niko0048:011F8B",
+   "niko0049:011F8B"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1呪いを%H9うけろ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0120C8",
+  "event": 40,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0120C8",
+   "niko0044:011FBC",
+   "niko0045:011FBB",
+   "niko0046:011FBB",
+   "niko0047:011FBB",
+   "niko0048:011FBB",
+   "niko0049:011FBB"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1黙ってろ%H9！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0120F4",
+  "event": 40,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0120F4",
+   "niko0044:011FE8",
+   "niko0045:011FE7",
+   "niko0046:011FE7",
+   "niko0047:011FE7",
+   "niko0048:011FE7",
+   "niko0049:011FE7"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1混乱して%H9ろ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:012122",
+  "event": 40,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:012122",
+   "niko0044:012016",
+   "niko0045:012015",
+   "niko0046:012015",
+   "niko0047:012015",
+   "niko0048:012015",
+   "niko0049:012015"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1痺れて%H9ろ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:01214E",
+  "event": 40,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:01214E",
+   "niko0044:012042",
+   "niko0045:012041",
+   "niko0046:012041",
+   "niko0047:012041",
+   "niko0048:012041",
+   "niko0049:012041"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1動くな%H9！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:012178",
+  "event": 40,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:012178",
+   "niko0044:01206C",
+   "niko0045:01206B",
+   "niko0046:01206B",
+   "niko0047:01206B",
+   "niko0048:01206B",
+   "niko0049:01206B"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9は%H1暗闇を%H9見てろ！！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0121AA",
+  "event": 40,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0121AA",
+   "niko0044:01209E",
+   "niko0045:01209D",
+   "niko0046:01209D",
+   "niko0047:01209D",
+   "niko0048:01209D",
+   "niko0049:01209D"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9私の流儀を貫かせてもらう！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0121DE",
+  "event": 40,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0121DE",
+   "niko0044:0120D2",
+   "niko0045:0120D1",
+   "niko0046:0120D1",
+   "niko0047:0120D1",
+   "niko0048:0120D1",
+   "niko0049:0120D1"
+  ],
+  "jp": "#6633CC,1,2,%H2%NT1%H9悪く思うな！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:01222E",
+  "event": 40,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:01222E",
+   "niko0044:012122",
+   "niko0045:012121",
+   "niko0046:012121",
+   "niko0047:012121",
+   "niko0048:012121",
+   "niko0049:012121"
+  ],
+  "jp": "#6633CC,1,2,無駄だ",
+  "en": ""
+ },
+ {
+  "id": "niko0043:012244",
+  "event": 40,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:012244",
+   "niko0044:012138",
+   "niko0045:012137",
+   "niko0046:012137",
+   "niko0047:012137",
+   "niko0048:012137",
+   "niko0049:012137"
+  ],
+  "jp": "#6633CC,1,2,ふん、負けはしない",
+  "en": ""
+ },
+ {
+  "id": "niko0043:012266",
+  "event": 40,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:012266",
+   "niko0044:01215A",
+   "niko0045:012159",
+   "niko0046:012159",
+   "niko0047:012159",
+   "niko0048:012159",
+   "niko0049:012159"
+  ],
+  "jp": "#6633CC,1,2,ま、まってくれ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:012286",
+  "event": 40,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:012286",
+   "niko0044:01217A",
+   "niko0045:012179",
+   "niko0046:012179",
+   "niko0047:012179",
+   "niko0048:012179",
+   "niko0049:012179"
+  ],
+  "jp": "#6633CC,1,2,私は私に従うだけだ！",
+  "en": ""
+ },
+ {
+  "id": "niko0043:0122AA",
+  "event": 40,
+  "box": "battle_comment",
+  "slots": [
+   "niko0043:0122AA",
+   "niko0044:01219E",
+   "niko0045:01219D",
+   "niko0046:01219D",
+   "niko0047:01219D",
+   "niko0048:01219D",
+   "niko0049:01219D"
+  ],
+  "jp": "#6633CC,1,2,わかった、大地の鎧はかえす！　すまなかった",
+  "en": ""
+ }
+]

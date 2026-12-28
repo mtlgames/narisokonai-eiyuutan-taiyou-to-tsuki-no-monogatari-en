@@ -1,0 +1,92 @@
+[
+ {
+  "id": "niko0033:00029A",
+  "event": 9,
+  "box": "party_comment",
+  "slots": [
+   "niko0033:00029A"
+  ],
+  "jp": "邪魔するヤツは切る！",
+  "en": ""
+ },
+ {
+  "id": "niko0033:000C82",
+  "event": 9,
+  "box": "party_comment",
+  "slots": [
+   "niko0033:000C82"
+  ],
+  "jp": "早く月の神殿に行こう！",
+  "en": ""
+ },
+ {
+  "id": "niko0033:000F12",
+  "event": 5,
+  "box": "party_comment",
+  "slots": [
+   "niko0033:000F12"
+  ],
+  "jp": "月の神殿に行きたいのに…！",
+  "en": ""
+ },
+ {
+  "id": "niko0033:00190A",
+  "event": 5,
+  "box": "party_comment",
+  "slots": [
+   "niko0033:00190A"
+  ],
+  "jp": "月の神殿に向かいましょう",
+  "en": ""
+ },
+ {
+  "id": "niko0033:003045",
+  "event": 10,
+  "box": "party_comment",
+  "slots": [
+   "niko0033:003045"
+  ],
+  "jp": "早く世界樹の実を持って行きましょう",
+  "en": ""
+ },
+ {
+  "id": "niko0033:0032A7",
+  "event": 1,
+  "box": "party_comment",
+  "slots": [
+   "niko0033:0032A7"
+  ],
+  "jp": "こちらの世界樹が目当てか？",
+  "en": ""
+ },
+ {
+  "id": "niko0033:003E6F",
+  "event": 8,
+  "box": "party_comment",
+  "slots": [
+   "niko0033:003E6F"
+  ],
+  "jp": "世界樹の実を護るわよ！",
+  "en": ""
+ },
+ {
+  "id": "niko0033:00543A",
+  "event": 6,
+  "box": "party_comment",
+  "slots": [
+   "niko0033:00543A"
+  ],
+  "jp": "月の神殿てどんな所だろう？",
+  "en": ""
+ },
+ {
+  "id": "niko0033:005DFB",
+  "event": 3,
+  "box": "party_comment",
+  "slots": [
+   "niko0033:005DFB"
+  ],
+  "jp": "☆⌒Σ(≧д≦)ゝ イタタッ！",
+  "en": ""
+ }
+]
