@@ -164,3 +164,16 @@ export, including the English present, separately from those stress strings.
 
 The ISO may grow (`iso9660.patch` moves a file that no longer fits). In the EBOOT, strings are patched inside their
 slots or repointed to a new area added to the segment; all pointers are absolute (no relocation records).
+
+## Speakers and message units (phase 6)
+
+`tools/voices.py` walks each original script as one stream (blocks 0x8149/0x814A balance only over the whole file) and writes
+`tbl/voices.tsv` (row id, speaker). Opcodes it follows: 0x8125 portrait [id, kind]: kind 1 = NPC table (`id + 0x100`), else a hero;
+0x80F8 hero portrait; 0x80F2 case / 0x80F3 else on the current leader; 0x80A1/0x80A7 calls; 0x8081 name plate. A label stays until
+the next portrait or plate, so lines after a plate can still be wrong: docs/story/*.md lists the known ones.
+
+`tools/units.py` joins the rows of one box into a message (24,016 units for 41,225 rows); batches, checks and reviews work on
+units. Prefix codes (`%S.. *1 %r #6633CC,1,2, %L..`) and the end code (`\E \K`) are stripped and put back. English is wrapped to
+3 rows of 46; rows beyond the original's count sit in the last row's `en` after a newline, and `tools/scr.py` turns
+each into an FEFE row. Tested in game (warp, 2026-12-29): one row grown to three, a row with only `\E`, a blank row, a colour span
+over two rows (closed and reopened, since the colour resets per row), %PN names, and the symbols listed in `batches.SYMBOLS`.

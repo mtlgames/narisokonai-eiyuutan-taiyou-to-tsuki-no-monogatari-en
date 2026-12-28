@@ -24,7 +24,7 @@
    "niko0034:0002D8"
   ],
   "jp": "邪魔するなら、どいてもらうぜ！",
-  "en": ""
+  "en": "If you're in our way, we'll make you move!"
  },
  {
   "id": "niko0034:000C59",
@@ -38,7 +38,7 @@
    "niko0034:000CA1"
   ],
   "jp": "通してもらうぜ",
-  "en": ""
+  "en": "We're coming through!"
  },
  {
   "id": "niko0034:000CCD",
@@ -83,7 +83,7 @@
    "niko0036:000E2D"
   ],
   "jp": "神官様の様子が変です！",
-  "en": ""
+  "en": "Something's wrong with the priest!"
  },
  {
   "id": "niko0034:001809",
@@ -102,7 +102,7 @@
    "niko0036:00183F"
   ],
   "jp": "神官様、何があったんでしょうか…？",
-  "en": ""
+  "en": "Lord Priest, whatever happened to you...?"
  },
  {
   "id": "niko0034:0018E1",
@@ -129,7 +129,7 @@
    "niko0034:001A35"
   ],
   "jp": "あの仮面は何だ？",
-  "en": ""
+  "en": "What's with that mask?"
  },
  {
   "id": "niko0034:002256",
@@ -143,7 +143,7 @@
    "niko0034:0022E6"
   ],
   "jp": "火の神官、様子がおかしかったな…",
-  "en": ""
+  "en": "That fire priest was acting strange..."
  },
  {
   "id": "niko0034:002324",
@@ -170,7 +170,7 @@
    "niko0034:002588"
   ],
   "jp": "あなたに世界樹の実は渡せません！",
-  "en": ""
+  "en": "I cannot let you have the World Tree fruit, my good sir!"
  },
  {
   "id": "niko0034:002F12",
@@ -184,7 +184,7 @@
    "niko0034:002FA2"
   ],
   "jp": "では、道を譲っていただきましょう",
-  "en": ""
+  "en": "Now then, we'll have you make way for us, if you please."
  },
  {
   "id": "niko0034:002FE0",
@@ -216,7 +216,7 @@
    "niko0034:003B04"
   ],
   "jp": "あの仮面が神官の力を…？",
-  "en": ""
+  "en": "So that mask gave the priest his power...?"
  },
  {
   "id": "niko0034:003B3A",
@@ -243,7 +243,7 @@
    "niko0034:003C8E"
   ],
   "jp": "不気味な仮面ね…",
-  "en": ""
+  "en": "That's one creepy mask..."
  },
  {
   "id": "niko0034:004598",
@@ -262,7 +262,7 @@
    "niko0036:0046F2"
   ],
   "jp": "あの不気味な仮面、何だったの…？",
-  "en": ""
+  "en": "What was with that creepy mask...?"
  },
  {
   "id": "niko0034:004666",
@@ -289,7 +289,7 @@
    "niko0034:004820"
   ],
   "jp": "火の神官の様子が変よ！",
-  "en": ""
+  "en": "Something's wrong with the priest of fire!"
  },
  {
   "id": "niko0034:005180",
@@ -303,7 +303,7 @@
    "niko0034:005218"
   ],
   "jp": "火の神官、どうしちゃったんだろう？",
-  "en": ""
+  "en": "What got into the priest of fire?"
  },
  {
   "id": "niko0034:005258",
@@ -348,7 +348,7 @@
    "niko0036:0054C3"
   ],
   "jp": "Σ(ﾟДﾟ) 神官サマ！？",
-  "en": ""
+  "en": "(O_O) lord priest!?"
  },
  {
   "id": "niko0034:005D5A",
@@ -367,7 +367,7 @@
    "niko0036:005EC0"
   ],
   "jp": "ε=(￣｡￣;) 神官サマ、ドウシタンダロ",
-  "en": ""
+  "en": "(-o-;) what happened to lord priest..."
  },
  {
   "id": "niko0034:005E3C",
@@ -394,7 +394,7 @@
    "niko0034:00603A"
   ],
   "jp": "火の神官ともあろうものが！",
-  "en": ""
+  "en": "And you call yourself the priest of fire!"
  },
  {
   "id": "niko0034:00686E",
@@ -408,6 +408,6 @@
    "niko0034:0068F6"
   ],
   "jp": "老体とは思えない強さだったが…",
-  "en": ""
+  "en": "Such strength... One would never have thought him an old man."
  }
 ]

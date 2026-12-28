@@ -7,7 +7,7 @@
    "niko0042:00029A"
   ],
   "jp": "フォリアの邪魔をするな！",
-  "en": ""
+  "en": "Don't you get in Folia's way!"
  },
  {
   "id": "niko0042:000C84",
@@ -17,7 +17,7 @@
    "niko0042:000C84"
   ],
   "jp": "やった…！　やったぜ！！",
-  "en": ""
+  "en": "We did it...! We really did it!!"
  },
  {
   "id": "niko0042:000CE2",
@@ -44,7 +44,7 @@
    "niko0042:000F24"
   ],
   "jp": "あなただけには負けられません！",
-  "en": ""
+  "en": "You're the one person I can't lose to!"
  },
  {
   "id": "niko0042:0018A6",
@@ -58,7 +58,7 @@
    "niko0042:00196E"
   ],
   "jp": "お父さん、お母さん…　護ってくれたんですか…？",
-  "en": ""
+  "en": "Mom, Dad... Were you protecting me...?"
  },
  {
   "id": "niko0042:0019BA",
@@ -85,7 +85,7 @@
    "niko0042:001C40"
   ],
   "jp": "フォリアには指一本触れさせないぜ！",
-  "en": ""
+  "en": "You won't lay a finger on Folia!"
  },
  {
   "id": "niko0042:00246F",
@@ -99,7 +99,7 @@
    "niko0042:0024B7"
   ],
   "jp": "フォリアは！？",
-  "en": ""
+  "en": "Where's Folia!?"
  },
  {
   "id": "niko0042:0024E3",
@@ -126,7 +126,7 @@
    "niko0042:00278B"
   ],
   "jp": "世界はあなたの所有物ではありません！",
-  "en": ""
+  "en": "The world is not your property, sir!"
  },
  {
   "id": "niko0042:0030FB",
@@ -140,7 +140,7 @@
    "niko0042:003163"
   ],
   "jp": "後はフォリア様ですな…",
-  "en": ""
+  "en": "The rest is up to Folia-sama..."
  },
  {
   "id": "niko0042:003197",
@@ -167,7 +167,7 @@
    "niko0042:003395"
   ],
   "jp": "諦めの悪い男だ、見苦しいぞ",
-  "en": ""
+  "en": "You don't know when to give up. How unsightly."
  },
  {
   "id": "niko0042:003C6B",
@@ -181,7 +181,7 @@
    "niko0042:003CD3"
   ],
   "jp": "純粋すぎた者の末路か…",
-  "en": ""
+  "en": "So this is how one who was too pure meets his end..."
  },
  {
   "id": "niko0042:003D07",
@@ -208,7 +208,7 @@
    "niko0042:003EE3"
   ],
   "jp": "何回来たって返り討ちよ！",
-  "en": ""
+  "en": "Come back as often as you like, we'll beat you every time!"
  },
  {
   "id": "niko0042:0047ED",
@@ -222,7 +222,7 @@
    "niko0042:00482D"
   ],
   "jp": "さようなら…",
-  "en": ""
+  "en": "Goodbye..."
  },
  {
   "id": "niko0042:004857",
@@ -249,7 +249,7 @@
    "niko0042:004A11"
   ],
   "jp": "ホントしつこいヤツね！",
-  "en": ""
+  "en": "Honestly, you just don't quit!"
  },
  {
   "id": "niko0042:005369",
@@ -263,7 +263,7 @@
    "niko0042:005411"
   ],
   "jp": "お父さん、お母さん…　護ってくれたの？",
-  "en": ""
+  "en": "Mom, Dad... Did you protect me?"
  },
  {
   "id": "niko0042:005455",
@@ -290,7 +290,7 @@
    "niko0042:005642"
   ],
   "jp": "(｀Д´) 邪魔シナイデ！！",
-  "en": ""
+  "en": "(>_<) don't get in the way!!"
  },
  {
   "id": "niko0042:005FA3",
@@ -304,7 +304,7 @@
    "niko0042:00600B"
   ],
   "jp": "p(´⌒｀｡q) 神官サマ…",
-  "en": ""
+  "en": "(q_q) lord priest..."
  },
  {
   "id": "niko0042:00603F",
@@ -331,7 +331,7 @@
    "niko0042:0061F9"
   ],
   "jp": "フォリア様を死守する！",
-  "en": ""
+  "en": "I shall defend Folia-sama to the death!"
  },
  {
   "id": "niko0042:006A29",
@@ -345,7 +345,7 @@
    "niko0042:006AA9"
   ],
   "jp": "あなたが思う程、人は弱くない",
-  "en": ""
+  "en": "People are not as weak as you believe."
  },
  {
   "id": "niko0042:006AE3",
@@ -372,7 +372,7 @@
    "niko0042:006D69"
   ],
   "jp": "神官サマのバカバカバカバカバカァ！",
-  "en": ""
+  "en": "Lord Priest, you dummy, dummy, dummy, dummy, dummyyy!"
  },
  {
   "id": "niko0042:007695",
@@ -386,7 +386,7 @@
    "niko0042:00770D"
   ],
   "jp": "神官サマ、ごめんなさぁい…",
-  "en": ""
+  "en": "Lord Priest, I'm sorryyy..."
  },
  {
   "id": "niko0042:00F5ED",
@@ -404,6 +404,6 @@
    "niko0042:00F835"
   ],
   "jp": "#6633CC,1,2,%NT0よ　心の声を聞きながら、なぜ私の思いが解らぬ？",
-  "en": ""
+  "en": "#6633CC,1,2,%NT0, you hear the voice of the heart. Why can't you see mine?"
  }
 ]

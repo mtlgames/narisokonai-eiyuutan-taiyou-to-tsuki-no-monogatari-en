@@ -12,3 +12,6 @@
 - references/pipeline.md: a byte-exact round trip left two relocation bugs invisible. Check for nested absolute links after ID bytes in data tables and relative branches inside scripts, even when the main event index is correct.
 - scripts/emu.py: a nonblank logo passed --smoke here. Check the selected menu item in the final frame too.
 - references/platform-psp.md: changing the OSK input mask alone missed a second language setting. Check MIPS delay slots and both the initial text and result buffers when extending the name limit.
+- references/translation.md: one script row per printed line made translators work on sentence fragments; joining rows into message units (`tools/units.py`) with automatic wrapping before splitting batches cut entries by 40% and lets English reflow. Worth doing in the adapter of any game that stores one row per line.
+- references/translation.md: speaker labels from portrait opcodes need every byte: here the second operand of 0x8125 picks hero or NPC table, and ignoring it labelled 1,139 receptionist lines as a hero. Let story readers report wrong labels before the first batch.
+- assets/batches.py: a short glossary term inside a longer one (世界樹 in 世界樹の祠) gives false complaints: match longest first and mask. Tables the glossary was made from must be exempt.

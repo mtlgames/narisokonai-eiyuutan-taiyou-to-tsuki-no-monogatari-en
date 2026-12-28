@@ -24,7 +24,7 @@
    "niko0016:0001EA"
   ],
   "jp": "フォリアを返せ！",
-  "en": ""
+  "en": "Give Folia back!"
  },
  {
   "id": "niko0016:000B57",
@@ -38,7 +38,7 @@
    "niko0016:000BCF"
   ],
   "jp": "フォリアは返してもらうぜ！",
-  "en": ""
+  "en": "We're taking Folia back!"
  },
  {
   "id": "niko0016:000C07",
@@ -65,7 +65,7 @@
    "niko0016:000E05"
   ],
   "jp": "戦いたくはないですけど…！",
-  "en": ""
+  "en": "I don't want to fight you, but...!"
  },
  {
   "id": "niko0016:001783",
@@ -79,7 +79,7 @@
    "niko0016:001813"
   ],
   "jp": "ちょっと、やりすぎたでしょうか…",
-  "en": ""
+  "en": "Um, did we go a little too far...?"
  },
  {
   "id": "niko0016:001851",
@@ -106,7 +106,7 @@
    "niko0016:001A0B"
   ],
   "jp": "フォリア、待ってろよ！",
-  "en": ""
+  "en": "Hang on, Folia! I'm coming!"
  },
  {
   "id": "niko0016:00222A",
@@ -120,7 +120,7 @@
    "niko0016:0022AA"
   ],
   "jp": "フォリアは返してもらうからな",
-  "en": ""
+  "en": "I'll be taking Folia back now."
  },
  {
   "id": "niko0016:003A80",
@@ -147,7 +147,7 @@
    "niko0016:003CE4"
   ],
   "jp": "こいつ、腕に自信があるみたいね…",
-  "en": ""
+  "en": "This guy seems pretty sure of himself..."
  },
  {
   "id": "niko0016:0045F8",
@@ -161,7 +161,7 @@
    "niko0016:004670"
   ],
   "jp": "お金を払わなくてすんだわね",
-  "en": ""
+  "en": "At least we got out of paying!"
  },
  {
   "id": "niko0016:0046A8",
@@ -188,7 +188,7 @@
    "niko0016:004884"
   ],
   "jp": "お金お金ってセコイのよ！",
-  "en": ""
+  "en": "Money, money, money! You're such a cheapskate!"
  },
  {
   "id": "niko0016:0051D8",
@@ -202,7 +202,7 @@
    "niko0016:005268"
   ],
   "jp": "欲張りなアンタが悪いんだからね！",
-  "en": ""
+  "en": "It's your own fault for being so greedy!"
  },
  {
   "id": "niko0016:005EEE",
@@ -229,7 +229,7 @@
    "niko0016:0060EC"
   ],
   "jp": "フォリア様は返してもらう！",
-  "en": ""
+  "en": "You shall return Folia-sama to us!"
  },
  {
   "id": "niko0016:006910",
@@ -243,6 +243,6 @@
    "niko0016:0069A8"
   ],
   "jp": "これに懲りて、欲深さを改めるのだな",
-  "en": ""
+  "en": "Let this teach you to mend your greedy ways."
  }
 ]

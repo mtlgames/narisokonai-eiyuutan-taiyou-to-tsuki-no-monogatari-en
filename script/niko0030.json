@@ -24,7 +24,7 @@
    "niko0030:000250"
   ],
   "jp": "世界樹の実は渡さない！",
-  "en": ""
+  "en": "You're not getting the World Tree fruit!"
  },
  {
   "id": "niko0030:000BC9",
@@ -38,7 +38,7 @@
    "niko0030:000C39"
   ],
   "jp": "この実はボクらがもらうぜ",
-  "en": ""
+  "en": "This fruit's ours!"
  },
  {
   "id": "niko0030:000C6F",
@@ -65,7 +65,7 @@
    "niko0030:000ED3"
   ],
   "jp": "どうして戦う必要があるんです！？",
-  "en": ""
+  "en": "Why do we have to fight!?"
  },
  {
   "id": "niko0030:00185F",
@@ -79,7 +79,7 @@
    "niko0030:0018D7"
   ],
   "jp": "パニーニさん、すみません…",
-  "en": ""
+  "en": "Panini-san, I'm so sorry..."
  },
  {
   "id": "niko0030:00190F",
@@ -106,7 +106,7 @@
    "niko0030:001B51"
   ],
   "jp": "女性とは争いたくないんだけどな",
-  "en": ""
+  "en": "I'd really rather not fight a lady..."
  },
  {
   "id": "niko0030:002368",
@@ -120,7 +120,7 @@
    "niko0030:0023D8"
   ],
   "jp": "ちょっと、やりすぎたか…",
-  "en": ""
+  "en": "Maybe I overdid it a little..."
  },
  {
   "id": "niko0030:00240E",
@@ -147,7 +147,7 @@
    "niko0030:002694"
   ],
   "jp": "こんな争い一文の得にもなりませんよ",
-  "en": ""
+  "en": "There's not a penny of profit in this quarrel!"
  },
  {
   "id": "niko0030:003020",
@@ -161,7 +161,7 @@
    "niko0030:003078"
   ],
   "jp": "無益な戦いでしたね",
-  "en": ""
+  "en": "A most profitless battle."
  },
  {
   "id": "niko0030:0030A8",
@@ -188,7 +188,7 @@
    "niko0030:003372"
   ],
   "jp": "引き際をわきまえないとは愚かな巫女だな",
-  "en": ""
+  "en": "What a foolish priestess, not to know when to withdraw."
  },
  {
   "id": "niko0030:003C54",
@@ -202,7 +202,7 @@
    "niko0030:003CDC"
   ],
   "jp": "もうボク達の邪魔はしないことだ",
-  "en": ""
+  "en": "You would do well to stay out of our way from now on."
  },
  {
   "id": "niko0030:003D18",
@@ -229,7 +229,7 @@
    "niko0030:003FE2"
   ],
   "jp": "こんなことで争ってる場合じゃないのに！",
-  "en": ""
+  "en": "This is no time to be fighting over this!"
  },
  {
   "id": "niko0030:004902",
@@ -243,7 +243,7 @@
    "niko0030:00496A"
   ],
   "jp": "世界樹の実は護ったわね",
-  "en": ""
+  "en": "We protected the World Tree fruit!"
  },
  {
   "id": "niko0030:00499E",
@@ -270,7 +270,7 @@
    "niko0030:004AF2"
   ],
   "jp": "諦めが悪いのよ！",
-  "en": ""
+  "en": "You just don't know when to give up!"
  },
  {
   "id": "niko0030:00544C",
@@ -284,7 +284,7 @@
    "niko0030:0054D4"
   ],
   "jp": "素直に諦めないのが悪いんだから",
-  "en": ""
+  "en": "It's your own fault for not just giving up!"
  },
  {
   "id": "niko0030:005510",
@@ -311,7 +311,7 @@
    "niko0030:0057B8"
   ],
   "jp": "(；´Д`A 巫女サマトタタカウナンテ…",
-  "en": ""
+  "en": "(;_;) i can't believe i'm fighting a priestess..."
  },
  {
   "id": "niko0030:005B1E",
@@ -324,7 +324,7 @@
    "niko0034:005758"
   ],
   "jp": "(＊￣ｰ￣)ﾉ ソ～レッ！",
-  "en": ""
+  "en": "(-_-)/ heave-ho!"
  },
  {
   "id": "niko0030:00610A",
@@ -337,7 +337,7 @@
    "niko0034:005D44"
   ],
   "jp": "(×Д×） アワワワ",
-  "en": ""
+  "en": "(x_x) awawawa"
  },
  {
   "id": "niko0030:006120",
@@ -351,7 +351,7 @@
    "niko0030:0061B0"
   ],
   "jp": "m(_ _”m) 巫女サマ、ゴメンナサイ",
-  "en": ""
+  "en": "m(_ _)m priestess, i'm sorry"
  },
  {
   "id": "niko0030:0061EE",
@@ -378,7 +378,7 @@
    "niko0030:006452"
   ],
   "jp": "かの剣士とあいまみえる時が来たか",
-  "en": ""
+  "en": "So the time has come to cross blades with that swordsman."
  },
  {
   "id": "niko0030:006C70",
@@ -388,7 +388,7 @@
    "niko0030:006C70"
   ],
   "jp": "ここで倒れる訳には…！",
-  "en": ""
+  "en": "I cannot fall here...!"
  },
  {
   "id": "niko0030:006C8A",
@@ -402,6 +402,6 @@
    "niko0030:006D0A"
   ],
   "jp": "我が実力、示すことができたか",
-  "en": ""
+  "en": "Was I able to show my true skill?"
  }
 ]

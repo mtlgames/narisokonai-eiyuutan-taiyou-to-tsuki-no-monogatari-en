@@ -9,7 +9,7 @@
    "niko0020:00029A"
   ],
   "jp": "よし、やってやる！",
-  "en": ""
+  "en": "All right, I'll show 'em!"
  },
  {
   "id": "niko0015:000600",
@@ -23,7 +23,7 @@
    "niko0020:000600"
   ],
   "jp": "やるぞっ！",
-  "en": ""
+  "en": "Let's do this!"
  },
  {
   "id": "niko0015:000C05",
@@ -37,7 +37,7 @@
    "niko0020:000C05"
   ],
   "jp": "つっ…！　このぉ！",
-  "en": ""
+  "en": "Ngh...! Why, you!"
  },
  {
   "id": "niko0015:000C7A",
@@ -49,7 +49,7 @@
    "niko0020:000C7A"
   ],
   "jp": "どんなもんだ！",
-  "en": ""
+  "en": "How d'you like that!"
  },
  {
   "id": "niko0015:000F02",
@@ -61,7 +61,7 @@
    "niko0020:000F02"
   ],
   "jp": "皆さん、気をつけてください！",
-  "en": ""
+  "en": "Everyone, please be careful!"
  },
  {
   "id": "niko0015:00129A",
@@ -77,7 +77,7 @@
    "niko0027:00115F"
   ],
   "jp": "やってみます！",
-  "en": ""
+  "en": "I-I'll give it a try!"
  },
  {
   "id": "niko0015:001882",
@@ -98,7 +98,7 @@
    "niko0042:001892"
   ],
   "jp": "こ、これくらい！",
-  "en": ""
+  "en": "Th-this is nothing!"
  },
  {
   "id": "niko0015:0018F4",
@@ -110,7 +110,7 @@
    "niko0020:0018F4"
   ],
   "jp": "世界樹の実、なかなか見つかりませんね",
-  "en": ""
+  "en": "World Tree fruit is awfully hard to find, isn't it?"
  },
  {
   "id": "niko0015:001B6C",
@@ -122,7 +122,7 @@
    "niko0020:001B6C"
   ],
   "jp": "リーダー、指示をくれ！",
-  "en": ""
+  "en": "Give me an instruction, Leader!"
  },
  {
   "id": "niko0015:001E74",
@@ -136,7 +136,7 @@
    "niko0020:001E92"
   ],
   "jp": "俺だって！",
-  "en": ""
+  "en": "I've got moves of my own!"
  },
  {
   "id": "niko0015:00236F",
@@ -150,7 +150,7 @@
    "niko0020:00238D"
   ],
   "jp": "やりやがったな…！",
-  "en": ""
+  "en": "Now you've done it...!"
  },
  {
   "id": "niko0015:0023FF",
@@ -162,7 +162,7 @@
    "niko0020:00241D"
   ],
   "jp": "ハハッ　俺も結構やるじゃないか",
-  "en": ""
+  "en": "Haha, I'm not half bad, am I?"
  },
  {
   "id": "niko0015:003E1F",
@@ -178,7 +178,7 @@
    "niko0041:003E39"
   ],
   "jp": "さあ、いくわよ！",
-  "en": ""
+  "en": "All right, here we go!"
  },
  {
   "id": "niko0015:004195",
@@ -199,7 +199,7 @@
    "niko0042:00423F"
   ],
   "jp": "私の番よ！",
-  "en": ""
+  "en": "My turn!"
  },
  {
   "id": "niko0015:004733",
@@ -213,7 +213,7 @@
    "niko0020:004751"
   ],
   "jp": "いたたたっ…！",
-  "en": ""
+  "en": "Ow, ow, ow...!"
  },
  {
   "id": "niko0015:0047A6",
@@ -225,7 +225,7 @@
    "niko0020:0047C4"
   ],
   "jp": "あれっ？　もう終わり？",
-  "en": ""
+  "en": "Huh? Over already?"
  },
  {
   "id": "niko0015:004A12",
@@ -237,7 +237,7 @@
    "niko0020:004A30"
   ],
   "jp": "やるつもり！？",
-  "en": ""
+  "en": "You wanna fight!?"
  },
  {
   "id": "niko0015:004DB2",
@@ -251,7 +251,7 @@
    "niko0020:004DD0"
   ],
   "jp": "ほらほら！",
-  "en": ""
+  "en": "There! And there!"
  },
  {
   "id": "niko0015:005370",
@@ -265,7 +265,7 @@
    "niko0020:00538E"
   ],
   "jp": "なにすんのよ！",
-  "en": ""
+  "en": "What was that for!?"
  },
  {
   "id": "niko0015:0053D2",
@@ -281,7 +281,7 @@
    "niko0041:0053FC"
   ],
   "jp": "やったやった～！",
-  "en": ""
+  "en": "We did it, we did iiit!"
  },
  {
   "id": "niko0015:006A4C",
@@ -296,7 +296,7 @@
    "niko0038:0063A5"
   ],
   "jp": "クッ…！",
-  "en": ""
+  "en": "Ngh...!"
  },
  {
   "id": "niko0015:006ABC",
@@ -308,6 +308,6 @@
    "niko0020:006ADC"
   ],
   "jp": "全員無事か？",
-  "en": ""
+  "en": "Is everyone unharmed?"
  }
 ]

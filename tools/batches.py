@@ -30,17 +30,22 @@ import hashlib
 import json
 import re
 import sys
+import units
 import windows
 from collections import Counter
+from fnmatch import fnmatch
+from functools import lru_cache
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 TL = ROOT / "work/tl"
 SCRIPT = ROOT / "script"
 GLOSSARY = ROOT / "glossary.md"
-MAX_ENTRIES = 150
+MAX_ENTRIES = 230
 STUB = 6  # a multi-line entry's last line shorter than this is an orphaned word
 JAPANESE = re.compile(r"[^\x00-\x7f　]")  # include half-width kana and punctuation-only dialogue
+SYMBOLS = set("♪★☆→←↑↓×○●△▲▽▼□■◎￣≦≧´｀ωДд∇ε⌒ρσο∩θ＠＿＞Σ％＊￥Ⅱ")  # the game's font has them; ％ and ＊ stand for % and *
+KANA = re.compile(r"[぀-ヿ一-鿿々｡-ﾟ、。！？「」『』…ー～　]")  # Japanese left in the English
 BLANK = " 　"
 
 # ---- ADAPTER: this game's text format ----
@@ -56,7 +61,8 @@ TOKEN = re.compile(
 )
 FREE = set()
 VARIABLE = r"(?:%[0-9]*d|%W[0-9]{3})"
-HONORIFICS = {}  # per the glossary ruling, e.g. {"先生": "-sensei", "さん": "-san"}; empty if honorifics are dropped
+HONORIFICS = {"さん": "-san", "様": "-sama", "さま": "-sama", "ちゃん": "-chan", "くん": "-kun", "君": "-kun",
+              "殿": "-dono"}  # per the glossary ruling, e.g. {"先生": "-sensei", "さん": "-san"}; empty if honorifics are dropped
 NEWLINE = "\\n"  # how the script writes a line break inside en, e.g. "[nl]"
 PADS = set()  # codes that draw a blank cell (e.g. "[F4]"): placed freely, and count as blanks in the leading-blank check
 WIDTH_UNIT = "chars"  # "bytes" when a limit is a byte budget (one-byte English in an SJIS/UTF-8 slot)
@@ -136,10 +142,19 @@ def entry_key(entry):
     if "addr" in entry:
         return f"{entry['id']}@{entry['addr']}"
     known = _KEY.get(id(entry))
-    return known[1] if known and known[0] is entry else entry["id"]
+    return known[1] if known and known[0] is entry else entry.get("id")
 
 
 def limit_label(entry):
+    if "rows" in entry:
+        if units.is_plate(entry):
+            return str(windows.limits()["speaker"])
+        if units.is_message(entry):
+            _, high, cells = units.capacity(entry)
+            return f"{high}x{cells}"
+        limit = int(limit_label(entry["rows"][0]) or 0)
+        spent = len(units.prefix(entry["rows"][0]["jp"])) if entry["box"] == "battle_comment" else 0
+        return str(limit - spent) if limit else ""
     limit = entry.get("max") or min((windows.limits()[v] for v in windows.views(entry)
                                      if v in windows.limits()), default=None)
     return str(limit) if limit else ""
@@ -157,6 +172,13 @@ def width(line, entry):
 
 def width_problems(entry, en):
     """Over the box's real limit; add lines per page here when boxes have a page limit."""
+    if "rows" in entry:
+        laid = units.lay_out(entry, en, TOKEN)
+        if laid is None:
+            low, high, cells = units.capacity(entry)
+            return [f"doesn't fit {high} rows of {cells}"]
+        found = [p for row, text in zip(entry["rows"], laid) if text != " " for p in width_problems(row, text)]
+        return sorted(set(found))
     if entry.get("max") and max(width(line, entry) for line in lines(en)) > entry["max"]:
         return [f"over the {entry['max']} limit"]
     return windows.problems(entry, en, TOKEN) if entry.get("id", "").startswith(
@@ -166,17 +188,39 @@ def width_problems(entry, en):
 def story(synopsis):
     """[(chapter, [entries in story order])]: each `## heading` of the synopsis with a `scripts: GLOB ..` line (globs
     under script/, in story order). Replace when chapters split inside one script file or follow a route table."""
-    out, heading = [], None
+    out, heading, loaded = [], None, unit_docs()
     for line in synopsis.read_text(encoding="utf-8").splitlines():
         if line.startswith("## "):
             heading = line[3:].strip()  # "Who is who" has no scripts line: no empty chapter to review
         elif heading and line.lower().startswith("scripts:"):
             out.append((heading, []))
             for g in line.split(":", 1)[1].split():
-                for path in sorted(SCRIPT.glob(g)):
-                    doc = json.loads(path.read_text(encoding="utf-8"))
-                    out[-1][1].extend(doc[ENTRIES] if isinstance(doc, dict) else doc)
+                # "sol00@2/8" is part 2 of 8, cut between events; "niko*" is every file so named
+                name, _, part = g.partition("@")
+                k, m = map(int, part.split("/")) if part else (1, 1)
+                for path, mine in loaded:
+                    if fnmatch(path.stem, name):
+                        out[-1][1].extend(cut(mine, k, m))
     return out
+
+
+def cut(mine, k, m):
+    """Part k of m of a file's units, by length, never inside an event."""
+    total, seen, out, part, event = sum(len(u["jp"]) for u in mine), 0, [], 1, None
+    for u in mine:
+        if u["event"] != event:
+            part, event = min(m, seen * m // max(total, 1) + 1), u["event"]
+        seen += len(u["jp"])
+        if part == k:
+            out.append(u)
+    return out
+
+
+def unit_docs():
+    """(path, units) per script file, name plates last under tables.json's path."""
+    loaded = list(docs())
+    result = [(path, units.of(path.stem, entries)) for path, _, entries in loaded]
+    return result + [(SCRIPT / "plates", units.plates(loaded))]
 
 
 TABLES = []  # the project's .tbl files (HEX=glyph lines), relative to the repo: their glyphs count as encodable
@@ -189,7 +233,11 @@ def encodable(char):
     if _glyphs is None:
         _glyphs = {line.split("=", 1)[1] for t in TABLES for line in (ROOT / t).read_text(encoding="utf-8").splitlines()
                    if "=" in line and not line.startswith("#")}
-    return " " <= char <= "~" or char in _glyphs
+    return " " <= char <= "~" or char in _glyphs or char in SYMBOLS
+
+
+SPAN = re.compile(r"%P0(?: / |[ 　])%P1")  # a colour span the row break splits
+CALLED = re.compile(r"(%P?N[0-9T]+)(" + "|".join(HONORIFICS) + ")")  # an honorific on a name variable
 # ---- end of ADAPTER ----
 
 
@@ -215,6 +263,10 @@ def has_term(jp, term):
     return False
 
 
+PEOPLE = set()  # names under glossary.md's Characters: only these take a hyphenated honorific, titles get "Lady ..."
+MASTER = ("item", "name", "place", "quest")  # tables the glossary is made from
+
+
 def glossary():
     """[(JP forms, EN forms, avoid forms)] from glossary.md's | JP | EN | max | notes | Avoid | tables. The
     "## Phrasing (from play)" table (| Avoid | Prefer | why | from |, humanqa.py rule) gives ([], [prefer], avoid):
@@ -222,10 +274,11 @@ def glossary():
     rows = []
     if not GLOSSARY.exists():
         return rows
-    phrasing = False
+    phrasing = people = False
     for line in GLOSSARY.read_text(encoding="utf-8").splitlines():
         if line.startswith("## "):
             phrasing = line.strip() == "## Phrasing (from play)"
+            people = line.strip() == "## Characters"
         cells = [c.strip() for c in line.strip().strip("|").split("|")]
         if phrasing:
             if line.startswith("|") and cells[0] not in ("Avoid", "") and not set(cells[0]) <= set("-: "):
@@ -236,7 +289,16 @@ def glossary():
             # commas too: "Bran, Plann" read as one form never matched, so the Avoid check passed silently
             avoid = [x.strip() for x in re.split(r"[/,]", cells[4]) if x.strip()] if len(cells) > 4 else []
             rows.append(([x.strip() for x in cells[0].split("/")], [x.strip() for x in cells[1].split("/")], avoid))
-    return rows
+            if people:
+                PEOPLE.update(rows[-1][0])
+    return sorted(rows, key=lambda r: -max(map(len, r[0]), default=0))  # problems() masks long terms first
+
+
+@lru_cache(None)
+def short_cells():
+    """ids in docs/term-waived.tsv (id, reason): cells too narrow for the glossary's full term."""
+    path = ROOT / "docs/term-waived.tsv"
+    return {line.split("\t")[0] for line in path.read_text(encoding="utf-8").splitlines()} if path.exists() else set()
 
 
 def problems(entry, en, terms):
@@ -246,14 +308,20 @@ def problems(entry, en, terms):
         return ["empty English"] if TOKEN.sub("", jp).strip(BLANK) else []  # blank padding stays blank
     out = []
     plain = TOKEN.sub("", en)
-    if JAPANESE.search(plain):
+    if "rows" in entry:
+        jp, en = SPAN.sub(" ", jp), SPAN.sub(" ", en)
+        if re.search(r"\\[EK]", en) or units.prefix(en):
+            out.append("leave out the end code and the prefix: the tool puts them back")
+    out += [f"honorific {jp_form} on {name} needs {name}{HONORIFICS[jp_form]}" for name, jp_form in CALLED.findall(jp)
+            if f"{name}{HONORIFICS[jp_form]}" not in en and entry_key(entry) not in short_cells()]
+    if KANA.search(plain):
         out.append("Japanese left in the English")
-    if bad := sorted({c for c in plain if not encodable(c) and c != "\n" and not JAPANESE.match(c)}):
+    if bad := sorted({c for c in plain if not encodable(c) and c != "\n" and not KANA.match(c)}):
         out.append(f"unencodable characters {bad}")
     padded = [TOKEN.sub(lambda m: " " if m[0] in PADS else m[0], t) for t in (jp, en)]
     # PADS count only as leading: a centring pad code; trailing pads of a fixed-width field are the build's job
     for side, cut, (j, e) in (("leading", str.lstrip, padded), ("trailing", str.rstrip, (jp, en))):
-        if cut(j, BLANK) != j and cut(e, BLANK) == e:  # a pad the layout needs was lost; an added one centres
+        if "rows" not in entry and cut(j, BLANK) != j and cut(e, BLANK) == e:  # a pad the layout needs was lost; an added one centres
             out.append(f"{side} blank differs from the JP")
     if re.search(r"\\u[0-9a-fA-F]{4}", en) or "\t" in en:
         out.append("escape sequence or tab in the English")
@@ -271,9 +339,16 @@ def problems(entry, en, terms):
         out.append('ordinal suffix after a variable (write "No. [var]")')
     jp_plain = TOKEN.sub("", jp)
     en_terms = " ".join(TOKEN.sub(lambda m: " " if free(m[0]) else m[0], en).replace(NEWLINE, " ").split()).lower()
-    for jps, ens, avoid in terms:
-        hit = any(has_term(jp_plain, j) for j in jps)
-        if hit and not any(" ".join(e.split()).lower() in en_terms for e in ens):
+    left = jp_plain.replace(" / ", "")  # what longer terms leave: 世界樹 inside 世界樹の祠 asks for nothing
+    if entry_key(entry) in short_cells():
+        terms = ()
+    for jps, ens, avoid in () if entry.get("box") in MASTER else terms:
+        found = [j for j in jps if has_term(left, j)]
+        for j in found:
+            left = left.replace(j, "\0")
+        hit = bool(found)
+        # a choice has 25 cells and the line spoken after it says the term in full: only people are held to it
+        if hit and (entry.get("box") != "choice" or PEOPLE & set(jps)) and not any(" ".join(e.split()).lower() in en_terms for e in ens):
             out.append(f"glossary: {jps[0]} -> {ens[0]}")
         # only where the JP names the term: "Gang" the English word is no misspelt Gangr (gloria-union-en)
         if not jps:  # a Phrasing rule from play: any case, phrases that start or end in punctuation too
@@ -283,9 +358,9 @@ def problems(entry, en, terms):
         out += [f"glossary Avoid: {a}" for a in avoid if (hit or not any(jps)) and re.search(rf"\b{re.escape(a)}\b", en)]
     # only right after a glossary name: お疲れさん, みなさん, 許さん are no honorifics (52 false hits on guardian);
     # a glossary row for name + honorific (a title: 海賊王様 | Pirate King) rules that pair itself
-    names = [j for jps, _, _ in terms for j in jps]
-    for jp_form, en_form in HONORIFICS.items():
-        if any(n + jp_form in jp_plain and n + jp_form not in names for n in names) and en_form.lower() not in en.lower():
+    names = [j for jps, _, _ in terms for j in jps if j in jp_plain and j in PEOPLE]
+    for jp_form, en_form in {} .items() if entry.get("box") in MASTER else HONORIFICS.items():
+        if jp_form in jp_plain and any(n + jp_form in jp_plain and not any(m.startswith(n + jp_form) for m in names) for n in names) and en_form.lower() not in en.lower():
             out.append(f"honorific {jp_form} needs {en_form}")
     if entry.get("box") in LISTS and len(lines(en)) != len(lines(jp)):  # a reflow joined records: blank rows in game
         out.append(f"list has {len(lines(en))} lines, JP {len(lines(jp))}")
@@ -315,7 +390,7 @@ def stub(en, jp=""):
 
 def index():
     result = {}
-    for _, _, entries in docs():
+    for _, entries in unit_docs():
         for e in entries:
             key = entry_key(e)
             if key in result:
@@ -332,15 +407,37 @@ def existing():
     return sorted(TL.glob("b[0-9][0-9][0-9].tsv"))
 
 
-def split(size):
-    """Numbers on from the last batch and leaves out ids already batched, so a repeat run can't duplicate work."""
+PLAIN = str.maketrans({"…": "...", "！": "!", "？": "?", "。": ".", "、": ",", "・": ".", "ー": "-", "～": "-", "　": " "})
+
+
+def auto():
+    """English for text that is only punctuation ("…………！？"), so no translator has to type it."""
+    new = {}
+    for key, e in index().items():
+        plain = TOKEN.sub("", e["jp"])
+        if needs_english(e) and not re.sub(r"[…！？。、・\s/]", "", plain):
+            text = e["jp"].translate(PLAIN)
+            new[key] = re.sub(r"\.{13,}", "." * 12, re.sub(r" +", " ", text)).strip()
+    entries, terms_ = index(), []
+    good = {k: v for k, v in new.items() if v and not problems(entries[k], v, terms_)}
+    print(f"{len(good)} of {len(new)} punctuation-only units")
+    merge(good, False)
+    return 0
+
+
+def split(size, only=()):
+    """Numbers on from the last batch and leaves out ids already batched, so a repeat run can't duplicate work.
+    only: these script files (or "plates"), in this order."""
     index()  # reject ambiguous ids before writing any batches
     TL.mkdir(parents=True, exist_ok=True)
     (ROOT / "build").mkdir(exist_ok=True)
     taken = {r[0] for p in existing() for r in read_tsv(p)}
     n = max((int(p.stem[1:]) for p in existing()), default=0)
     groups = {}
-    for _, _, entries in docs():
+    loaded = unit_docs()
+    if only:
+        loaded = [d for name in only for d in loaded if d[0].stem == name]
+    for _, entries in loaded:
         for e in entries:
             if needs_english(e) and entry_key(e) not in taken:
                 groups.setdefault(group_of(e), []).append(e)
@@ -361,7 +458,10 @@ def split(size):
         path = TL / f"{name}.tsv"
         if path.exists():
             sys.exit(f"{path} already exists")
-        rows = [f"{entry_key(e)}\t{e.get('speaker', '')}\t{windows.group(e) or ''}\t{limit_label(e)}\t{e['jp']}" for e in batch]
+        form = lambda e: "plate" if units.is_plate(e) else (
+            {"dialogue": "dlg"}.get(e["box"]) or windows.group(e["rows"][0]) or "") + (
+            f"@{e['event']}" if e["event"] is not None else "")
+        rows = [f"{entry_key(e)}\t{e.get('speaker', '')}\t{form(e)}\t{limit_label(e)}\t{e['jp']}" for e in batch]
         path.write_text("\n".join(rows) + "\n", encoding="utf-8", newline="\n")
         jps = " ".join(TOKEN.sub("", e["jp"]) for e in batch)
         used = [(j, ens[0]) for jpl, ens, _ in terms for j in jpl if has_term(jps, j)]
@@ -404,27 +504,23 @@ def check_batch(batch, entries, terms):
 
 def merge(new, overwrite):
     """Refuses to replace different English unless told to, before anything is written."""
+    loaded = list(docs())
+    mine = [u for path, _, entries in loaded for u in units.of(path.stem, entries)] + units.plates(loaded)
+    mine = [u for u in mine if u["id"] in new]
     if not overwrite:
-        for _, _, entries in docs():
-            for e in entries:
-                if entry_key(e) in new and e.get("en") and e["en"] != new[entry_key(e)]:
-                    sys.exit(f"{e['id']} would lose {e['en']!r}: pass --overwrite if that is meant")
-    changed = 0
-    for path, doc, entries in docs():
-        touched = False
-        for e in entries:
-            if entry_key(e) in new and e.get("en") != new[entry_key(e)]:
-                if "_row" in e:
-                    e["_row"][COLUMNS["en"]] = new[entry_key(e)]
-                else:
-                    e["en"] = new[entry_key(e)]
-                    if "status" in e:  # a format without the field doesn't get one per merged entry
-                        e["status"] = "done"
-                touched = True
-                changed += 1
-        if touched:
+        for u in mine:
+            if u["en"] and u["en"] != SPAN.sub(" ", new[u["id"]]).replace(units.SEP, " "):
+                sys.exit(f"{u['id']} would lose {u['en']!r}: pass --overwrite if that is meant")
+    changed = set()
+    for u in mine:
+        for row, text in zip(u["rows"], units.lay_out(u, new[u["id"]], TOKEN), strict=True):
+            if row["en"] != text:
+                row["en"] = text
+                changed.add(id(row))
+    for path, doc, entries in loaded:
+        if any(id(e) in changed for e in entries):
             write_doc(path, doc)
-    print(f"merged: {changed} entries changed")
+    print(f"merged: {len(mine)} units, {len(changed)} rows changed")
 
 
 def check_all(entries, terms, strict):
@@ -482,8 +578,9 @@ def pairs(names, out, lang2=None):
         made = max((f.stat().st_mtime for f in TL.glob(f"{b}.out.*")), default=0)
         new.update((k, (v, made)) for k, v in read_out(b))
     text, english = [], {}
-    for path, _, entries in docs():
-        keys, edited = [entry_key(e) for e in entries], path.stat().st_mtime
+    for path, entries in unit_docs():
+        source = path if path.exists() else SCRIPT / "sol00.json"
+        keys, edited = [entry_key(e) for e in entries], source.stat().st_mtime
         for k, e in zip(keys, entries):
             v, made = new.get(k, ("", 0))
             english[k] = v if v and (made >= edited or not e.get("en")) else e.get("en") or ""
@@ -494,7 +591,7 @@ def pairs(names, out, lang2=None):
             if j and n != show[j - 1] + 1:
                 text.append("   ...")
             e, k = entries[n], keys[n]
-            text.append(f"{'>>' if k in want else '  '} {k} | {e['jp']}")
+            text.append(f"{'>>' if k in want else '  '} {k} | {e['speaker']} | {e['jp']}")
             text.append(f"   {english[k]}")
             if lang2:
                 text.append(f"   [{lang2}] {e.get(lang2, '')}")
@@ -585,7 +682,10 @@ def main(argv):
         sys.exit(__doc__)
     cmd, args = argv[0], list(argv[1:])
     if cmd == "split":
-        return split(int(args[args.index("--size") + 1]) if "--size" in args else 3500)
+        only = opt(args, "--only", "")
+        return split(int(opt(args, "--size", 3500)), [s for s in only.split(",") if s])
+    if cmd == "auto":
+        return auto()
     if cmd == "terms":
         return terms()
     if cmd == "fit":

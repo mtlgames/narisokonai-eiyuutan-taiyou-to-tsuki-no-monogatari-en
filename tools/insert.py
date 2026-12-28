@@ -110,6 +110,12 @@ def executable(blob, pending):
             continue
         raw = pending.pop(f.pos)
         n = capacity(f)
+        if f.pos+BASE in SUFFIXES:  # it may run on into the suffix when it ends in the same text
+            at = SUFFIXES[f.pos+BASE]-BASE
+            tail = pending.get(at, blob[at:blob.index(b"\0", at)])
+            if raw[n+1:] == tail and tail:
+                out[f.pos:at] = raw[:n+1]
+                continue
         require(not f.data and len(raw) <= n, f"EBOOT {BASE+f.pos:#x}: {len(raw)} bytes, slot {n}")
         out[f.pos:f.pos+n+1] = raw.ljust(n+1, b"\0")
     require(not pending, "unknown EBOOT edit")

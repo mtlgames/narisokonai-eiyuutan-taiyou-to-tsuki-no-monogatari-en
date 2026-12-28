@@ -22,6 +22,13 @@ def limits():
     return result
 
 
+def shared(addr):
+    """Bytes of the EBOOT string at addr, English if it has any: what a longer string may end in."""
+    for r in json.loads((ROOT/"script/eboot.json").read_text(encoding="utf8")):
+        if r["id"] == f"eboot:{addr:08X}":
+            return (r.get("en") or r["jp"]).encode("cp932")
+
+
 @lru_cache(None)
 def speakers():
     return set(SPEAKERS.read_text(encoding="utf8").splitlines())
@@ -46,6 +53,12 @@ def group(row):
     if box == "name":
         i = table_indices()[key]
         return "hero_name" if 134 <= i <= 143 or 158 <= i <= 167 else "name"
+    if box == "item":
+        i = table_indices()[key]
+        if i in (252, 254, 255, 256, 350, 501) or 297 <= i <= 304 or 440 <= i <= 448:
+            return "battle"  # enemy actions, only ever named in the action log
+        if i == 118 or 233 <= i <= 235 or 325 <= i <= 340 or 450 <= i <= 490:
+            return "inventory"  # quest and key items: never on a shop's or the status screen's shorter line
     if box == "message":
         i = table_indices()[key]
         if "%X" in row["jp"]:
@@ -145,7 +158,9 @@ def problems(row, en, token):
     maximum = min(limits()[view] for view in views(row))
     drawn = display(en, token)
     lines = drawn.split("\n")
-    if len(lines) > len(display(row.get("jp",""), token).split("\n")):
+    # tools/units.py adds rows to a message after its last one; the window holds three
+    added = box == "dialogue" and re.search(r"\\[EK][ 　]*$", row.get("jp", "")) and en.count("\n") < 3
+    if not added and len(lines) > len(display(row.get("jp",""), token).split("\n")):
         result.append("extra line in a fixed field")
     longest = max(map(cells, lines))
     if longest > maximum:
@@ -158,6 +173,9 @@ def problems(row, en, token):
             addr = int(row["id"].split(":")[1], 16)
             if addr in SUFFIXES:
                 n = SUFFIXES[addr]-addr-1
+                tail = shared(SUFFIXES[addr])
+                if tail and en.encode("cp932", "replace")[n+1:] == tail:
+                    n = None  # ends in the very text stored there, as the Japanese did
         try:
             size = len(en.replace("[0A]", "\n").encode(row["encoding"]))
         except UnicodeEncodeError:
@@ -166,7 +184,7 @@ def problems(row, en, token):
             result.append(f"{box}: {size} bytes, slot {n}")
         if row["id"] == "eboot:088F7220" and en != "...":
             result.append("use ... for the two-byte choice ellipsis")
-    if "\\n" in en or "\n" in en:
+    if "\\n" in en or "\n" in en and not added:
         result.append("use the existing script rows or %K break, not a literal newline")
     if box in ("party_comment","battle_comment") and len(en) > 78:
         result.append("comment over 78 bytes including its prefix")

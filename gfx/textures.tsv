@@ -1,0 +1,29 @@
+# key	rect	style	text	jp (columns: see tools/gfx.py)
+1636_0	3,14,30,13	button	Talk	はなす
+1636_0	56,14,31,13	button	Examine	しらべる
+1636_0	107,14,29,13	button	Down	おりる (tree)
+1636_0	159,14,30,13	button	Up	のぼる (tree)
+1636_0	2,46,31,12	button	Get Off	おりる (ladder)
+1636_0	55,46,32,12	button	Ladder	はしご
+1647_0	0,0,224,14	message	The install feature is now off.	インストールデータ機能を解除しました
+1647_0	0,14,224,14	message	The install feature is now on.	インストールデータ機能を設定しました
+1647_0	0,28,224,14	message	Please insert a Memory Stick™.	メモリースティック™を入れてください
+1647_0	0,42,224,14	message	Do not remove the Memory Stick™.	メモリースティック™を抜かないで下さい
+1647_0	0,56,224,14	message	The install data is being checked...	インストールデータをチェックしています
+1647_0	0,70,224,14	message	The system data is being saved...	システムデータを保存しています
+1647_0	0,84,224,14	message	The system data was saved.	システムデータを保存しました
+1647_0	0,98,224,14	message	There is not enough free space.	空き容量が不足しています
+1647_0	0,112,224,14	message	The process was interrupted on resume.	レジュームにより中断されました
+1647_0	0,126,224,28	message	Sleep Mode was entered, so\nthe process was interrupted.	スリープモードに移行したため／処理が中断されました
+1647_0	0,154,224,28	message	Do not remove the Memory Stick™\nor turn off the power.	メモリースティック™を抜いたり／電源をOFFにしたりしないで下さい
+1647_0	0,182,224,14	message	The system resumed from Sleep Mode.	スリープモードから復帰しました
+1647_0	0,196,224,14	message	Deleting the save data was interrupted.	セーブデータの削除は中断しました
+1647_0	0,210,224,14	message	Loading the save data was interrupted.	セーブデータのロードは中断されました
+1647_0	0,224,224,14	message	Saving was interrupted.	セーブは中断されました
+1647_0	0,238,224,14	message	The installation will be canceled.	インストールを中止します
+1648_0	0,0,224,14	message	The Memory Stick™ is not inserted.	メモリースティック™が差されていません
+1648_0	0,14,224,28	message	An error occurred while\nsaving the install data.	インストールデータのセーブ中に／エラーが発生しました
+1648_0	0,42,224,14	message	The installation was interrupted.	インストールは中断されました
+/PSP_GAME/USRDIR/umd/icon_game.png	26,62,93,16	subtitle	Game Data	ゲームデータ
+/PSP_GAME/USRDIR/umd/icon_inst.png	26,62,93,16	subtitle	Install Data	インストールデータ
+/PSP_GAME/USRDIR/umd/icon_sys.png	26,62,93,16	subtitle	System Data	システムデータ

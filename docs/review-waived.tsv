@@ -1,0 +1,157 @@
+plate:『心の声』…？	17 cells on the plate; the choices below name the voice of the heart in full
+plate:心の声の呪い…	17 cells on the plate; the lines around it say the voice of the heart in full
+plate:水の神殿兵	Water Temple Guard is 18 cells, one over the plate's frame
+plate:安全協会リーダー	17 cells on the plate; the next line introduces the Safety Association in full
+plate:控えめな水の巫女	17 cells on the plate; the speaker stands in the Water Temple
+plate:風の巫女カティア	17 cells on the plate; her line introduces her office
+tables:047603	two help rows of 19 cells; the item's name and the story say sacred relic
+tables:04A061	two help rows of 19 cells; the item's name and the story say sacred relic
+tables:04C4AF	two help rows of 19 cells; the item's name and the story say sacred relic
+tables:04A0D1	one help row of 19 cells, an enemy's skill
+tables:04B1FD	one help row of 19 cells, an enemy's skill
+tables:04B25F	one help row of 19 cells, an enemy's skill
+tables:04B2C5	one help row of 19 cells, an enemy's skill
+tables:04B325	one help row of 19 cells, an enemy's skill
+tables:04C51D	one help row of 19 cells, an enemy's skill
+tables:04E889	one help row of 19 cells, an enemy's skill
+tables:04E8F5	one help row of 19 cells, an enemy's skill
+tables:04E959	one help row of 19 cells, an enemy's skill
+tables:04E9C1	one help row of 19 cells, an enemy's skill
+tables:04BC7D	one help row of 19 cells; the item's name above it says key
+tables:052E24	glossary ruling: the preset name is Treemaru
+tables:052F1F	menu tab of 9 cells; widening it is in docs/polish.md
+tables:0530F2	heading of 10 cells; docs/polish.md
+tables:0530FF	slot label of 5 cells; docs/polish.md
+tables:053120	slot label of 5 cells; docs/polish.md
+tables:053136	slot label of 5 cells; docs/polish.md
+tables:0531B5	menu tab of 9 cells; docs/polish.md
+tables:0532A7	menu tab of 9 cells; docs/polish.md
+tables:0532ED	heading of 10 cells; docs/polish.md
+tables:0533C6	button of 6 cells; docs/polish.md
+tables:0533F0	stat label of 10 cells; docs/polish.md
+tables:0533FB	stat label of 10 cells; docs/polish.md
+tables:05343E	slot label of 5 cells; docs/polish.md
+tables:053453	slot label of 5 cells; docs/polish.md
+tables:053461	slot label of 5 cells; docs/polish.md
+tables:0535B7	stat label of 10 cells; docs/polish.md
+tables:0535C8	stat label of 10 cells; docs/polish.md
+eboot:088F48C4	no room for it (save: 51 cells, limit 36); the full wording is in docs/long-text.tsv
+eboot:088F4938	no room for it (save: 51 cells, limit 36); the full wording is in docs/long-text.tsv
+eboot:088F4990	no room for it (save: 51 cells, limit 36); the full wording is in docs/long-text.tsv
+eboot:088F6194	no room for it (menu: 34 bytes, slot 27; menu: 40 cells, limit 34); the full wording is in docs/long-text.tsv
+eboot:088F621C	no room for it (nickname: 11 cells, limit 7; nickname: 12 bytes, slot 11); the full wording is in docs/long-text.tsv
+eboot:088F6228	no room for it (nickname: 8 cells, limit 7); the full wording is in docs/long-text.tsv
+eboot:088F6264	no room for it (nickname: 8 cells, limit 7); the full wording is in docs/long-text.tsv
+eboot:088F62BC	no room for it (nickname: 11 cells, limit 7; nickname: 12 bytes, slot 7); the full wording is in docs/long-text.tsv
+eboot:088F6314	no room for it (nickname: 8 bytes, slot 7); the full wording is in docs/long-text.tsv
+eboot:088F6350	no room for it (nickname: 8 cells, limit 7); the full wording is in docs/long-text.tsv
+eboot:088F636C	no room for it (nickname: 12 cells, limit 7; nickname: 13 bytes, slot 11); the full wording is in docs/long-text.tsv
+eboot:088F63BC	no room for it (nickname: 12 cells, limit 7; nickname: 13 bytes, slot 7); the full wording is in docs/long-text.tsv
+eboot:088F63DC	no room for it (nickname: 11 cells, limit 7; nickname: 12 bytes, slot 7); the full wording is in docs/long-text.tsv
+eboot:088F63E4	no room for it (nickname: 10 cells, limit 7; nickname: 11 bytes, slot 7); the full wording is in docs/long-text.tsv
+eboot:088F63EC	no room for it (nickname: 10 cells, limit 7; nickname: 11 bytes, slot 7); the full wording is in docs/long-text.tsv
+eboot:088F6414	no room for it (nickname: 8 bytes, slot 7); the full wording is in docs/long-text.tsv
+eboot:088F642C	no room for it (nickname: 8 cells, limit 7; nickname: 9 bytes, slot 7); the full wording is in docs/long-text.tsv
+eboot:088F64B8	no room for it (nickname: 10 cells, limit 7; nickname: 11 bytes, slot 7); the full wording is in docs/long-text.tsv
+eboot:088F64D8	no room for it (nickname: 18 cells, limit 7; nickname: 19 bytes, slot 7); the full wording is in docs/long-text.tsv
+eboot:088F64E0	no room for it (nickname: 10 bytes, slot 7; nickname: 9 cells, limit 7); the full wording is in docs/long-text.tsv
+eboot:088F64E8	no room for it (nickname: 11 cells, limit 7; nickname: 12 bytes, slot 7); the full wording is in docs/long-text.tsv
+eboot:088F6500	no room for it (nickname: 12 cells, limit 7; nickname: 13 bytes, slot 11); the full wording is in docs/long-text.tsv
+eboot:088F650C	no room for it (nickname: 10 bytes, slot 7; nickname: 9 cells, limit 7); the full wording is in docs/long-text.tsv
+eboot:088F6528	no room for it (nickname: 10 cells, limit 7); the full wording is in docs/long-text.tsv
+eboot:088F6534	no room for it (nickname: 9 cells, limit 7); the full wording is in docs/long-text.tsv
+eboot:088F6540	no room for it (nickname: 8 bytes, slot 7); the full wording is in docs/long-text.tsv
+eboot:088F6578	no room for it (nickname: 13 cells, limit 7; nickname: 14 bytes, slot 7); the full wording is in docs/long-text.tsv
+eboot:088F6594	no room for it (nickname: 10 bytes, slot 7; nickname: 9 cells, limit 7); the full wording is in docs/long-text.tsv
+eboot:088F65A4	no room for it (nickname: 10 cells, limit 7; nickname: 11 bytes, slot 7); the full wording is in docs/long-text.tsv
+eboot:088F65B4	no room for it (nickname: 13 cells, limit 7; nickname: 14 bytes, slot 7); the full wording is in docs/long-text.tsv
+eboot:088F65C4	no room for it (nickname: 9 cells, limit 7); the full wording is in docs/long-text.tsv
+eboot:088F65DC	no room for it (nickname: 11 cells, limit 7; nickname: 12 bytes, slot 7); the full wording is in docs/long-text.tsv
+eboot:088F65E4	no room for it (nickname: 10 cells, limit 7); the full wording is in docs/long-text.tsv
+eboot:088F65F0	no room for it (nickname: 10 cells, limit 7); the full wording is in docs/long-text.tsv
+eboot:088F6610	no room for it (nickname: 12 cells, limit 7; nickname: 13 bytes, slot 11); the full wording is in docs/long-text.tsv
+eboot:088F6688	no room for it (nickname: 13 cells, limit 7; nickname: 14 bytes, slot 7); the full wording is in docs/long-text.tsv
+eboot:088F6704	no room for it (nickname: 18 cells, limit 7; nickname: 19 bytes, slot 11); the full wording is in docs/long-text.tsv
+eboot:088F6734	no room for it (nickname: 13 cells, limit 7; nickname: 14 bytes, slot 11); the full wording is in docs/long-text.tsv
+eboot:088F6EB9	no room for it (month: 6 bytes, slot 4; month: 6 cells, limit 4); the full wording is in docs/long-text.tsv
+eboot:088F6EBE	no room for it (month: 11 bytes, slot 4; month: 11 cells, limit 4); the full wording is in docs/long-text.tsv
+eboot:088F6ED2	no room for it (month: 5 bytes, slot 4; month: 5 cells, limit 4); the full wording is in docs/long-text.tsv
+eboot:088F6EE6	no room for it (month: 5 bytes, slot 4; month: 5 cells, limit 4); the full wording is in docs/long-text.tsv
+eboot:088F767C	no room for it (equipment: 6 bytes, slot 3); the full wording is in docs/long-text.tsv
+eboot:0893F570	no room for it (bestiary: 39 cells, limit 19; bestiary: 57 bytes, slot 39); the full wording is in docs/long-text.tsv
+eboot:0893F79C	no room for it (bestiary: 40 bytes, slot 39); the full wording is in docs/long-text.tsv
+eboot:0893F9D0	no room for it (bestiary: 36 bytes, slot 27); the full wording is in docs/long-text.tsv
+eboot:0893FBC8	no room for it (bestiary: 22 cells, limit 19; bestiary: 42 bytes, slot 39); the full wording is in docs/long-text.tsv
+eboot:0893FF9C	no room for it (bestiary: 24 cells, limit 19; bestiary: 39 bytes, slot 31); the full wording is in docs/long-text.tsv
+eboot:08940140	no room for it (bestiary: 17 bytes, slot 11); the full wording is in docs/long-text.tsv
+eboot:0894014C	no room for it (bestiary: 16 bytes, slot 11); the full wording is in docs/long-text.tsv
+eboot:089401A4	no room for it (bestiary: 20 bytes, slot 15; bestiary: 20 cells, limit 19); the full wording is in docs/long-text.tsv
+eboot:089402FC	no room for it (bestiary: 21 cells, limit 19; bestiary: 40 bytes, slot 39); the full wording is in docs/long-text.tsv
+eboot:088F33B8	no room for it (system: 45 cells, limit 42; system: 49 bytes, slot 43); the full wording is in docs/long-text.tsv
+eboot:088F34B4	no room for it (system: 35 bytes, slot 31); the full wording is in docs/long-text.tsv
+eboot:088F34D4	no room for it (system: 30 bytes, slot 23); the full wording is in docs/long-text.tsv
+eboot:088F6148	no room for it (menu: 34 bytes, slot 31); the full wording is in docs/long-text.tsv
+eboot:088F61D4	no room for it (menu: 11 bytes, slot 7); the full wording is in docs/long-text.tsv
+eboot:088F63A4	no room for it (nickname: 11 cells, limit 7; nickname: 12 bytes, slot 7); the full wording is in docs/long-text.tsv
+eboot:088F64A4	no room for it (nickname: 11 cells, limit 7; nickname: 12 bytes, slot 7); the full wording is in docs/long-text.tsv
+eboot:088F66A4	no room for it (nickname: 13 cells, limit 7; nickname: 14 bytes, slot 11); the full wording is in docs/long-text.tsv
+eboot:088F6EE1	no room for it (month: 10 bytes, slot 4; month: 10 cells, limit 4); the full wording is in docs/long-text.tsv
+eboot:088F7634	no room for it (equipment: 9 bytes, slot 7); the full wording is in docs/long-text.tsv
+eboot:0893F5B8	no room for it (bestiary: 33 bytes, slot 31); the full wording is in docs/long-text.tsv
+eboot:0893F650	no room for it (bestiary: 29 cells, limit 19; bestiary: 49 bytes, slot 39); the full wording is in docs/long-text.tsv
+eboot:0893F738	no room for it (bestiary: 39 bytes, slot 31); the full wording is in docs/long-text.tsv
+eboot:0893FE6C	no room for it (bestiary: 20 cells, limit 19; bestiary: 40 bytes, slot 27); the full wording is in docs/long-text.tsv
+eboot:0894002C	no room for it (bestiary: 23 cells, limit 19; bestiary: 40 bytes, slot 39); the full wording is in docs/long-text.tsv
+eboot:089402B8	no room for it (bestiary: 28 bytes, slot 27); the full wording is in docs/long-text.tsv
+eboot:08940394	no room for it (bestiary: 25 cells, limit 19; bestiary: 43 bytes, slot 39); the full wording is in docs/long-text.tsv
+eboot:0894042C	no room for it (bestiary: 13 bytes, slot 11); the full wording is in docs/long-text.tsv
+eboot:08940534	no room for it (bestiary: 14 bytes, slot 11); the full wording is in docs/long-text.tsv
+eboot:08940568	no room for it (bestiary: 13 bytes, slot 11); the full wording is in docs/long-text.tsv
+eboot:08940618	no room for it (hero_stats: 33 cells, limit 23; hero_stats: 39 bytes, slot 31); the full wording is in docs/long-text.tsv
+eboot:08941820	no room for it (stat: 12 bytes, slot 3; stat: 12 cells, limit 10); the full wording is in docs/long-text.tsv
+eboot:0894182C	no room for it (stat: 13 bytes, slot 3; stat: 13 cells, limit 10); the full wording is in docs/long-text.tsv
+eboot:08943734	no room for it (battle_voice: 30 cells, limit 16); the full wording is in docs/long-text.tsv
+eboot:08943784	no room for it (battle_voice: 21 cells, limit 16); the full wording is in docs/long-text.tsv
+eboot:089437E0	no room for it (battle_voice: 21 cells, limit 16); the full wording is in docs/long-text.tsv
+eboot:08943824	no room for it (battle_voice: 30 bytes, slot 19; battle_voice: 30 cells, limit 16); the full wording is in docs/long-text.tsv
+eboot:0894415C	no room for it (command: 9 bytes, slot 7; command: 9 cells, limit 7); the full wording is in docs/long-text.tsv
+eboot:08944164	no room for it (command: 12 bytes, slot 11; command: 12 cells, limit 7); the full wording is in docs/long-text.tsv
+eboot:08944450	no room for it (command: 10 bytes, slot 7; command: 10 cells, limit 7); the full wording is in docs/long-text.tsv
+eboot:08944504	no room for it (command_prompt: 40 bytes, slot 27); the full wording is in docs/long-text.tsv
+eboot:08944520	no room for it (command_prompt: 35 bytes, slot 15); the full wording is in docs/long-text.tsv
+eboot:08944544	no room for it (button: 8 bytes, slot 7; button: 8 cells, limit 6); the full wording is in docs/long-text.tsv
+eboot:08946FB0	no room for it (system: 21 bytes, slot 19); the full wording is in docs/long-text.tsv
+eboot:089404F0	no room for it (bestiary: 20 cells, limit 19; bestiary: 40 bytes, slot 31); the full wording is in docs/long-text.tsv
+eboot:08940510	no room for it (bestiary: 23 cells, limit 19; bestiary: 43 bytes, slot 35); the full wording is in docs/long-text.tsv
+eboot:089419F4	no room for it (battle: 37 bytes, slot 31); the full wording is in docs/long-text.tsv
+eboot:08941A64	no room for it (battle: 28 bytes, slot 7); the full wording is in docs/long-text.tsv
+eboot:089434D0	no room for it (battle_voice: 16 bytes, slot 15); the full wording is in docs/long-text.tsv
+eboot:089434F4	no room for it (battle_voice: 18 cells, limit 16); the full wording is in docs/long-text.tsv
+eboot:08944368	no room for it (command_prompt: 30 bytes, slot 23); the full wording is in docs/long-text.tsv
+eboot:08944420	no room for it (command_prompt: 12 bytes, slot 7); the full wording is in docs/long-text.tsv
+eboot:08944ACC	no room for it (battle: 26 bytes, slot 23); the full wording is in docs/long-text.tsv
+eboot:08944CA8	no room for it (battle: 20 bytes, slot 15); the full wording is in docs/long-text.tsv
+eboot:08944E2C	no room for it (battle: 41 bytes, slot 27; battle: 60 cells, limit 58); the full wording is in docs/long-text.tsv
+tables:04639B	no room for it (help: 29 cells, limit 19); the full wording is in docs/long-text.tsv
+tables:0463FF	no room for it (help: 28 cells, limit 19); the full wording is in docs/long-text.tsv
+tables:04ED29	no room for it (help: 30 cells, limit 19); the full wording is in docs/long-text.tsv
+tables:04F5A6	no room for it (help: 20 cells, limit 19); the full wording is in docs/long-text.tsv
+tables:044938	no room for it (help: 28 cells, limit 19); the full wording is in docs/long-text.tsv
+tables:044988	no room for it (help: 26 cells, limit 19); the full wording is in docs/long-text.tsv
+tables:0449D4	no room for it (help: 26 cells, limit 19); the full wording is in docs/long-text.tsv
+tables:044A20	no room for it (help: 26 cells, limit 19); the full wording is in docs/long-text.tsv
+tables:044A6C	no room for it (help: 26 cells, limit 19); the full wording is in docs/long-text.tsv
+tables:0479E3	no room for it (help: 25 cells, limit 19); the full wording is in docs/long-text.tsv
+tables:04A77D	no room for it (help: 25 cells, limit 19); the full wording is in docs/long-text.tsv
+tables:04B3DB	no room for it (help: 42 cells, limit 19); the full wording is in docs/long-text.tsv
+tables:04C96B	no room for it (help: 24 cells, limit 19); the full wording is in docs/long-text.tsv
+tables:04CD65	no room for it (help: 20 cells, limit 19); the full wording is in docs/long-text.tsv
+tables:04F86A	no room for it (help: 30 cells, limit 19); the full wording is in docs/long-text.tsv
+sol03:0987B8	no room for it (doesn't fit 1 rows of 46); the full wording is in docs/long-text.tsv
+sol03:09881B	no room for it (doesn't fit 1 rows of 46); the full wording is in docs/long-text.tsv
+sol03:0981F0	no room for it (doesn't fit 1 rows of 46); the full wording is in docs/long-text.tsv
+sol03:0986CD	no room for it (doesn't fit 1 rows of 46); the full wording is in docs/long-text.tsv
+sol03:098765	no room for it (doesn't fit 1 rows of 46); the full wording is in docs/long-text.tsv
+sol04:09EF59	the spoken line now opens with the choice's words
+sol00:05435C	the check counts neighboring color spans as one; one span covers both phrases
+sol00:04B117	the line is right; only the label in our speaker table is wrong

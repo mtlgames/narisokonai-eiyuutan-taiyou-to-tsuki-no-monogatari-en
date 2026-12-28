@@ -1,0 +1,182 @@
+"""Independent reviews by the review agent (docs/decisions.md D8: codex), and the gate over them.
+
+    python -X utf8 tools/review.py batch b052+b053 b054 ...   review merged batches (+ joins batches in one report):
+                                                  work/review/<b052+b053>.txt (pairs) and .md (report)
+    python -X utf8 tools/review.py story [CHAPTER ...]        story pass of chapters without a current verdict
+                                                  (needs work/qa/story/manifest.tsv; writes reports/ and verdicts/)
+    python -X utf8 tools/review.py draft b052 ...             fix_<group>.tsv from the report's suggestions, with old, new and check
+    python -X utf8 tools/review.py apply [b052 ...]           the same, written at once where the check accepts it and the
+                                                  line is unchanged since (no names: every report without a fix file)
+    python -X utf8 tools/review.py open [b052+b053 ...]       Critical and Important findings not dealt with yet
+    python -X utf8 tools/review.py check                      exit 1 unless every batch has a report and no open finding
+
+A finding is dealt with when its line's English changed after the review, or when docs/review-waived.tsv holds
+"id<TAB>reason". --jobs N runs N reviews at a time (default 3). The reviewer gets everything in its prompt.
+"""
+import re
+import subprocess
+import sys
+from concurrent.futures import ThreadPoolExecutor
+from functools import lru_cache
+from pathlib import Path
+
+import batches
+from skill import SCRIPTS
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / "work/review"
+STORY = ROOT / "work/qa/story"
+WAIVED = ROOT / "docs/review-waived.tsv"
+AGENT = "codex"
+ID = re.compile(r"(?:sol|niko|tables|eboot|plate|sfo)[0-9]*:[^\s|`*,;]+")
+
+
+def read(path):
+    return (ROOT / path).read_text(encoding="utf-8")
+
+
+def rulings():
+    """glossary.md without the generated item table, plus the item rows a text uses."""
+    return read("glossary.md").split("## Items from script/tables.json")[0]
+
+
+def ask(prompt, out):
+    out.parent.mkdir(parents=True, exist_ok=True)
+    run = subprocess.run([sys.executable, "-X", "utf8", f"{SCRIPTS}/review_agent.py", AGENT, "--out", str(out)],
+                         input=prompt, encoding="utf-8", capture_output=True, timeout=1500, cwd=ROOT)
+    good = run.returncode == 0 and "Assessment" in out.read_text(encoding="utf-8")
+    print(f"{out.stem}: {'report' if good else 'FAILED ' + (run.stderr or run.stdout)[-400:]}", flush=True)
+    return good
+
+
+def prompt(brief, name, text, kind):
+    items = [f"{j} -> {e[0]}" for js, e, _ in batches.glossary() for j in js if j and j in text]
+    return "\n\n".join([
+        "Everything you need is in this message; you need no tools and no files. Your last message must be the complete report.",
+        read(brief), "# glossary.md\n" + rulings(), "# Glossary terms in this text\n" + "\n".join(items),
+        read("docs/style-reference.md"), read("docs/synopsis.md").split("## Quest log")[0], f"# {kind}: {name}\n{text}"])
+
+
+def review(group):
+    names = group.split("+")
+    pairs = OUT / f"{group}.txt"
+    batches.pairs(names, pairs)
+    return ask(prompt("docs/reviewer-brief.md", group, pairs.read_text(encoding="utf-8"), "Pairs file"), OUT / f"{group}.md")
+
+
+def tell(name):
+    chapter = STORY / "chapters" / f"{name}.txt"
+    report = STORY / "reports" / f"{name}.md"
+    if not ask(prompt("docs/story-reviewer-brief.md", name, chapter.read_text(encoding="utf-8"), "Chapter file"), report):
+        return False
+    return subprocess.run([sys.executable, "-X", "utf8", f"{SCRIPTS}/qa_gate.py", "verdict", str(report),
+                           str(STORY / "verdicts" / f"{name}.tsv"), "--polish", "docs/polish.md"], cwd=ROOT,
+                          stdin=subprocess.DEVNULL).returncode == 0
+
+
+def findings(report, sections="Critical|Important"):
+    """{id: line} of these sections. A finding reads `id - JP gist - problem - suggested EN`."""
+    found, on = {}, False
+    for line in report.read_text(encoding="utf-8").splitlines():
+        if line.startswith("#"):
+            on = bool(re.match(rf"#+\s*\**({sections})", line))
+        elif on and ID.match(key := re.sub(r"^(?:[-*]|\d+\.)\s+", "", line.strip()).split(" - ")[0].strip("`* ")):
+            ids = re.split(r",\s*|\s+and\s+", key)  # one finding may name several lines, the file on the first only
+            for i in ids:
+                found[i if ":" in i else f"{ids[0].split(':')[0]}:{i}"] = line.strip()
+    return found
+
+
+def suggestions(group):
+    """(id, wording) of every finding in the group's report."""
+    for key, line in findings(OUT / f"{group}.md", "Critical|Important|Minor").items():
+        parts = re.sub(r"^(?:[-*]|\d+\.)\s+", "", line).split(" - ", 3)
+        if len(parts) < 4:
+            print(f"?? {line}")
+        else:
+            yield key, parts[3].strip().strip("`")
+
+
+def draft(group, quiet=False, now=None):
+    """work/review/fix_<group>.tsv: the reviewer's wording for every finding, to read and correct before
+    `batches.py fix`. Prints the old line, the new one and what the check says; quiet: only the rows the check
+    refuses, and leaves those out."""
+    terms, units_ = batches.glossary(), everything()
+    rows = []
+    for key, new in suggestions(group):
+        if key not in units_:
+            print(f"?? {key}: {new}")
+            continue
+        bad = batches.problems(units_[key], new, terms)
+        if not (quiet and bad):
+            rows.append((key, new))
+        if not quiet or bad: print(f"{key} | {units_[key]['jp']}\n   {units_[key].get('en')}\n-> {new}" + (f"\n   !! {bad}" if bad else ""))
+    (OUT / f"fix_{group}.tsv").write_text("".join(f"{k}\t{v}\n" for k, v in rows), encoding="utf-8", newline="\n")
+    print(f"{len(rows)} rows in work/review/fix_{group}.tsv")
+    return rows
+
+
+@lru_cache(None)
+def everything():
+    return {batches.entry_key(e): e for _, entries in batches.unit_docs() for e in entries}
+
+
+def english():
+    return {k: e.get("en") or "" for k, e in everything().items()}
+
+
+def open_findings(groups):
+    now = english()
+    waived = {r.split("\t")[0] for r in WAIVED.read_text(encoding="utf-8").splitlines()} if WAIVED.exists() else set()
+    left = {}
+    for g in groups:
+        hashes = dict(r.split("\t") for r in (OUT / f"{g}.txt.hashes").read_text(encoding="utf-8").splitlines())
+        for key, line in findings(OUT / f"{g}.md").items():
+            if key not in waived and (key not in now or hashes.get(key, batches.digest(now[key])) == batches.digest(now[key])):
+                left[key] = (g, line)
+    return left
+
+
+def reported():
+    """Groups with a finished report (codex creates the file empty when it starts)."""
+    return sorted(p.stem for p in OUT.glob("b*.md") if (OUT / f"{p.stem}.txt.hashes").exists()
+                  and "Assessment" in p.read_text(encoding="utf-8"))
+
+
+def main(args):
+    jobs = int(args.pop(args.index("--jobs") + 1)) if "--jobs" in args else 3
+    args = [a for a in args if a != "--jobs"]
+    if not args:
+        return print(__doc__) or 2
+    kind, names = args[0], args[1:]
+    if kind in ("batch", "story"):
+        if kind == "story" and not names:
+            names = [p.stem for p in sorted((STORY / "chapters").glob("*.txt")) if not (STORY / "verdicts" / f"{p.stem}.tsv").exists()]
+        with ThreadPoolExecutor(jobs) as pool:
+            return 0 if all(list(pool.map(review if kind == "batch" else tell, names))) else 1
+    if kind == "draft":
+        for name in names:
+            draft(name)
+        return 0
+    if kind == "apply":
+        new, now = {}, english()
+        for name in names or [g for g in reported() if not (OUT / f"fix_{g}.tsv").exists()]:
+            hashes = dict(r.split("\t") for r in (OUT / f"{name}.txt.hashes").read_text(encoding="utf-8").splitlines())
+            # a line edited since the review keeps that edit
+            new |= {k: v for k, v in draft(name, True, now) if hashes.get(k) == batches.digest(now[k])}
+        return batches.merge(new, True)
+    if kind == "open":
+        for key, (group, line) in open_findings(names or reported()).items():
+            print(f"[{group}] {line}")
+        return 0
+    if kind == "check":
+        done = {b for g in reported() for b in g.split("+")}
+        missing = [p.stem for p in batches.existing() if p.stem not in done]
+        left = open_findings(reported())
+        print(f"{len(done)} batches reviewed, {len(missing)} without a report {missing[:8]}, {len(left)} open findings {list(left)[:8]}")
+        return 1 if missing or left else 0
+    return print(__doc__) or 2
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

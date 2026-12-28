@@ -24,7 +24,7 @@
    "niko0032:000294"
   ],
   "jp": "邪魔するなら、戦うまでだ！",
-  "en": ""
+  "en": "If you're in our way, then we'll fight you!"
  },
  {
   "id": "niko0032:000C11",
@@ -38,7 +38,7 @@
    "niko0032:000CB9"
   ],
   "jp": "父さんのこと、超えることができたかな…",
-  "en": ""
+  "en": "Did I manage to surpass Dad, I wonder..."
  },
  {
   "id": "niko0032:000CFD",
@@ -65,7 +65,7 @@
    "niko0032:000F72"
   ],
   "jp": "世界樹の実が欲しいだけなのに･･･！",
-  "en": ""
+  "en": "But all we want is a World Tree fruit...!"
  },
  {
   "id": "niko0032:0018FF",
@@ -79,7 +79,7 @@
    "niko0032:001947"
   ],
   "jp": "ごめんなさい…",
-  "en": ""
+  "en": "I'm so sorry..."
  },
  {
   "id": "niko0032:001973",
@@ -106,7 +106,7 @@
    "niko0032:001B0B"
   ],
   "jp": "戦うしかなさそうだな",
-  "en": ""
+  "en": "Looks like fighting's the only way."
  },
  {
   "id": "niko0032:002330",
@@ -120,7 +120,7 @@
    "niko0032:002398"
   ],
   "jp": "後味の悪い戦いだったな",
-  "en": ""
+  "en": "That one left a bad taste."
  },
  {
   "id": "niko0032:0023CC",
@@ -147,7 +147,7 @@
    "niko0032:002652"
   ],
   "jp": "完全に私たちを敵だと思っていますね",
-  "en": ""
+  "en": "It's quite convinced we are the enemy."
  },
  {
   "id": "niko0032:002FDE",
@@ -161,7 +161,7 @@
    "niko0032:003076"
   ],
   "jp": "世界樹の実を護ることができましたね",
-  "en": ""
+  "en": "We have managed to protect the World Tree fruit!"
  },
  {
   "id": "niko0032:0030B6",
@@ -188,7 +188,7 @@
    "niko0032:00333C"
   ],
   "jp": "これが聖獣ヴェルグオルか、興味深い",
-  "en": ""
+  "en": "So this is the sacred beast Velguor. Fascinating."
  },
  {
   "id": "niko0032:003C1E",
@@ -202,7 +202,7 @@
    "niko0032:003C9E"
   ],
   "jp": "聖獣といえどもボクの前ではな",
-  "en": ""
+  "en": "Sacred beast or not, it had me to contend with."
  },
  {
   "id": "niko0032:003CD8",
@@ -229,7 +229,7 @@
    "niko0032:003EF8"
   ],
   "jp": "こうなったら、やるしかないわ",
-  "en": ""
+  "en": "At this point, we've just gotta do it!"
  },
  {
   "id": "niko0032:004258",
@@ -239,7 +239,7 @@
    "niko0032:004258"
   ],
   "jp": "本気で行くわよ！",
-  "en": ""
+  "en": "No more holding back!"
  },
  {
   "id": "niko0032:00480E",
@@ -253,7 +253,7 @@
    "niko0032:0048AE"
   ],
   "jp": "聖獣に勝つなんて私たち強くなったわね",
-  "en": ""
+  "en": "We beat a sacred beast! We've sure gotten strong!"
  },
  {
   "id": "niko0032:0048F0",
@@ -280,7 +280,7 @@
    "niko0032:004AAA"
   ],
   "jp": "話のわかんないヤツね！",
-  "en": ""
+  "en": "You just don't listen, do you!"
  },
  {
   "id": "niko0032:00540A",
@@ -294,7 +294,7 @@
    "niko0032:0054A2"
   ],
   "jp": "やった！　ヴェルグオルを倒したよ！",
-  "en": ""
+  "en": "Yay! We beat Velguor!"
  },
  {
   "id": "niko0032:0054E2",
@@ -321,7 +321,7 @@
    "niko0032:0056CF"
   ],
   "jp": "(゜ロ゜) スゴク怒ッテルヨ",
-  "en": ""
+  "en": "(OoO) it's super mad"
  },
  {
   "id": "niko0032:00602C",
@@ -335,7 +335,7 @@
    "niko0032:00608C"
   ],
   "jp": "p(´⌒｀｡q) ゴメンネ",
-  "en": ""
+  "en": "p(;_;)q i'm sorry"
  },
  {
   "id": "niko0032:0060BE",
@@ -362,7 +362,7 @@
    "niko0032:006322"
   ],
   "jp": "黙ってやられるわけにはいかない！",
-  "en": ""
+  "en": "We shall not go down without a fight!"
  },
  {
   "id": "niko0032:006B5C",
@@ -376,7 +376,7 @@
    "niko0032:006BA4"
   ],
   "jp": "聖獣を退けたか",
-  "en": ""
+  "en": "So we have driven off the sacred beast."
  },
  {
   "id": "niko0032:00D158",
@@ -386,7 +386,7 @@
    "niko0032:00D158"
   ],
   "jp": "#6633CC,1,2,%NT1、実ハ穢サセヌゾ！",
-  "en": ""
+  "en": "#6633CC,1,2,%NT1, you shall not taint the fruit!"
  },
  {
   "id": "niko0032:00D17E",
@@ -397,6 +397,6 @@
    "niko0032:00D1B6"
   ],
   "jp": "#6633CC,1,2,実ヲ穢ス者共ヨ、ソノ罪ヲ思イ知ルガイイ！",
-  "en": ""
+  "en": "#6633CC,1,2,You who taint the fruit, learn what sin you have committed!"
  }
 ]

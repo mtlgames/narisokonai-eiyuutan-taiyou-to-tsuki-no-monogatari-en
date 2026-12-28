@@ -95,8 +95,9 @@ def rebuild(data, table, edits=None):
         for token in tokens(data, start, end, table):
             positions[token[1]] = len(body)
             if token[0] == "text":
-                line = pending.pop(token[1], token[2])
-                body += b"\xfe\xfe" + line + b"\xfe\xfe"
+                # "\n" in an edit starts another row of the same message
+                rows = pending.pop(token[1]).split(b"\n") if token[1] in pending else [token[2]]
+                body += b"".join(b"\xfe\xfe" + row + b"\xfe\xfe" for row in rows)
             else:
                 if token[2] in BRANCH:
                     delta = BRANCH[token[2]]
