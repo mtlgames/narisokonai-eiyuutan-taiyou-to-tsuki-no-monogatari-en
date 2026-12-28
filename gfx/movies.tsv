@@ -1,0 +1,7 @@
+# The narration that scrolls through v7_op_m, v7_op_w and v7_title (the same words, places and times in all three; it is
+# also spoken). Columns: line, JP, EN. `python -X utf8 tools/movies.py build` draws it again.
+1	世界樹に支えられた世界“クラウグラウン”	Kraugraun, a world held up by the World Tree.
+2	世界樹の幹は太陽と月を	The Tree's trunk held the sun and the moon,
+3	根は大地を支え	its roots, the earth,
+4	花や海や山、人や生き物、魔物の区別なく、	and to flowers, seas and mountains, people, beasts and monsters alike,
+5	恵みを与え続けていた。	it gave its blessings without end.

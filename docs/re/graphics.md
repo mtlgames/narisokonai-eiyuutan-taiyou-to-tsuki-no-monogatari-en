@@ -34,9 +34,21 @@ Already English, checked and left alone: 029_0 (damage popups), 1649_0 (HP/MP/Lv
 
 | file | text | action |
 |---|---|---|
-| `v7_op_m`, `v7_op_w`, `v7_title` | scrolling opening narration burned in, 世界樹に支えられた世界“クラウグラウン”... then the logo | English narration (re-encode the video); check by ear whether it is also voiced |
-| `end_roll` | cast cards and staff roll, about 280 s | English credits (D3) |
-| `fin`, `movie_01`, `v7_dragon`, `v7_tako`, `v7_tensei`, `ICON1` | no Japanese on the sampled frames | none; check voices for subtitles |
+| `v7_op_m`, `v7_op_w`, `v7_title` | scrolling opening narration burned in, 世界樹に支えられた世界“クラウグラウン”... then the logo | done: `tools/movies.py`, `gfx/movies.tsv`; logo kept (D5) |
+| `end_roll` | cast cards and staff roll, about 280 s | done: `tools/movies.py`, `gfx/credits.tsv` (D3; `?` in its last column marks a guessed reading of a name) |
+| `v7_tako` | no Japanese on the sampled frames, **but voiced** and without subtitles in the original | done: `tools/movies.py`, `gfx/subtitles.tsv`: two English subtitles (below) |
+| `fin`, `movie_01`, `v7_dragon`, `v7_tensei`, `ICON1` | no Japanese on the sampled frames | none: no speech found (below) |
+
+Voices (speech recognition and spectrograms of every movie's sound on 2026-12-29; nobody has listened to them):
+
+| file | speech | subtitles |
+|---|---|---|
+| `v7_op_m`, `v7_op_w`, `v7_title` | a narrator reads the five lines, 10.8-31 s; the sound is the same in all three | the lines on screen are the subtitles |
+| `v7_tako` | 5.2-7.4 s Cornet, 見つけたわよ！　そこの悪ガキ二人！ (as in `sol00:0AFB3F`, "Found you, you two brats!"); 8.0-10.1 s the children, a scream and 見つかった！ (close to `sol00:0AFAFB`, "Waaah! They found us...!"); 11.8-12.1 s a short sound that could not be made out (Cornet's mouth stays shut; the recogniser gave あれ？, ありゃ and アリア); perhaps wordless cries at 16.1, 25.1 and 31.5 s | the first two lines, `gfx/subtitles.tsv`; the sound at 11.8 s and the cries have none |
+| `end_roll` | the ending theme is sung, about 18-246 s | the original shows no lyrics; none needed |
+| `movie_01`, `v7_dragon`, `v7_tensei` | none found (music and effects) | none |
+| `fin` | silent | none |
+| `ICON1` | has no sound track | none |
 
 ## Not Japanese (decorative pseudo-script, left alone)
 

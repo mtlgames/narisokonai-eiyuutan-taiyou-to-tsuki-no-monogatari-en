@@ -1,0 +1,219 @@
+# Credits of end_roll.pmf. Columns: JP, EN, where, "?" = the reading of a name is a guess (correct EN, then
+# `python -X utf8 tools/movies.py build end_roll`). where: card CC.L = cast card CC, line L (tools/movie_credits.py holds
+# places and times); roll R X = line R of the scrolling staff roll (21 px apart), text from x = X on, or c = centred.
+～ キャスト ～	~ Cast ~	card 00.1
+デニッシュ	Danish	card 01.1
+皆川 純子	Junko Minagawa	card 01.2
+コルネ	Cornet	card 02.1
+亜城 めぐ	Megu Ashiro	card 02.2
+ピーター	Peter	card 03.1
+坂戸 こまつな	Komatsuna Sakado	card 03.2
+プディング	Pudding	card 04.1
+あおき さやか	Sayaka Aoki	card 04.2
+ブレッド	Bread	card 05.1
+小田 久史	Hisafumi Oda	card 05.2
+サヴァラン	Savarin	card 06.1
+田中 繭子	Mayuko Tanaka	card 06.2	?
+マフィン	Muffin	card 07.1
+川原 慶久	Yoshihisa Kawahara	card 07.2
+ロール	Roll	card 08.1
+たかはし 智秋	Chiaki Takahashi	card 08.2
+クロック	Croque	card 09.1
+緑川 光	Hikaru Midorikawa	card 09.2
+パニーニ	Panini	card 10.1
+立野 香菜子	Kanako Tateno	card 10.2
+樹の巫女 フォリア	Folia, Priestess of the Tree	card 11.1
+能登 麻美子	Mamiko Noto	card 11.2
+種の精	Seed Spirit	card 11.3
+大谷 育江	Ikue Otani	card 11.4
+英雄 グラハム	The Hero Graham	card 12.1
+成田 剣	Ken Narita	card 12.2
+風の神官 ゼルフ	Zelf, Priest of Wind	card 12.3
+浜添 伸也	Shinya Hamazoe	card 12.4
+樹の神女 ティリス	Tilis, Oracle of the Tree	card 13.1
+山川 琴美	Kotomi Yamakawa	card 13.2
+水の神女 ナーシャ	Nasha, Oracle of Water	card 13.3
+前田 ゆきえ	Yukie Maeda	card 13.4
+火の神女 カミラ	Camilla, Oracle of Fire	card 13.5
+笠原 あきら	Akira Kasahara	card 13.6
+風の神女 カナ	Kana, Oracle of Wind	card 13.7
+山本 小百合	Sayuri Yamamoto	card 13.8
+樹の神官 ジョキア	Jokia, Priest of the Tree	card 14.1
+麻生 智久	Tomohisa Aso	card 14.2
+水の神官 アラネイ	Aranei, Priest of Water	card 14.3
+山本 兼平	Kanehira Yamamoto	card 14.4
+火の神官 ホルトー	Holto, Priest of Fire	card 14.5
+緒方 賢一	Kenichi Ogata	card 14.6
+月の神官 レンブル	Remble, Priest of the Moon	card 14.7
+熊谷 勇希	Yuki Kumagai	card 14.8	?
+シュナイダー	Schneider	card 15.1
+岩渕 貴志	Takashi Iwabuchi	card 15.2	?
+その他	Others	card 16.1
+奥原 望	Nozomi Okuhara	card 16.2	?
+野口 裕樹	Hiroki Noguchi	card 16.3	?
+小坪 直幸	Naoyuki Kotsubo	card 16.4	?
+八須賀 孝蔵	Kozo Hachisuga	card 16.5
+井野 結花	Yuka Ino	card 16.6	?
+－スタッフ－	- Staff -	roll 0 c
+リードゲームデザイナー	Lead Game Designer	roll 6 120
+松尾悟郎	Goro Matsuo	roll 7 131
+ゲームデザイナー	Game Designers	roll 10 120
+山本新一（有限会社エグゼクリエイト）	Shinichi Yamamoto (Exe-Create Inc.)	roll 11 131
+佐藤修（有限会社メディアジャグラー）	Osamu Sato (Media Juggler Ltd.)	roll 12 131
+プロジェクトマネージャー	Project Managers	roll 15 120
+松尾悟郎	Goro Matsuo	roll 16 131
+山本新一（有限会社エグゼクリエイト）	Shinichi Yamamoto (Exe-Create Inc.)	roll 17 131
+アシスタントディレクター	Assistant Director	roll 20 120
+島林幸司	Koji Shimabayashi	roll 21 131	?
+テクニカルディレクター	Technical Director	roll 24 120
+よしぞう	Yoshizo	roll 25 131
+アートディレクター	Art Director	roll 28 120
+秀麻呂	Hidemaro	roll 29 131	?
+シナリオ原案	Original Scenario	roll 32 120
+佐藤修（有限会社メディアジャグラー）	Osamu Sato (Media Juggler Ltd.)	roll 33 131
+飯田隆之（有限会社メディアジャグラー）	Takayuki Iida (Media Juggler Ltd.)	roll 34 131
+シナリオライター	Scenario Writers	roll 37 120
+高は車	Kuruma Takaha	roll 38 131	?
+島林幸司	Koji Shimabayashi	roll 39 131	?
+アロエ太朗	Aloe Taro	roll 40 131
+キャラクターデザイナー	Character Designer	roll 43 120
+梅木麻理子（有限会社エグゼクリエイト）	Mariko Umeki (Exe-Create Inc.)	roll 44 131
+～有限会社エグゼクリエイト～	~ Exe-Create Inc. ~	roll 50 c
+プランナー	Planner	roll 55 120
+佐藤修	Osamu Sato	roll 56 131
+バトルプランナー	Battle Planner	roll 59 120
+安村亜希	Aki Yasumura	roll 60 131
+スクリプター	Scripters	roll 63 120
+吉川純次	Junji Yoshikawa	roll 64 131	?
+宅見竜司	Ryuji Takumi	roll 65 131	?
+西村香織	Kaori Nishimura	roll 66 131
+矢内麻奈美（有限会社メディアジャグラー）	Manami Yanai (Media Juggler Ltd.)	roll 67 131	?
+木我信洋（有限会社メディアジャグラー）	Nobuhiro Kiga (Media Juggler Ltd.)	roll 68 131	?
+リードプログラマー	Lead Programmer	roll 71 120
+仁賀正雄	Masao Niga	roll 72 131	?
+プログラマー	Programmers	roll 75 120
+山本新一	Shinichi Yamamoto	roll 76 131
+森下崇	Takashi Morishita	roll 77 131	?
+山口央	Hiroshi Yamaguchi	roll 78 131	?
+岩松浩司（有限会社メディアジャグラー）	Koji Iwamatsu (Media Juggler Ltd.)	roll 79 131	?
+長﨑忠史（有限会社メディアジャグラー）	Tadashi Nagasaki (Media Juggler Ltd.)	roll 80 131	?
+バトルプログラマー	Battle Programmer	roll 83 120
+北林潔（有限会社ナノクラフト）	Kiyoshi Kitabayashi (Nanocraft Ltd.)	roll 84 131	?
+リードデザイナー	Lead Designer	roll 87 120
+亀山信治	Shinji Kameyama	roll 88 131	?
+２Ｄデザイナー	2D Designers	roll 91 120
+梅木麻理子	Mariko Umeki	roll 92 131
+田中佑美	Yumi Tanaka	roll 93 131	?
+３Ｄデザイナー	3D Designers	roll 96 120
+亀山信治	Shinji Kameyama	roll 97 131	?
+元山有希子	Yukiko Motoyama	roll 98 131	?
+高見善行	Yoshiyuki Takami	roll 99 131	?
+鯉住雄介（有限会社ナノクラフト）	Yusuke Koizumi (Nanocraft Ltd.)	roll 100 131	?
+岡野牧人（有限会社ナノクラフト）	Makito Okano (Nanocraft Ltd.)	roll 101 131	?
+齋藤武（有限会社メディアジャグラー）	Takeshi Saito (Media Juggler Ltd.)	roll 102 131	?
+大連座標数碼科技有限公司	Dalian Zuobiao Digital Technology Co., Ltd.	roll 103 131	?
+デバッガー	Debuggers	roll 106 120
+中川翔太	Shota Nakagawa	roll 107 131
+鈴木亜沙子（有限会社メディアジャグラー）	Asako Suzuki (Media Juggler Ltd.)	roll 108 131
+齋藤武（有限会社メディアジャグラー）	Takeshi Saito (Media Juggler Ltd.)	roll 109 131	?
+～アイレムソフトウェアエンジニアリング株式会社～	~ Irem Software Engineering Inc. ~	roll 116 c
+リードプランナー	Lead Planner	roll 121 180
+松尾悟郎	Goro Matsuo	roll 122 191
+プランナー	Planners	roll 125 180
+島林幸司	Koji Shimabayashi	roll 126 191	?
+高は車	Kuruma Takaha	roll 127 191	?
+Ｍａｋｉ　Ｄ．	Maki D.	roll 128 191
+３Ｄデザイナー	3D Designers	roll 131 180
+秀麻呂	Hidemaro	roll 132 191	?
+hiroaki	hiroaki	roll 133 191
+YOSHIO HATAKENAKA	Yoshio Hatakenaka	roll 134 191
+おじさん	Ojisan	roll 135 191
+田代　雅	Masashi Tashiro	roll 136 191	?
+KAZUYUKI ENDO	Kazuyuki Endo	roll 137 191
+おこげ	Okoge	roll 138 191
+蜂	Hachi	roll 139 191	?
+ミナミデ　アイコ	Aiko Minamide	roll 140 191
+Hitomi Matsumoto	Hitomi Matsumoto	roll 141 191
+Chiaya Natsu	Chiaya Natsu	roll 142 191
+テクニカルアドバイザー	Technical Advisor	roll 145 180
+富井大勝	Hirokatsu Tomii	roll 146 191	?
+～サウンド～	~ Sound ~	roll 153 c
+BGM/SE	BGM/SE	roll 158 120
+村田尚司（株式会社multimedia-sound SABRINA）	Takashi Murata (multimedia-sound SABRINA Inc.)	roll 159 131	?
+－エンディング主題歌　「ヴォイス」－	- Ending Theme: "Voice" -	roll 162 c
+作詞	Lyrics	roll 164 140
+斉藤芽衣子	Meiko Saito	roll 164 226
+作曲	Music	roll 165 140
+cruz	cruz	roll 165 226
+編曲	Arrangement	roll 166 140
+東大黒	Daikoku Higashi	roll 166 226	?
+海老原博	Hiroshi Ebihara	roll 167 226
+Vo.	Vocals	roll 168 140
+鎌田純子	Junko Kamada	roll 168 226
+A.Guitar	A. Guitar	roll 169 140
+今川瞬	Shun Imagawa	roll 169 226
+E.Guitar	E. Guitar	roll 170 140
+南部栄作	Eisaku Nanbu	roll 170 226	?
+小越満	Mitsuru Kogoshi	roll 171 226	?
+Piano & Organ	Piano & Organ	roll 172 140
+大迫杏子	Kyoko Osako	roll 173 226	?
+Bass	Bass	roll 174 140
+小山晃一	Koichi Koyama	roll 174 226	?
+Drums	Drums	roll 175 140
+東大黒	Daikoku Higashi	roll 175 226	?
+レコーディング・エンジニア	Recording Engineers	roll 178 120
+東大黒	Daikoku Higashi	roll 179 131	?
+松本直行	Naoyuki Matsumoto	roll 180 131
+ミキシング・エンジニア	Mixing Engineer	roll 183 120
+松本直行	Naoyuki Matsumoto	roll 184 131
+レコーディング・スタジオ	Recording Studios	roll 187 120
+USP	USP	roll 188 131
+ビクター・クリエイティブメディア代官山スタジオ	Victor Creative Media Daikanyama Studio	roll 189 131
+ミキシング・スタジオ	Mixing Studio	roll 191 120
+ビクター・クリエイティブメディア代官山スタジオ	Victor Creative Media Daikanyama Studio	roll 192 131
+サウンドプロデューサー	Sound Producer	roll 195 120
+東大黒	Daikoku Higashi	roll 196 131	?
+サウンドディレクター	Sound Director	roll 199 120
+入江泰枝	Yasue Irie	roll 200 131	?
+サウンドエディター	Sound Editor	roll 203 120
+海老原博	Hiroshi Ebihara	roll 204 131
+～アイレムソフトウェアエンジニアリング株式会社～	~ Irem Software Engineering Inc. ~	roll 211 c
+プロモーション	Promotion	roll 216 120
+城下仁茂	Hitoshige Shiroshita	roll 217 131	?
+パッケージデザイン	Package Design	roll 220 120
+魅ノ龍	Minoryu	roll 221 131	?
+みんこ	Minko	roll 222 131
+hana kumiko	hana kumiko	roll 223 131
+パブリックリレーション	Public Relations	roll 226 120
+まゆみん	Mayumin	roll 227 131
+セールスマネージャー	Sales Manager	roll 230 120
+松尾悟郎	Goro Matsuo	roll 231 131
+セールス	Sales	roll 234 120
+酒井健太	Kenta Sakai	roll 235 131
+MOCHI	MOCHI	roll 236 131
+ゆかり	Yukari	roll 237 131
+MASAYON	MASAYON	roll 238 131
+－スペシャルサンクス－	- Special Thanks -	roll 245 c
+株式会社ソニー・ミュージックコミュニケーションズ	Sony Music Communications Inc.	roll 250 120
+青木健輔	Kensuke Aoki	roll 251 131
+株式会社猿楽庁	Sarugakucho Co., Ltd.	roll 254 120
+多田功一	Koichi Tada	roll 255 131	?
+河久保英子	Eiko Kawakubo	roll 256 131	?
+太田惇之	Atsuyuki Ota	roll 257 131	?
+山崎和行	Kazuyuki Yamazaki	roll 258 131
+横尾健一	Kenichi Yokoo	roll 259 131
+ポールトゥウィン株式会社	Pole To Win Co., Ltd.	roll 262 120
+アイレムソフトウェアエンジニアリング株式会社	Irem Software Engineering Inc.	roll 265 120
+ガルベス	Galvez	roll 266 131
+Co.Ito.Ginta	Co. Ito. Ginta	roll 267 131
+maru	maru	roll 268 131
+偽善者	Gizensha	roll 269 131
+藤澤伸治	Shinji Fujisawa	roll 270 131
+HIROSHI KAWAHARA	Hiroshi Kawahara	roll 271 131
+アドバイザー	Advisor	roll 276 c
+九条一馬	Kazuma Kujo	roll 277 c
+エグゼクティブプロデューサー	Executive Producer	roll 282 c
+松本茂一	Moichi Matsumoto	roll 283 c
+プロデューサー	Producer	roll 288 c
+松尾悟郎	Goro Matsuo	roll 289 c
+アイレムソフトウェアエンジニアリング株式会社	Irem Software Engineering Inc.	roll 296 c

@@ -2,8 +2,9 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translation in progress (phases 0 to 5 passed, 2026-12-29). Every line is in English and reviewed; the story
-  pass and the movies are being finished. `python -X utf8 tools/phase6.py` is the phase's check and says what is left.
+- **Phase:** 7. Insert, fit, check: not started (phases 0 to 6 passed, 2026-12-29). Every line is in English, reviewed and read
+  through as a story; textures, save icons and movies are redrawn. `python -X utf8 tools/phase6.py` re-checks all of it (~30 s; needs the
+  local `work/` and `gfx/out/`). The English text and graphics haven't been looked at in the game yet.
 - **Done:** repo wired; recon (`tools/recon_check.py`, `docs/re/`); debug tool (`docs/re/debug.md`): warp to any event
   (`tools/debug/warp.py`), 48 scenes regenerated with proofs (`tools/debug/regen.py`), string viewer (`tools/debug/show.py`).
   Identity build, extraction (41,225 rows) and marker build passed (`tools/identity.py`, `tools/extract.py check`,
@@ -21,4 +22,5 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Watch for:** EBOOT suffixes share storage. Check the item dictionary against its 16-bit index. The firmware preview uses a synthetic
   slot. Test actual saves, variable expansions, populated magic and skill lists, and all graphics in the English build.
 - **Open bugs:** none.
-- **Waiting on the user:** nothing blocking. Nice to have: the readings of nine staff names marked "?" in `gfx/credits.tsv` are guesses.
+- **Waiting on the user:** nothing blocking. Nice to have: the readings marked "?" in `gfx/credits.tsv` (52 rows, mostly staff names) are
+  guesses. The voices in `v7_tako.pmf` were transcribed by software, not by ear; a short sound at 11.8 s has no subtitle.
