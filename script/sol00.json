@@ -208998,7 +208998,7 @@
    "sol03:09DFA7"
   ],
   "jp": " ",
-  "en": "Obtained the %P1World%P0",
+  "en": " ",
   "dup": "sol00:09D9B3"
  },
  {
@@ -209012,7 +209012,7 @@
    "sol03:09DFAC"
   ],
   "jp": "%P1世界樹の実%P0を手に入れた\\E",
-  "en": "%P1Tree fruit%P0.\\E",
+  "en": "Obtained the %P1World Tree fruit%P0.\\E",
   "dup": "sol00:09D9B3"
  },
  {

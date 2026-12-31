@@ -15602,7 +15602,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "%F1%v前衛",
-  "en": "%F1%vFront Row",
+  "en": "%F1%vFront",
   "bytes": 69
  },
  {
@@ -15611,7 +15611,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "%F1%v後衛",
-  "en": "%F1%vBack Row",
+  "en": "%F1%vBack",
   "bytes": 69
  },
  {

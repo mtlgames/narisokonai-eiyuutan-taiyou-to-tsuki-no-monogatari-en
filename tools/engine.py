@@ -103,6 +103,7 @@ def mult(rs, rt): return rtype(rs, rt, 0, 0, 0x18)
 def mflo(rd): return rtype(0, 0, rd, 0, 0x12)
 def sra(rd, rt, shift): return rtype(0, rt, rd, shift, 3)
 def andi(rt, rs, imm): return itype(12, rs, rt, imm)
+def ori(rt, rs, imm): return itype(13, rs, rt, imm)
 
 
 NOP = 0
@@ -364,6 +365,12 @@ def nickname_space(image):
     for lui_pc, addiu_pc in ((0x0883605C, 0x08836064), (0x0883773C, 0x08837744)):
         image.put(lui_pc, lui(A1, hi), lui(A1, 0x088F), writer="nickname format")
         image.put(addiu_pc, addiu(A1, A1, lo), addiu(A1, A1, 0x67FC), writer="nickname format")
+
+
+def choice_ellipsis(image):
+    """0x08837CB8 skipped appending '…' only when the last 2 bytes equalled Shift-JIS '…' (0x6381).
+    English choices end in ASCII '...' (last 2 bytes 0x2E2E), so match '..' instead to avoid '... …'."""
+    image.put(0x08837CA8, ori(A1, 0, 0x2E2E), 0x7C122E20, writer="choice ellipsis")
 
 
 # ---------------------------------------------------------------- pointers

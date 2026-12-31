@@ -2,40 +2,43 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: not started (phases 0 to 8 passed). `python -X utf8 tools/phase8.py` re-checks all emulator QA gates
-  (~20 s; checks tests/lint/boxes, `jp_scan.py`, smoke, 30-sheet visual-QA gate, 32-chapter story-pass gate, `inkbox_check.py`,
-  and `textcover.py`). `python -X utf8 tools/phase7.py` rebuilds and re-checks the disc/EBOOT diff (~35 s).
-- **Phase 8 QA (passed):**
-  - 30-scene cold-boot EN & JP reference tour (`tools/tour.py`, `work/qa/tour/` vs `work/qa/tour_jp/`), covering title/boot,
-    hero select & Latin OSK, install & No Memory Stick check, real in-game save & cold-boot load, all 3 save icons, field
-    buttons (`1636_0`), core menus, stress inventory/magic/quests/timeline (long months `Twin Leaves`, `Red Leaves`, `Sprout`),
-    shop & bestiary, world map & events, battle commands (`Fight/Defend/Arts/Team Skill`), battle log (`readied Team Skill!`,
-    damage/fall), battle comments, random battle, `"*"` condensed nicknames, stress names, `--zoom 2` dialogue crops across
-    `sol00`–`sol05` + widest lines, all 5 edited movies (`v7_op_m`, `v7_op_w`, `v7_title`, `v7_tako`, `end_roll` incl. `~ Cast ~`,
-    plus unedited movies), and zoomed `1636_0`/`1647_0`/`1648_0` textures + save icons.
-  - Visual QA verdicts (`vqa.py` with `claude:claude-sonnet-5-6`, `docs/visual-qa-brief.md`): 30/30 `ok`, 0 issues, 0 stale,
-    0 unticked polish items. OCR backstop (`ocr_jp.py`): 0 unexplained Japanese frames across all tour shots.
-  - Centred boxes (`tools/inkbox_check.py`): 9/9 system prompts, Yes/No blocks, travel strip, header bar, and OSK prompt pass.
-  - Text coverage (`tools/cover_sweep.py` + `textcover.py`): 22,308/40,962 strings verified directly in PPSSPP (206 from
-    `0x0881E660` tour draw logs + 22,102 stepped through the real dialogue engine), 18,654 waived with per-group reasons in
-    `docs/text_unshown.tsv`, 0 failing.
-  - **Phase 8 fixes landed:** separated nicknames from NPC names with a space (`tools/engine.py` `nickname_space`), uncondensed
-    full-width `Team Skill` in the battle-log copy stub (`0x088B0EC0`), tightened `inventory` limit to 19 in `docs/boxes.tsv` so
-    20-char key items stay clear of `99`, added `Defense` (`tables:0533E9`) to `compare` in `tools/windows.py` to fix
-    `Defense15` overlap on the shop compare panel, shifted Status equipped-item names right by 1 space (`tables:053468`..`053481`)
-    to fix `TrinketNone`, settled 4 chapter-32 Minor polish items and shortened 2 over-17-cell name plates (`The fruit's down!`,
-    `World Tree fruit`), and re-verified chapter 32 (`32/32` story chapters `ok`).
-- **Done:** repo wired; recon (`tools/recon_check.py`, `docs/re/`); debug tool (`docs/re/debug.md`, 48 scenes); identity build;
-  extraction (41,225 rows); marker build; translation & 32-chapter play-order story pass; EBOOT engine patches, redrawn
-  textures/icons/movies, and Phase 7 build verification; Phase 8 full emulator QA, visual-QA verdicts, inkbox, and text coverage.
-- **Next:** phase 9: agent playtests across chapters on the release candidate (`docs/bugs.md`), 4 committed project-page
-  screenshots in `docs/screenshots/`, fill README base/patched hashes & placeholders, wire `tools/release.py` (from
-  `$SKILL/assets/release.py`) and run `python -X utf8 tools/release.py --version 1.0` to build and verify the xdelta3 release zip
-  (never run `gh release create` or change repo visibility).
-- **Open bugs:** none.
+- **Phase:** 9. Release: complete (phases 0 to 9 passed; v1.0 release zip built and verified, ready for the owner to
+  publish). `python -X utf8 tools/release.py --version 1.0 --force` re-runs the full release chain (~1m40s: build,
+  tests/lint/boxes, smoke, `jp_scan.py`, 30-sheet visual-QA & 32-chapter story-pass gates, 4 page screenshots,
+  `textcover.py`, `docs/polish.md` & `docs/bugs.md`, README placeholders, `tools/debug_off.py`, xdelta3 patch, clean
+  re-apply byte-exact comparison, `patchaudit.py`, and zip).
+- **Phase 9 Release (passed):**
+  - **Release artifact:** `release/Narisokonai_Eiyuutan_EN_v1.0.zip` (`Narisokonai_Eiyuutan_EN_v1.0.xdelta` + `README.md`),
+    xdelta3 patch `28.6 MB`, re-applied to a clean dump and verified byte-identical to `build/narisokonai_en.iso`
+    (`718,430,208` bytes, CRC32 `8AFD8D83`, SHA-1 `16304684a1900b06aafa85075a20bd0441589ad6`).
+  - **Patch audit (`patchaudit.py`):** 0.0 MB verbatim original data, signed `~PSP` `EBOOT.BIN`, 34.0 MB carried
+    (within `MAX_CARRY_MB = 36` per D17: 17.2 MB `end_roll.pmf` English credits, 7.9 MB 3 opening narration movies,
+    1.1 MB `v7_tako.pmf` subtitles, 1.3 MB re-signed `EBOOT.BIN`, ~6.5 MB scripts/textures).
+  - **Agent playtests (`tools/playtest.py`, `docs/playtester-brief.md`, `docs/bugs.md`):** 7 turn-by-turn sessions
+    covering every chapter (`ch1_danish` cold boot + OSK + all field menus + battle, `ch1_cornet` cold boot + Dahliadil,
+    `ch2_fire` `sol01`, `ch3_water` `sol02`, `ch4_wind` `sol03`, `ch5_valda` `sol04`, `ch6_blessings` `sol05` + final
+    boss + ending/credits). Fixed all 3 real playtest bugs and waived 2 non-bugs in `docs/bugs.md`:
+    - Choice preview double ellipsis (`... …`) fixed at `0x08837CA8` (`tools/engine.py` `choice_ellipsis`: match ASCII
+      `..` `0x2E2E` instead of Shift-JIS `…`).
+    - Tactics > Formation overlap fixed (`tables:0532CD`/`0532D7` `Front Row`/`Back Row` -> `Front`/`Back`), verified
+      clear of portrait icon and highlight in-game.
+    - Single-line `Obtained the World Tree fruit.` (`sol00:09D9B3`/`09D9B8`), verified centered on one line in-game.
+  - **Post-fix verification:** `tools/phase7.py` passed, Chapter 32 story recheck (`claude:claude-sonnet-5-6`) passed,
+    full 30-scene cold-boot tour re-run on build `16304684` (`30/30 ok`, `qa_gate.py scope` = `0 scenes to re-tour`,
+    `vqa.py --passes 2` on changed sheets, `inkbox_check.py` `9/9 ok`), and 4 project-page screenshots committed in
+    `docs/screenshots/` (`01-title.png`, `02-dialogue.png`, `03-play.png`, `04-menu.png`).
+  - **READMEs:** filled `README.md` (repo) and `docs/release/README.md` (zip template) with translation status table,
+    exact base/patched hashes, PPSSPP-only testing & cold-boot notes, known issues, font credits, and AI disclosure.
+- **Done:** phases 0–9 all passed (`docs/status.json`).
+- **Next:** owner review and optional hardware check on PSP/Vita (Adrenaline), then publish release v1.0 if happy.
+- **Open bugs:** none (`docs/bugs.md` and `docs/polish.md` fully ticked).
 - **Waiting on the user:** nothing blocking.
-  - Still shortened, even condensed: 27 rows in `docs/long-text.tsv` (save titles, a few battle lines and Spirit comments, the
-    shop compare panel's "Magic Atk"/"Magic Def", the "Image" button). Fine as they are, or worth more engine work?
+  - `MAX_CARRY_MB` raised from 16 to 36 in `tools/release.py` (D17) for the 34.0 MB of legitimate translation content
+    (0.0 MB verbatim original; 26.2 MB is the 5 in-place GOP-edited English movies per D3/D5).
+  - Still shortened, even condensed: 27 rows in `docs/long-text.tsv` (save titles, a few battle lines and Spirit comments,
+    the shop compare panel's "Magic Atk"/"Magic Def", the "Image" button). Fine as they are, or worth more engine work?
   - The readings marked "?" in `gfx/credits.tsv` (52 rows, mostly staff names) are guesses.
   - No person has listened to `v7_tako.pmf`: its three subtitles rest on speech recognition and a model that takes sound
     (`docs/re/graphics.md`, Voices); "Huh?" at 11.7 s is a child off screen, which one is not certain.
+  - Tested in PPSSPP only; please boot the patched ISO (`build/narisokonai_en.iso`) on real PSP or Vita (Adrenaline)
+    hardware before publishing if available.

@@ -162,6 +162,7 @@ def executable(blob, pending, log=None):
                               if a in texts and len(texts[a]) > len(fields[a].raw)})
     engine.months(image, homes)
     engine.nickname_space(image)
+    engine.choice_ellipsis(image)
     for pc, before, after in OSK:
         image.put(pc, after, before, writer="name keyboard")
     for old, new, high, low in HEAP:

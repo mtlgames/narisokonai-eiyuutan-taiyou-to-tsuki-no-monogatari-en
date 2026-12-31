@@ -65,3 +65,4 @@ Small things to settle in phase 7 (its gate wants every box ticked). The story p
 - [x] `eboot:08941A64`, `eboot:08941820` / `0894182C` share storage with a suffix: `insert.py` moves a parent that outgrows its
   part and leaves the suffix in its own slot (`tools/audit.py` checks the references). Phase 8 sees the four labels in game.
 - [x] `tables:04F077` - verified in game (`stress_inventory`): "Camilla-sama's Autograph" fits condensed cleanly before the quantity and keeps `-sama` per D1.
+- [x] Phase 9 ch32 recheck build checks (`eboot:08941A64`/`08941A6C`, `08944520`/`08944530`, `08941820`/`08941824`, `0894182C`/`08941830`): already verified by `tools/insert.py` suffix relocation + `tools/audit.py` + `tools/phase7.py` `romdiff.py --writes` (0 problems).

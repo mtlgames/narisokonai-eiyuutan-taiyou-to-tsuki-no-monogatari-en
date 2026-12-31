@@ -541,7 +541,7 @@ def scene_world_map_events(iso, fdir):
     for idx, (tag, start, path) in enumerate([
         ("03_town_guide", "sol00:1146", "3*(6 circle;90 -)"),
         ("04_tutorial", "sol00:914", "4*(6 circle;90 -)"),
-        ("05_item_received", "sol00:215", "3*(6 circle;90 -)"),
+        ("05_item_received", "sol00:215", "3*(6 circle;180 -)"),
         ("06_minigame", "sol04:2028", "12*(6 circle;90 -)"),
         ("07_choice_list", "sol04:2029", "8*(6 circle;230 -)"),
         ("08_choice_rename", "sol01:864", "4*(6 circle;90 -)"),
