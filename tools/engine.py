@@ -295,6 +295,14 @@ def subu(rd, rs, rt):
 def copy_stubs(image, homes):
     """homes: {string address: address of its English}, only for those longer than the Japanese."""
     # Every site is hooked, grown or not: some jump into another's tail, which would copy that other string.
+    # Battle-log copy of Team Skill (0x088B0EC0) has a full 58-cell line: copy the uncondensed text there.
+    plain_team = None
+    if 0x08944450 in homes:
+        at = homes[0x08944450] - BASE
+        raw = bytes(b for b in image.out[at:image.out.index(0, at)] if not 0x10 <= b <= 0x1E)
+        if raw != image.out[at:image.out.index(0, at)]:
+            plain_team = image.alloc(len(raw) + 1)
+            image.write(plain_team, raw + b"\0", "battle log Team Skill")
     sites = {}
     for copy in COPIES:
         if copy[2] != "byte16" or copy[0] in homes:  # byte16 reads past a short string
@@ -312,10 +320,11 @@ def copy_stubs(image, homes):
             require(all(w >> 26 not in (1, 2, 3, 4, 5, 6, 7) for w in old), f"{site:#x}: a jump")
             kept = old
 
-        def stub(at, copies=copies, kept=kept, kind=kind, resume=resume):
+        def stub(at, copies=copies, kept=kept, kind=kind, resume=resume, site=site):
             words = list(kept)
             for string, _, _, reg, off, _ in copies:
-                hi, lo = split(homes.get(string, string))
+                src = plain_team if site == 0x088B0EC0 and plain_team else homes.get(string, string)
+                hi, lo = split(src)
                 words += [lui(T8, hi), addiu(T8, T8, lo)]
                 if reg is None:
                     words += [lui(T9, split(off)[0]), addiu(T9, T9, off & 0xFFFF)]
@@ -345,6 +354,16 @@ def months(image, homes):
     image.put(0x08822FA0, lui(A2, hi), lui(A2, 0x088F))
     image.put(0x08822FAC, addiu(A2, A2, lo), addiu(A2, A2, 0x6EB4))
     image.put(0x08822FC4, j(image.code(load)), j(0x088E6EB8))
+
+
+def nickname_space(image):
+    """Separate a nickname and its NPC name with a space (0x08836064 and 0x08837744 shared 0x088F67FC '%s%s')."""
+    fmt = image.alloc(6)
+    image.write(fmt, b"%s %s\0", "nickname format")
+    hi, lo = split(fmt)
+    for lui_pc, addiu_pc in ((0x0883605C, 0x08836064), (0x0883773C, 0x08837744)):
+        image.put(lui_pc, lui(A1, hi), lui(A1, 0x088F), writer="nickname format")
+        image.put(addiu_pc, addiu(A1, A1, lo), addiu(A1, A1, 0x67FC), writer="nickname format")
 
 
 # ---------------------------------------------------------------- pointers

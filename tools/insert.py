@@ -161,6 +161,7 @@ def executable(blob, pending, log=None):
     engine.copy_stubs(image, {a: homes.get(a, a) for a in copied
                               if a in texts and len(texts[a]) > len(fields[a].raw)})
     engine.months(image, homes)
+    engine.nickname_space(image)
     for pc, before, after in OSK:
         image.put(pc, after, before, writer="name keyboard")
     for old, new, high, low in HEAP:

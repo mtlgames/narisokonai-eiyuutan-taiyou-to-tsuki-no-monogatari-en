@@ -24,14 +24,17 @@ Two places walk strings and both are patched:
 The compiler copied short strings with the Japanese length built in (lwl/lwr/lbu). Each site is replaced by a jump to a
 strcpy. Every listed site is hooked, grown or not: some paths jump into another string's copy tail (quest states into
 "Cleared", "Leader Skill" into "Call Allies"), which would copy the wrong text. `tails` to check when adding a site: any
-jump into the code between a site's string load and the site has to be a hooked site too.
+jump into the code between a site's string load and the site has to be a hooked site too. The battle-log copy of
+"Team Skill" (`0x088B0EC0`) copies an uncondensed copy so it renders at full width in the 58-cell battle log.
 
 `tools/audit.py` follows every reference to a longer string and fails on a read that reaches no hook.
 
-## Moved strings
+## Moved strings and nickname format
 `tbl/reloc.tsv` (`tools/engine.py refs`) lists each string's pointer words and addiu instructions. A string longer than its
 slot moves to a cave, or, when a lui/addiu pair reaches it (same high half needed), into the slots of neighbouring strings
 that only pointer words reach, which move to caves instead. Month names are read from a pointer table (0x08822FA0..).
+`nickname_space` points the two nickname `sprintf` sites (`0x08836064` and `0x08837744`, formerly sharing `%s%s` at
+`0x088F67FC`) at `"%s %s"` in a cave so English nicknames have a space before/after the NPC name.
 
 ## Not patched
 Fields whose full wording still doesn't fit are listed in `docs/long-text.tsv`.

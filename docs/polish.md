@@ -64,3 +64,4 @@ Small things to settle in phase 7 (its gate wants every box ticked). The story p
 - [x] `niko:006552` "Not good enough!" and `eboot:088F6578` "*Cat-Eyed": applied.
 - [x] `eboot:08941A64`, `eboot:08941820` / `0894182C` share storage with a suffix: `insert.py` moves a parent that outgrows its
   part and leaves the suffix in its own slot (`tools/audit.py` checks the references). Phase 8 sees the four labels in game.
+- [x] `tables:04F077` - verified in game (`stress_inventory`): "Camilla-sama's Autograph" fits condensed cleanly before the quantity and keeps `-sama` per D1.

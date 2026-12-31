@@ -15962,7 +15962,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "%iMW",
-  "en": "",
+  "en": " %iMW",
   "bytes": 69
  },
  {
@@ -15971,7 +15971,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "%iMH",
-  "en": "",
+  "en": " %iMH",
   "bytes": 69
  },
  {
@@ -15980,7 +15980,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "%iMA",
-  "en": "",
+  "en": " %iMA",
   "bytes": 69
  },
  {
@@ -15989,7 +15989,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "%iMS",
-  "en": "",
+  "en": " %iMS",
   "bytes": 69
  },
  {
@@ -15998,7 +15998,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "%iMG",
-  "en": "",
+  "en": " %iMG",
   "bytes": 69
  },
  {
@@ -16007,7 +16007,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "%iM1",
-  "en": "",
+  "en": " %iM1",
   "bytes": 69
  },
  {

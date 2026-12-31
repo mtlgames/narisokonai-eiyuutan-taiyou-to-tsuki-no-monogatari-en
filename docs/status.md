@@ -2,37 +2,36 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: not started (phases 0 to 7 passed). `python -X utf8 tools/phase7.py` re-checks the build
-  (~40 s; needs the local `work/` and `gfx/out/`), `tools/phase6.py` the text.
-- **Phase 7 review:** its Critical and Important findings are fixed (nickname marker after "*", two unhooked copies, scale
-  leaks, Japanese left in moved slots, box gate, strict lint, dropped blanks). Phase 7 now also runs `tools/audit.py`
-  (hooks and references), `romdiff.py --writes` on the built EBOOT and `tools/jp_scan.py`. Left as Minor: stale rows in
-  `docs/term-waived.tsv` and `docs/review-waived.tsv`, `engine.find_refs` scanning `addiu` only (the audit covers it).
-  The second review's one finding (stat names narrowing the "%s rose by %d" sentences) is fixed: every condensed line
-  now ends at full width, whatever its group (`tools/condense.py`).
-- **To see in phase 8 too:** a "*" nickname before a name, "No Memory Stick" at save, a timeline date in a long month,
-  "readied Team Skill!" in the battle log, the four Magic Attack/Attack/Defense labels, a "Magic Attack rose by" line in
-  battle or at level up.
-- **Done:** repo wired; recon (`tools/recon_check.py`, `docs/re/`); debug tool (`docs/re/debug.md`): warp to any event
-  (`tools/debug/warp.py`), 48 scenes regenerated with proofs (`tools/debug/regen.py`), string viewer (`tools/debug/show.py`).
-  Identity build, extraction (41,225 rows), marker build, translation and the build with text, graphics and movies.
-- **Engine (phase 7):** condensed text for lines wider than their box, full copies of strings the code copied at a fixed
-  length, moved strings (`docs/re/engine.md`, `tools/engine.py`, `tbl/reloc.tsv`). Seen in the game: menus, shop, status,
-  options, battle commands, book, quests, timeline, field buttons.
-- **Text:** 41,225 rows join into 24,016 units (`tools/units.py`). Fix a line with an id<TAB>English file and
-  `tools/batches.py fix FILE --since none`; then `tools/echo.py` (a spoken line opens with its choice's words).
-- **Reviews (agent: D13):** `tools/review.py`: batch reports in `work/review/`, waived findings in `docs/review-waived.tsv`.
-  Story pass in `work/qa/story/`: 32 chapters in play order. After any script edit run `tools/chapters.py`,
-  `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`, then `tools/review.py recheck CHAPTER`
-  for each stale chapter.
-- **Graphics:** textures and save icons by `tools/gfx.py`, movies by `tools/movies.py` (a full encode takes about 15 minutes;
-  the output in `gfx/out/` is not in git). `tools/build.py` puts both in the ISO.
-- **Next:** phase 8: routes through every scene kind with contact sheets and read-only visual-QA verdicts, stress saves
-  (populated magic and skill lists, long names), an actual save and load, text coverage, agent playtests.
-- **To see in phase 8:** "Leader Skill" in the battle menu (needs a leader with one), the quest states in the guild list,
-  moved strings on bestiary, save and install screens, month names other than the first.
-- **Watch for:** EBOOT suffixes share storage. Check the item dictionary against its 16-bit index. The firmware preview uses a
-  synthetic slot.
+- **Phase:** 9. Release: not started (phases 0 to 8 passed). `python -X utf8 tools/phase8.py` re-checks all emulator QA gates
+  (~20 s; checks tests/lint/boxes, `jp_scan.py`, smoke, 30-sheet visual-QA gate, 32-chapter story-pass gate, `inkbox_check.py`,
+  and `textcover.py`). `python -X utf8 tools/phase7.py` rebuilds and re-checks the disc/EBOOT diff (~35 s).
+- **Phase 8 QA (passed):**
+  - 30-scene cold-boot EN & JP reference tour (`tools/tour.py`, `work/qa/tour/` vs `work/qa/tour_jp/`), covering title/boot,
+    hero select & Latin OSK, install & No Memory Stick check, real in-game save & cold-boot load, all 3 save icons, field
+    buttons (`1636_0`), core menus, stress inventory/magic/quests/timeline (long months `Twin Leaves`, `Red Leaves`, `Sprout`),
+    shop & bestiary, world map & events, battle commands (`Fight/Defend/Arts/Team Skill`), battle log (`readied Team Skill!`,
+    damage/fall), battle comments, random battle, `"*"` condensed nicknames, stress names, `--zoom 2` dialogue crops across
+    `sol00`–`sol05` + widest lines, all 5 edited movies (`v7_op_m`, `v7_op_w`, `v7_title`, `v7_tako`, `end_roll` incl. `~ Cast ~`,
+    plus unedited movies), and zoomed `1636_0`/`1647_0`/`1648_0` textures + save icons.
+  - Visual QA verdicts (`vqa.py` with `claude:claude-sonnet-5-6`, `docs/visual-qa-brief.md`): 30/30 `ok`, 0 issues, 0 stale,
+    0 unticked polish items. OCR backstop (`ocr_jp.py`): 0 unexplained Japanese frames across all tour shots.
+  - Centred boxes (`tools/inkbox_check.py`): 9/9 system prompts, Yes/No blocks, travel strip, header bar, and OSK prompt pass.
+  - Text coverage (`tools/cover_sweep.py` + `textcover.py`): 22,308/40,962 strings verified directly in PPSSPP (206 from
+    `0x0881E660` tour draw logs + 22,102 stepped through the real dialogue engine), 18,654 waived with per-group reasons in
+    `docs/text_unshown.tsv`, 0 failing.
+  - **Phase 8 fixes landed:** separated nicknames from NPC names with a space (`tools/engine.py` `nickname_space`), uncondensed
+    full-width `Team Skill` in the battle-log copy stub (`0x088B0EC0`), tightened `inventory` limit to 19 in `docs/boxes.tsv` so
+    20-char key items stay clear of `99`, added `Defense` (`tables:0533E9`) to `compare` in `tools/windows.py` to fix
+    `Defense15` overlap on the shop compare panel, shifted Status equipped-item names right by 1 space (`tables:053468`..`053481`)
+    to fix `TrinketNone`, settled 4 chapter-32 Minor polish items and shortened 2 over-17-cell name plates (`The fruit's down!`,
+    `World Tree fruit`), and re-verified chapter 32 (`32/32` story chapters `ok`).
+- **Done:** repo wired; recon (`tools/recon_check.py`, `docs/re/`); debug tool (`docs/re/debug.md`, 48 scenes); identity build;
+  extraction (41,225 rows); marker build; translation & 32-chapter play-order story pass; EBOOT engine patches, redrawn
+  textures/icons/movies, and Phase 7 build verification; Phase 8 full emulator QA, visual-QA verdicts, inkbox, and text coverage.
+- **Next:** phase 9: agent playtests across chapters on the release candidate (`docs/bugs.md`), 4 committed project-page
+  screenshots in `docs/screenshots/`, fill README base/patched hashes & placeholders, wire `tools/release.py` (from
+  `$SKILL/assets/release.py`) and run `python -X utf8 tools/release.py --version 1.0` to build and verify the xdelta3 release zip
+  (never run `gh release create` or change repo visibility).
 - **Open bugs:** none.
 - **Waiting on the user:** nothing blocking.
   - Still shortened, even condensed: 27 rows in `docs/long-text.tsv` (save titles, a few battle lines and Spirit comments, the

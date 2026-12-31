@@ -4267,7 +4267,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "盗賊手下%K",
-  "en": "Bandit Henchman%K",
+  "en": "Thief Henchman%K",
   "bytes": 11
  },
  {
@@ -4276,7 +4276,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "盗賊幹部%K",
-  "en": "Bandit Captain%K",
+  "en": "Thief Captain%K",
   "bytes": 11
  },
  {
@@ -4619,7 +4619,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "黄昏の国の門番%K気性が激しい性格",
-  "en": "Hot-tempered guard%Kof the Land of Twilight",
+  "en": "Hot-tempered gatekeeper%Kof the Land of Twilight",
   "bytes": 35
  },
  {
@@ -6862,7 +6862,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "%sは%s%dのダメージを受けた",
-  "en": "%s was %s and took %d damage as a result.",
+  "en": "%s was %s and took %d damage.",
   "bytes": 27
  },
  {

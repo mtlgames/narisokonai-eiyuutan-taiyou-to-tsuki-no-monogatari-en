@@ -16,7 +16,7 @@ stat	px	10	work/qa/marker/stats/status.png	Status x=129..199, reserve remainder 
 equipment	none	14	work/qa/marker/buy/buy.png	Category x=377..475 at 7 px.
 slot	px	5	work/qa/marker/field/equipment.png	x=122..157 before equipped item, 7 px. JP includes fullwidth padding.
 item	px	17	work/qa/marker/buy/buy.png	Shop x=31..150 before price. Also check the shorter of status and bag.
-inventory	px	20	work/qa/marker/bag/inventory.png	x=126..266 before count, 7 px.
+inventory	px	19	work/qa/marker/bag/inventory.png	x=126..259 before 2-digit count at x=266, 7 px.
 equipped	px	18	work/qa/marker/stats/status.png	x=341..467 at 7 px.
 help	px	19	work/qa/marker/buy/buy.png	x=332..465 at 7 px, two rows separated by %K. The stress marker clips.
 item_detail	px	19	work/qa/marker/bag/inventory.png	x=337..470, two rows, same help text.

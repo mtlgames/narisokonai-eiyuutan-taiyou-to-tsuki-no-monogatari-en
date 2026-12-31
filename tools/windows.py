@@ -70,8 +70,8 @@ def group(row):
             return "button_pair"  # behind two arrow icons
         if i == 266:
             return "leader_level"
-        if i in (309, 312):
-            return "compare"  # the shop's before-and-after panel
+        if i in (259, 309, 312):
+            return "compare"  # the shop's before-and-after panel (Defense is shared with status and touches its value at 49 px)
         if i in (23,24,25,71,251,252,314,315,338):
             return "button"
         if i in (26,27,28,29,31,32,45,73):
