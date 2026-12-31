@@ -16,12 +16,9 @@ TABLE_SIZE, SCRIPT_SIZE = 0x9A000, 0x140000
 
 
 def encode(row, text):
-    if row["id"] == "eboot:088F7220" and text == "...":
-        # 08837C64 compares and copies a halfword followed by a NUL.
+    if row["id"] in ("eboot:088F7220", "eboot:08943514") and text == "...":
+        # 08837C64 compares and copies a halfword followed by a NUL; 088A6F58 copies two bytes and ends them.
         text = "…"
-    # A trailing space parts the string from what the game prints after it (the timeline's date); TSVs drop it.
-    if row["id"].startswith("eboot:") and row.get("jp", "").endswith(" ") and not text.endswith(" "):
-        text += " "
     # "%F1P.." and "%F1S.." are codes to the parser, which would eat those letters: a no-op marker parts them.
     text = re.sub(r"(%F\d)(?=[PS][a-z])", "\\1" + condense.RESET, text)
     data = text.replace("[0A]", "\n").encode(row.get("encoding", "cp932"))
@@ -129,8 +126,10 @@ HEAP = (
 )
 
 
-def executable(blob, pending):
+def executable(blob, pending, log=None):
+    """The patched EBOOT. `log`: a list that gets one romdiff.py --writes line per write."""
     out = bytearray(blob)
+    image = engine.Image(out)
     pending = pending.copy()
     for parent, suffix in SUFFIXES.items():
         if suffix-BASE in pending:
@@ -148,15 +147,14 @@ def executable(blob, pending):
             at = SUFFIXES[addr]-BASE
             tail = pending.get(at, blob[at:blob.index(b"\0", at)])
             if raw[n+1:] == tail and tail:
-                out[f.pos:at] = raw[:n+1]
+                image.write(addr, raw[:n+1], "string")
                 continue
         if len(raw) > n:
             require(engine.movable(addr), f"EBOOT {addr:#x}: {len(raw)} bytes, slot {n}")
             moving[addr] = raw
         else:
-            out[f.pos:f.pos+n+1] = raw.ljust(n+1, b"\0")
+            image.write(addr, raw.ljust(n+1, b"\0"), "string")
     require(not pending, "unknown EBOOT edit")
-    image = engine.Image(out)
     engine.condense(image)
     homes = relocate(image, fields, texts, moving)
     copied = {c[0] for c in engine.COPIES}
@@ -164,14 +162,15 @@ def executable(blob, pending):
                               if a in texts and len(texts[a]) > len(fields[a].raw)})
     engine.months(image, homes)
     for pc, before, after in OSK:
-        require(struct.unpack_from("<I", out, pc-BASE)[0] == before, hex(pc))
-        struct.pack_into("<I", out, pc-BASE, after)
+        image.put(pc, after, before, writer="name keyboard")
     for old, new, high, low in HEAP:
         for sites, shift, op in ((high, 16, 15), (low, 0, 13)):
             for pc in sites:
                 word, = struct.unpack_from("<I", blob, pc-BASE)
                 require(word >> 26 == op and word & 65535 == (old >> shift) & 65535, hex(pc))
-                struct.pack_into("<H", out, pc-BASE, (new >> shift) & 65535)
+                image.write(pc, struct.pack("<H", (new >> shift) & 65535), "heap")
+    if log is not None:
+        log += image.log()
     return bytes(out)
 
 
@@ -185,7 +184,7 @@ def relocate(image, fields, texts, moving):
 
     def cave(addr, raw):
         homes[addr] = at = image.alloc(len(raw)+1)
-        image.out[at-BASE:at-BASE+len(raw)+1] = raw+b"\0"
+        image.write(at, raw+b"\0", f"moved {addr:08X}")
 
     pairs = []
     for addr, raw in sorted(moving.items()):
@@ -210,9 +209,16 @@ def relocate(image, fields, texts, moving):
             cave(slot, texts.get(slot, fields[slot].raw))
             engine.repoint(image, slot, homes.pop(slot))
         start, size = run[0], sum(capacity(fields[a])+1 for a in run)
-        image.out[start-BASE:start-BASE+size] = raw.ljust(size, b"\0")
+        image.release(start, size)
+        image.write(start, raw.ljust(size, b"\0"), f"moved {addr:08X}")
         homes[addr] = start
         engine.repoint(image, addr, start)
+    # Nothing reads a moved string's old slot (tools/audit.py): clear the Japanese left in it.
+    for addr, home in homes.items():
+        if addr in moving and home != addr:
+            require(not any(s == addr and p in texts and len(texts[p]) > capacity(fields[p]) and p not in homes
+                            for p, s in SUFFIXES.items()), f"a string runs on into the moved {addr:#x}")
+            image.write(addr, bytes(capacity(fields[addr])+1), "vacated")
     return homes
 
 

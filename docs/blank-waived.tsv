@@ -1,0 +1,2 @@
+id	why the English drops a leading or trailing blank of the Japanese
+eboot:08944544	The blank centres a two-kanji button label; "Instruct" fills the button, and " Instruct" overflows it even at 21/32.

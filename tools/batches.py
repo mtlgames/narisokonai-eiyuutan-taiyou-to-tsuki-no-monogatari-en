@@ -269,6 +269,13 @@ def short_cells():
     return {line.split("\t")[0] for line in path.read_text(encoding="utf-8").splitlines()} if path.exists() else set()
 
 
+@lru_cache(None)
+def blank_waived():
+    """ids in docs/blank-waived.tsv (id, reason): the Japanese blank is padding the English has no room or use for."""
+    path = ROOT / "docs/blank-waived.tsv"
+    return {line.split("\t")[0] for line in path.read_text(encoding="utf-8").splitlines()} if path.exists() else set()
+
+
 def problems(entry, en, terms):
     """Every rule, on one line of English."""
     jp = entry["jp"]
@@ -289,7 +296,8 @@ def problems(entry, en, terms):
     padded = [TOKEN.sub(lambda m: " " if m[0] in PADS else m[0], t) for t in (jp, en)]
     # PADS count only as leading: a centring pad code; trailing pads of a fixed-width field are the build's job
     for side, cut, (j, e) in (("leading", str.lstrip, padded), ("trailing", str.rstrip, (jp, en))):
-        if "rows" not in entry and cut(j, BLANK) != j and cut(e, BLANK) == e:  # a pad the layout needs was lost; an added one centres
+        laid_out = "rows" in entry and (units.is_message(entry) or units.is_plate(entry))  # lay_out() spaces those
+        if not laid_out and entry_key(entry) not in blank_waived() and cut(j, BLANK) != j and cut(e, BLANK) == e:  # a pad the layout needs was lost; an added one centres
             out.append(f"{side} blank differs from the JP")
     if re.search(r"\\u[0-9a-fA-F]{4}", en) or "\t" in en:
         out.append("escape sequence or tab in the English")

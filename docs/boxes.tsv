@@ -12,7 +12,7 @@ hero	none	24	work/qa/marker/type/hero.png	Selection bio x=307..475, 7 px.
 hero_stats	px	23	work/qa/marker/type/hero.png	Two formatted values on the same 168 px line. Leave one blank.
 trait	none	14	work/qa/marker/stats/status.png	Status x=129..227 before the right-aligned value. Long stress label hits number.
 job	none	16	work/qa/marker/stats/status.png	Status x=157..269, 7 px.
-stat	none	10	work/qa/marker/stats/status.png	Status x=129..199, reserve remainder for values.
+stat	px	10	work/qa/marker/stats/status.png	Status x=129..199, reserve remainder for values.
 equipment	none	14	work/qa/marker/buy/buy.png	Category x=377..475 at 7 px.
 slot	px	5	work/qa/marker/field/equipment.png	x=122..157 before equipped item, 7 px. JP includes fullwidth padding.
 item	px	17	work/qa/marker/buy/buy.png	Shop x=31..150 before price. Also check the shorter of status and bag.
@@ -21,8 +21,8 @@ equipped	px	18	work/qa/marker/stats/status.png	x=341..467 at 7 px.
 help	px	19	work/qa/marker/buy/buy.png	x=332..465 at 7 px, two rows separated by %K. The stress marker clips.
 item_detail	px	19	work/qa/marker/bag/inventory.png	x=337..470, two rows, same help text.
 bestiary	px	19	work/qa/marker/monster/entry.png	%Ms0097 selector, x=332..465, two lines.
-quest	none	30	work/qa/marker/journal/journal.png	x=157..367 after the prefix, 7 px.
-guild_title	none	29	work/qa/marker/quests/list.png	x=172..375 after the prefix.
+quest	px	30	work/qa/marker/journal/journal.png	x=157..367 after the prefix, 7 px.
+guild_title	px	29	work/qa/marker/quests/list.png	x=172..375 after the prefix.
 quest_detail	px	37	work/qa/marker/journal/detail.png	Three separate rows x=117..376, 7 px.
 quest_state	none	8	work/qa/marker/quests/list.png	Inline status, reserve 56 px.
 system	px	42	work/qa/marker/type/prompt.png	Centred system prompt x=92..388 at 7 px. Keep one row per message.
@@ -41,9 +41,9 @@ battle	px	58	work/qa/marker/turn/f06.png	Action log x=10..474 at 8 px including 
 battle_voice	self	16	work/qa/marker/battle/step2.png	Bubble x=137..281, 9 px. Wrap starts too late. Reserve bottom right for icon.
 travel	none	52	work/qa/marker/travel/target.png	World map top strip centred at 240, leave 32 px each side.
 button_pair	px	4	work/qa/marker/buy/buy.png	A button hint after two arrow icons: the next icon follows 32 px on.
-leader_level	none	11	work/qa/marker/stats/status.png	Label before the leader level's title.
+leader_level	px	11	work/qa/marker/stats/status.png	Label before the leader level's title.
 compare	px	9	work/qa/marker/buy/buy.png	Label before the before-and-after values, 7 px letters.
-month	none	6	work/qa/marker/book/timeline.png	The date at x=110, 8 px, up to the entry at x=190 (tools/engine.py drops the four-byte array).
+month	px	6	work/qa/marker/book/timeline.png	The date at x=110, 8 px, up to the entry at x=190 (tools/engine.py drops the four-byte array).
 timeline	px	32	work/qa/marker/book/timeline.png	Date prefix then entry from x=190 to scrollbar at x=460, leave 14 px.
 party_comment	none	78	work/qa/marker/comments/scroll4.png	Scrolling queue x=480 to off left, 10 px. 80-byte slot, even pairs.
 battle_comment	none	78	work/qa/marker/comments/scroll4.png	Same queue after colour and speed prefix removal. Check prefixed staging buffer too.

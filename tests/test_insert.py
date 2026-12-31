@@ -47,6 +47,21 @@ def test_shared_slots_and_insert_safety():
         insert.edits([{**row, "en":"x"*79}])
 
 
+@pytest.mark.parametrize("key,group,text,marked", [
+    # the game reads a nickname's "*" at byte 0 to put it before the name
+    ("eboot:088F621C", "nickname", "*Droopy-Eyed", "*\x15Droopy-Eyed\x10"),
+    ("eboot:088F621C", "nickname", "*1Droopy-Eyed", "*1\x15Droopy-Eyed\x10"),
+    # what follows on the same line is at full width again
+    ("eboot:088F6EBE", "month", "Twin Leaves", "\x15Twin Leaves\x10"),
+    ("eboot:08944450", "command", "Team Skill", "\x18Team Skill\x10"),
+    ("tables:0530FF", "slot", "Weapon %iMW", "\x15Weapon \x10%iMW"),
+])
+def test_condense_markers(monkeypatch, key, group, text, marked):
+    monkeypatch.setattr(windows, "group", lambda row: group)
+    monkeypatch.setattr(windows, "views", lambda row: [group])
+    assert condense.mark({"id": key, "box": group}, text, batches.TOKEN) == marked
+
+
 def test_limits_include_expansion_and_views():
     word = {"id":"sol00:0017EA", "jp":"%PN01です\\E", "box":"dialogue"}
     assert not batches.width_problems(word, "%PN01"+"x"*36+"\\E")

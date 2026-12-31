@@ -1,4 +1,4 @@
-"""Independent reviews by the review agent (AGENT; docs/decisions.md D13), and the gate over them.
+"""Independent reviews by the review agent (AGENT; docs/decisions.md D16), and the gate over them.
 
     python -X utf8 tools/review.py batch b052+b053 b054 ...   review merged batches (+ joins batches in one report):
                                                   work/review/<b052+b053>.txt (pairs) and .md (report)
@@ -31,7 +31,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "work/review"
 STORY = ROOT / "work/qa/story"
 WAIVED = ROOT / "docs/review-waived.tsv"
-AGENT = "antigravity:gemini-4-neon-high"
+AGENT = "claude:claude-sonnet-5-6"
 ID = re.compile(r"(?:sol|niko|tables|eboot|plate|sfo)[0-9]*:[^\s|`*,;]+")
 
 

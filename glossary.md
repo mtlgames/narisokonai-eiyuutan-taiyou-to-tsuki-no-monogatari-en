@@ -456,7 +456,7 @@ No official English exists for this game and no earlier patch was found: the spe
 | 原石 | Raw Gemstone | | | |
 | バルガニークの天然水 | Balganique Water | | | |
 | 煎じ薬 | Herbal Brew | | | |
-| 神女カミラ様のサイン | Camilla-sama's autograph / Camilla Autograph | | in dialogue always the first; the item's label (20 cells) has the short one until phase 7 (docs/long-text.tsv) | |
+| 神女カミラ様のサイン | Camilla-sama's autograph | | | |
 | 赤と緑のキノコ | Red-Green Mushroom | | | |
 | 赤と黄色のキノコ | Red-Yellow Mushroom | | | |
 | 紫と白のキノコ | Lilac-White Mushroom | | | |

@@ -61,3 +61,6 @@ Small things to settle in phase 7 (its gate wants every box ticked). The story p
 
 - [x] 05435C 06A28C 0B85D0 0B866A 0BC36D 0C4EC8 09B7E8: applied, reworded where the suggestion was too long.
 - [x] Youthful nicknames, the bestiary run-on, "Never grow lax!", "Need %s more" and "Set Orders": applied.
+- [x] `niko:006552` "Not good enough!" and `eboot:088F6578` "*Cat-Eyed": applied.
+- [x] `eboot:08941A64`, `eboot:08941820` / `0894182C` share storage with a suffix: `insert.py` moves a parent that outgrows its
+  part and leaves the suffix in its own slot (`tools/audit.py` checks the references). Phase 8 sees the four labels in game.

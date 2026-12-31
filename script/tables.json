@@ -15908,7 +15908,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "武器　",
-  "en": "Weapon",
+  "en": "Weapon ",
   "bytes": 69
  },
  {
@@ -15917,7 +15917,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "頭部　",
-  "en": "Head",
+  "en": "Head ",
   "bytes": 69
  },
  {
@@ -15926,7 +15926,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "胴部　",
-  "en": "Body",
+  "en": "Body ",
   "bytes": 69
  },
  {
@@ -15935,7 +15935,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "盾　　",
-  "en": "Shield",
+  "en": "Shield ",
   "bytes": 69
  },
  {
@@ -15944,7 +15944,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "足部　",
-  "en": "Feet",
+  "en": "Feet ",
   "bytes": 69
  },
  {
@@ -15953,7 +15953,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "装飾　",
-  "en": "Trinket",
+  "en": "Trinket ",
   "bytes": 69
  },
  {
@@ -16826,7 +16826,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "　　クエスト　　",
-  "en": "    Quests",
+  "en": "    Quests    ",
   "bytes": 69
  },
  {

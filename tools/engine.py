@@ -65,6 +65,9 @@ COPIES = [
     # the delay slot of the call that follows stores byte 16 of the Japanese: give it the English one
     (0x088F37F8, 0x08809C18, "byte16", S4, 0, None),
     (0x088F37F8, 0x0880B354, "byte16", A2, 0, None),
+    # "No Memory Stick": 37 bytes copied into a 256-byte line buffer
+    (0x08946FC4, 0x088B93C4, 2, S1, -0x3124, 0x088B9994),
+    (0x08946FC4, 0x088B9448, 2, S1, -0x3124, 0x088B94FC),
 ]
 
 
@@ -113,17 +116,39 @@ def split(addr):
 # ---------------------------------------------------------------- the image
 
 class Image:
+    """The EBOOT being patched. Every write goes through here: no two may overlap, unless the first was released."""
+
     def __init__(self, out):
         self.out = out
+        self.original = bytes(out)
+        self.writes = {}        # file offset: (length, writer)
         self.free = [list(c) for c in CAVES]
 
     def word(self, addr):
         return struct.unpack_from("<I", self.out, addr - BASE)[0]
 
-    def put(self, addr, word, before=None):
+    def write(self, addr, data, writer):
+        off, n = addr - BASE, len(data)
+        clash = [w for at, (size, w) in self.writes.items() if at < off + n and off < at + size]
+        require(not clash, f"{writer} at {addr:#x} overwrites {clash[:3]}")
+        self.writes[off] = n, writer
+        self.out[off:off + n] = data
+
+    def release(self, addr, n):
+        """The slots in [addr, addr+n) are about to be reused: forget what was written there."""
+        off = addr - BASE
+        for at in [at for at, (size, _) in self.writes.items() if off <= at and at + size <= off + n]:
+            del self.writes[at]
+
+    def log(self):
+        """Lines for romdiff.py --writes."""
+        return [f"{at:06X} {self.original[at:at+n].hex()} {bytes(self.out[at:at+n]).hex()} {writer}"
+                for at, (n, writer) in sorted(self.writes.items()) if n]
+
+    def put(self, addr, word, before=None, writer="code"):
         if before is not None:
             require(self.word(addr) == before, f"{addr:#x}: {self.word(addr):#010x}, expected {before:#010x}")
-        struct.pack_into("<I", self.out, addr - BASE, word)
+        self.write(addr, struct.pack("<I", word), writer)
 
     def alloc(self, size):
         """Word-aligned space of `size` bytes in a cave (best fit)."""
@@ -342,11 +367,11 @@ def movable(addr):
 def repoint(image, old, new):
     words, pairs = refs()[old]
     for at in words:
-        image.put(at, new, old)
+        image.put(at, new, old, writer="pointer")
     for at in pairs:
         w = image.word(at)
         require(w >> 26 == 9 and w & 0xFFFF == old & 0xFFFF and split(old)[0] == split(new)[0], f"pair at {at:#x}")
-        image.put(at, w & 0xFFFF0000 | new & 0xFFFF)
+        image.put(at, w & 0xFFFF0000 | new & 0xFFFF, writer="addiu")
 
 
 def find_refs():

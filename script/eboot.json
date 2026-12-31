@@ -1828,7 +1828,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*吊目の",
-  "en": "*Sharp-Eyed",
+  "en": "*Cat-Eyed",
   "bytes": 7
  },
  {
@@ -2368,7 +2368,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "%s月%02d日 ",
-  "en": "%s %02d",
+  "en": "%s %02d ",
   "bytes": 11
  },
  {
@@ -3799,7 +3799,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "小さな見た目とは%K裏腹にかなり凶悪　",
-  "en": "It looks small, but%Kis truly vicious",
+  "en": "It looks small, but%Kis truly vicious ",
   "bytes": 39
  },
  {
@@ -6205,7 +6205,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": " 行 動",
-  "en": "Action",
+  "en": " Action",
   "bytes": 7
  },
  {

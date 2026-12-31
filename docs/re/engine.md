@@ -6,7 +6,8 @@ Addresses are load addresses: file offset + 0x08803000. `work/eboot.elf` is the 
 ## Condensed text
 A byte 0x10..0x1E in a string is a marker: what follows is drawn at that many 32nds of its width (0x10: normal). It is
 neither drawn nor advanced over. `tools/condense.py` adds it per line, only where a line is wider than its box, and never in
-dialogue, choices, names or save data. Never below 21/32; 0x1B is skipped (the engine uses it for the ellipsis).
+dialogue, choices, names or save data. Never below 21/32. A nickname's marker goes after its "*": the game reads byte 0.
+A field the game follows with more text ends with 0x10, and so does a slot label before `%iM` draws the item's name.
 
 Two places walk strings and both are patched:
 - String drawer 0x08805108 (glyph-cache indices): marker check at 0x08805200, advances at 0x088051BC and 0x0880526C,
@@ -16,13 +17,16 @@ Two places walk strings and both are patched:
 
 ## Parser traps
 - After `%F1` the parser reads "P.." and "S.." as codes of its own: `insert.encode` puts a 0x10 between them.
-- A trailing space in an EBOOT format string ("%s %02d ") parts it from what follows; TSVs drop it, `insert.encode` restores it.
+- A trailing space in a format string ("%s %02d ") parts it from what follows: the script keeps it, `batches.py lint` asks
+  for every leading or trailing blank of the Japanese (waivers: `docs/blank-waived.tsv`).
 
 ## Inline string copies (engine.COPIES)
 The compiler copied short strings with the Japanese length built in (lwl/lwr/lbu). Each site is replaced by a jump to a
 strcpy. Every listed site is hooked, grown or not: some paths jump into another string's copy tail (quest states into
 "Cleared", "Leader Skill" into "Call Allies"), which would copy the wrong text. `tails` to check when adding a site: any
 jump into the code between a site's string load and the site has to be a hooked site too.
+
+`tools/audit.py` follows every reference to a longer string and fails on a read that reaches no hook.
 
 ## Moved strings
 `tbl/reloc.tsv` (`tools/engine.py refs`) lists each string's pointer words and addiu instructions. A string longer than its
