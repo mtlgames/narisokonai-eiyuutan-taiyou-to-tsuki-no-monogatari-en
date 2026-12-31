@@ -3388,7 +3388,7 @@
    "sol04:09CE03"
   ],
   "jp": "実が落とされた！",
-  "en": "The fruit's down!"
+  "en": "The fruit was knocked down!"
  },
  {
   "id": "sol04:09C101",
@@ -6606,7 +6606,7 @@
    "sol04:0A0DF3"
   ],
   "jp": "世界樹の実…",
-  "en": "World Tree fruit"
+  "en": "World Tree fruit..."
  },
  {
   "id": "sol04:09F83F",
@@ -17902,7 +17902,7 @@
    "sol04:0ADF54"
   ],
   "jp": "%S~16%PN05ちゃん、えらい！　たしかに",
-  "en": "%S~16Good job, %PN05-chan"
+  "en": "%S~16Nice, %PN05-chan!"
  },
  {
   "id": "sol04:0ADF8C",
@@ -18106,7 +18106,7 @@
    "sol04:0AE34C"
   ],
   "jp": "%S~36そうよ～！　%PN06ちゃんの",
-  "en": "%S~36Yeaaah! %PN06-chan!"
+  "en": "%S~36Yes! %PN06-chan's..."
  },
  {
   "id": "sol04:0AE37E",
@@ -28271,7 +28271,7 @@
    "sol04:0BC36D"
   ],
   "jp": "フン！　何を恐れる！　食料となる生き血もなく、",
-  "en": "Hmph! What is there to fear!? They have",
+  "en": "Hmph! What's to fear!? They feed on fresh",
   "dup": "sol04:0BC36D"
  },
  {
@@ -28282,7 +28282,7 @@
    "sol04:0BC39F"
   ],
   "jp": "15年の長きに渡って封じ込められていたのだ",
-  "en": "been shut in for 15 long years with no blood",
+  "en": "blood, and they've been sealed away from",
   "dup": "sol04:0BC36D"
  },
  {
@@ -28293,7 +28293,7 @@
    "sol04:0BC3CB"
   ],
   "jp": "すでに死に絶えたに決まっておるではないか！\\E",
-  "en": "to feed on! They have surely died out by now!\\E",
+  "en": "it for 15 years! Surely they are all dead!\\E",
   "dup": "sol04:0BC36D"
  },
  {
@@ -35924,7 +35924,7 @@
    "sol04:0C4EC8"
   ],
   "jp": "フォリア様、お疲れ様です！",
-  "en": "Folia-sama, you have my respect! %PN10,",
+  "en": "Folia-sama, thank you for your hard work!",
   "dup": "sol04:0C4EC8"
  },
  {
@@ -35935,7 +35935,7 @@
    "sol04:0C4EE6"
   ],
   "jp": "%PN10、私がいない時は、常に油断せず",
-  "en": "when I am not there, never let down your",
+  "en": "%PN10, when I am away, never drop",
   "dup": "sol04:0C4EC8"
  },
  {
@@ -35946,7 +35946,7 @@
    "sol04:0C4F0D"
   ],
   "jp": "しっかりフォリア様を守るのだぞ\\E",
-  "en": "guard, and see that you protect her well.\\E",
+  "en": "your guard. Protect Folia-sama well.\\E",
   "dup": "sol04:0C4EC8"
  },
  {

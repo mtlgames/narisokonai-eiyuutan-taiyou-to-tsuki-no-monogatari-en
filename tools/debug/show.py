@@ -56,7 +56,7 @@ def show(boxes, iso, out, names):
     try:
         game.new_game()
         game.inject(event(boxes))
-        game.play("6 circle;60 -")  # closes the merchant's box
+        game.play("180 -;6 circle;60 -")  # closes the merchant's box, once it has typed out
         with open(f"{out}/shown.tsv", "w", encoding="utf-8") as log:
             for i, name in enumerate(names):
                 game.play("180 -")  # the box types its text out

@@ -17,3 +17,4 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | [paks.md](paks.md) | `.pak.gz` table and compression, `phead.pak`, texture extraction | verified |
 | [graphics.md](graphics.md) | every picture and movie with Japanese, and what to do with it | static sweep; marker tour pending |
 | [debug.md](debug.md) | warps, scene list, string viewer, screen proofs | verified |
+| [engine.md](engine.md) | EBOOT patches: condensed text, string copies, moved strings | verified in the emulator |

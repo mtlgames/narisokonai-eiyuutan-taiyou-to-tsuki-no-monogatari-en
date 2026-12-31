@@ -7,6 +7,7 @@ import pytest
 
 sys.path.append(str(Path(__file__).resolve().parents[1] / "tools"))
 import batches
+import condense
 import insert
 import scr
 from textfields import BASE, Field
@@ -55,7 +56,10 @@ def test_limits_include_expansion_and_views():
     quest = {"id":"tables:000001","box":"quest","jp":"依頼"}
     assert batches.limit_label(quest) == "29"
     assert not batches.width_problems(quest,"X"*29)
-    assert batches.width_problems(quest,"X"*30)
+    # past the box's cells a line is drawn condensed (tools/condense.py), until no scale fits it
+    assert condense.scale(29, "quest", 29) == 32
+    assert condense.scale(30, "quest", 29) < 32
+    assert batches.width_problems(quest,"X"*60)
     assert not batches.needs_english({"box":"digits","jp":"９"})
     assert "speaker" == windows.group({"id":next(iter(windows.speakers())), "box":"dialogue"})
 

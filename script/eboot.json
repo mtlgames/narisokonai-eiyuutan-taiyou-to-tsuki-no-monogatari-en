@@ -32,7 +32,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "%v保存には%W003KB以上の空き容量が必要です",
-  "en": "%vSaving needs %W003KB or more free space.",
+  "en": "%vSaving requires at least %W003KB of free space.",
   "bytes": 43
  },
  {
@@ -811,7 +811,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "未解決",
-  "en": "Pending",
+  "en": "Unsolved",
   "bytes": 7
  },
  {
@@ -892,7 +892,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "%%vキャンセル料 %d SOLを支払い､",
-  "en": "%%vPay the %d SOL canceling fee",
+  "en": "%%vPay the %d SOL cancellation fee",
   "bytes": 31
  },
  {
@@ -910,7 +910,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "タイム %d秒　のこり %d秒",
-  "en": "Time: %d sec  Left: %d sec",
+  "en": "Time: %d seconds  Left: %d seconds",
   "bytes": 27
  },
  {
@@ -964,7 +964,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "未修得",
-  "en": "Unknown",
+  "en": "Not Learned",
   "bytes": 7
  },
  {
@@ -1018,7 +1018,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*たれ目の",
-  "en": "*Droopy",
+  "en": "*Droopy-Eyed",
   "bytes": 11
  },
  {
@@ -1027,7 +1027,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*キツネ目の",
-  "en": "*Foxy",
+  "en": "*Fox-Eyed",
   "bytes": 11
  },
  {
@@ -1072,7 +1072,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*そばかすの",
-  "en": "*Dotted",
+  "en": "*Freckled",
   "bytes": 11
  },
  {
@@ -1144,7 +1144,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*大口の",
-  "en": "*Loud",
+  "en": "*Big-Mouthed",
   "bytes": 7
  },
  {
@@ -1216,7 +1216,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*色男な",
-  "en": "*Sleek",
+  "en": "*Dashing",
   "bytes": 7
  },
  {
@@ -1270,7 +1270,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*ャoカスの",
-  "en": "*Dotted",
+  "en": "*Freckled",
   "bytes": 11
  },
  {
@@ -1297,7 +1297,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*ゲジ眉の",
-  "en": "*Bushy",
+  "en": "*Thick-Browed",
   "bytes": 11
  },
  {
@@ -1351,7 +1351,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*丸顔",
-  "en": "*Round",
+  "en": "*Round-Faced",
   "bytes": 7
  },
  {
@@ -1378,7 +1378,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*美声の",
-  "en": "*Vocal",
+  "en": "*Fine-Voiced",
   "bytes": 7
  },
  {
@@ -1414,7 +1414,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*垂目の",
-  "en": "*Saggy",
+  "en": "*Droopy-Eyed",
   "bytes": 7
  },
  {
@@ -1423,7 +1423,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*猫好き",
-  "en": "*Catty",
+  "en": "*Cat-Loving",
   "bytes": 7
  },
  {
@@ -1432,7 +1432,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*犬好き",
-  "en": "*Doggy",
+  "en": "*Dog-Loving",
   "bytes": 7
  },
  {
@@ -1468,7 +1468,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*歌う",
-  "en": "*Lyric",
+  "en": "*Singing",
   "bytes": 7
  },
  {
@@ -1495,7 +1495,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*裸足の",
-  "en": "*Bare",
+  "en": "*Barefoot",
   "bytes": 7
  },
  {
@@ -1612,7 +1612,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*丸顔の",
-  "en": "*Round",
+  "en": "*Round-Faced",
   "bytes": 7
  },
  {
@@ -1630,7 +1630,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*鼻高",
-  "en": "*Nosy",
+  "en": "*Long-Nosed",
   "bytes": 7
  },
  {
@@ -1666,7 +1666,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*若作り",
-  "en": "*Spry",
+  "en": "*Youthful",
   "bytes": 7
  },
  {
@@ -1675,7 +1675,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*福耳",
-  "en": "*Lucky",
+  "en": "*Big-Lobed",
   "bytes": 7
  },
  {
@@ -1684,7 +1684,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*小顔な",
-  "en": "*Dinky",
+  "en": "*Small-Faced",
   "bytes": 7
  },
  {
@@ -1711,7 +1711,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*たぬき顔",
-  "en": "*Cuddly",
+  "en": "*Tanuki-Faced",
   "bytes": 11
  },
  {
@@ -1720,7 +1720,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*福耳な",
-  "en": "*Lucky",
+  "en": "*Big-Lobed",
   "bytes": 7
  },
  {
@@ -1747,7 +1747,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*茶色い目の",
-  "en": "*Hazel",
+  "en": "*Brown-Eyed",
   "bytes": 11
  },
  {
@@ -1756,7 +1756,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*青い目の",
-  "en": "*Azure",
+  "en": "*Blue-Eyed",
   "bytes": 11
  },
  {
@@ -1765,7 +1765,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*困り顔",
-  "en": "*Upset",
+  "en": "*Worried",
   "bytes": 7
  },
  {
@@ -1828,7 +1828,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*吊目の",
-  "en": "*Sharp",
+  "en": "*Sharp-Eyed",
   "bytes": 7
  },
  {
@@ -1855,7 +1855,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*福耳の",
-  "en": "*Lucky",
+  "en": "*Big-Lobed",
   "bytes": 7
  },
  {
@@ -1873,7 +1873,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*鼻高い",
-  "en": "*Nosy",
+  "en": "*Long-Nosed",
   "bytes": 7
  },
  {
@@ -1891,7 +1891,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*二重の",
-  "en": "*Dewy",
+  "en": "*Double-Lidded",
   "bytes": 7
  },
  {
@@ -1909,7 +1909,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*キツネ顔の",
-  "en": "*Foxy",
+  "en": "*Fox-Faced",
   "bytes": 11
  },
  {
@@ -1927,7 +1927,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*細目の",
-  "en": "*Sly",
+  "en": "*Narrow-Eyed",
   "bytes": 7
  },
  {
@@ -1936,7 +1936,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*犬好きな",
-  "en": "*Doggy",
+  "en": "*Dog-Loving",
   "bytes": 11
  },
  {
@@ -1945,7 +1945,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*猫好きな",
-  "en": "*Catty",
+  "en": "*Cat-Loving",
   "bytes": 11
  },
  {
@@ -1972,7 +1972,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*たぬき顔の",
-  "en": "*Cuddly",
+  "en": "*Tanuki-Faced",
   "bytes": 11
  },
  {
@@ -2098,7 +2098,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*一重の",
-  "en": "*Keen",
+  "en": "*Monolidded",
   "bytes": 7
  },
  {
@@ -2125,7 +2125,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*白い歯の",
-  "en": "*Toothy",
+  "en": "*White-Toothed",
   "bytes": 11
  },
  {
@@ -2215,7 +2215,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*若作りな",
-  "en": "*Spry",
+  "en": "*Youthful",
   "bytes": 11
  },
  {
@@ -2260,7 +2260,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "*武器好き",
-  "en": "*Armed",
+  "en": "*Weapon-Loving",
   "bytes": 11
  },
  {
@@ -2692,7 +2692,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "芽の",
-  "en": "Grow",
+  "en": "Sprout",
   "bytes": 4
  },
  {
@@ -2701,7 +2701,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "双葉",
-  "en": "Twin",
+  "en": "Twin Leaves",
   "bytes": 4
  },
  {
@@ -2737,7 +2737,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "花の",
-  "en": "Posy",
+  "en": "Bloom",
   "bytes": 4
  },
  {
@@ -2764,7 +2764,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "紅葉",
-  "en": "Fall",
+  "en": "Red Leaves",
   "bytes": 4
  },
  {
@@ -2773,7 +2773,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "実の",
-  "en": "Ripe",
+  "en": "Fruit",
   "bytes": 4
  },
  {
@@ -2926,7 +2926,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "大工系",
-  "en": "Builder",
+  "en": "Carpenter",
   "bytes": 7
  },
  {
@@ -2989,7 +2989,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "盾",
-  "en": "Shd",
+  "en": "Shield",
   "bytes": 3
  },
  {
@@ -3538,7 +3538,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "元海賊の船長の怨念%K夜に船を徘徊する",
-  "en": "Vengeful captain%Khaunts ship nightly",
+  "en": "Vengeful pirate captain%Khaunts the ship nightly",
   "bytes": 39
  },
  {
@@ -3556,7 +3556,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "体中がコケに覆わた%Kゴーレム",
-  "en": "Golem covered%Kin moss all over",
+  "en": "Golem completely%Kcovered in moss",
   "bytes": 31
  },
  {
@@ -3592,7 +3592,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "音無く忍び寄り    %K毒牙で敵を仕留める",
-  "en": "Creeps up silently;%Kvenom fangs kill",
+  "en": "Creeps up silently and%Kkills with venom fangs",
   "bytes": 39
  },
  {
@@ -3646,7 +3646,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "鋭い牙が特徴%K狙われたら注意",
-  "en": "Sharp fangs. Don't%Kbe its prey",
+  "en": "Sharp fangs. Beware%Kif it targets you!",
   "bytes": 31
  },
  {
@@ -3673,7 +3673,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "相手を毒で麻痺させ%K血を吸おうとする",
-  "en": "Numbs prey by venom%Kto suck its blood",
+  "en": "Paralyzes prey with%Kvenom to suck blood",
   "bytes": 39
  },
  {
@@ -3808,7 +3808,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "月の神殿を守る%K聖なる獣",
-  "en": "Moon Temple's%Kholy guard",
+  "en": "Holy beast guarding%Kthe Moon Temple",
   "bytes": 27
  },
  {
@@ -3934,7 +3934,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "戦士姿の巨大トカゲ%K自慢の盾で防御する",
-  "en": "Big lizard warrior%Kproud of its shield",
+  "en": "Big lizard warrior%Kblocks with its shield",
   "bytes": 39
  },
  {
@@ -4096,7 +4096,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "怪力がじまんだが%K足は遅い",
-  "en": "Strong and proud%Kbut slow",
+  "en": "Proud of its might%Kbut slow on its feet",
   "bytes": 27
  },
  {
@@ -4168,7 +4168,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "ダイバー姿の魚人%K美脚が自慢",
-  "en": "Fishman diver;%Kvain about legs",
+  "en": "Fishman diver%Kproud of its lovely legs",
   "bytes": 31
  },
  {
@@ -4204,7 +4204,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "上半身が女性の魔物%K寄る人を誘惑する",
-  "en": "Woman above; tempts%Kall who come near",
+  "en": "Woman from the waist up;%Klures passersby",
   "bytes": 39
  },
  {
@@ -4267,7 +4267,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "盗賊手下%K",
-  "en": "Henchman%K",
+  "en": "Bandit Henchman%K",
   "bytes": 11
  },
  {
@@ -4276,7 +4276,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "盗賊幹部%K",
-  "en": "Captain%K",
+  "en": "Bandit Captain%K",
   "bytes": 11
  },
  {
@@ -4303,7 +4303,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "風の神官の分身",
-  "en": "Priest's Double",
+  "en": "Wind Priest's Double",
   "bytes": 15
  },
  {
@@ -4384,7 +4384,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "迷いの森の主で%K巨大な魔物",
-  "en": "Huge lord of%KLost Woods",
+  "en": "Huge lord of%Kthe Lost Woods",
   "bytes": 27
  },
  {
@@ -4402,7 +4402,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "水の神官アラネイの%K使い魔　主人を守る",
-  "en": "Priest Aranei's%Kguardian familiar",
+  "en": "Water Priest Aranei's%Kguardian familiar",
   "bytes": 39
  },
  {
@@ -4438,7 +4438,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "既に穢れていた種%K魔物化してしまった",
-  "en": "Seed, long tainted,%Know a monster",
+  "en": "Already tainted,%Kthe seed became a monster",
   "bytes": 39
  },
  {
@@ -4474,7 +4474,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "火の神官%K",
-  "en": "Priest%K",
+  "en": "Fire Priest%K",
   "bytes": 11
  },
  {
@@ -4610,7 +4610,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "黄昏の国の門番%K心優しい性格",
-  "en": "Land of Twilight%Kkind gateman",
+  "en": "Kind gatekeeper of%Kthe Land of Twilight",
   "bytes": 31
  },
  {
@@ -4619,7 +4619,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "黄昏の国の門番%K気性が激しい性格",
-  "en": "Land of Twilight%Kfierce gateman",
+  "en": "Hot-tempered guard%Kof the Land of Twilight",
   "bytes": 35
  },
  {
@@ -4628,7 +4628,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "水の神官%K",
-  "en": "Priest%K",
+  "en": "Water Priest%K",
   "bytes": 11
  },
  {
@@ -4646,7 +4646,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "風の神官%K",
-  "en": "Priest%K",
+  "en": "Wind Priest%K",
   "bytes": 11
  },
  {
@@ -4916,7 +4916,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "魔法攻撃力",
-  "en": "Mag",
+  "en": "Magic Attack",
   "bytes": 11
  },
  {
@@ -4934,7 +4934,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "魔法防御力",
-  "en": "Res",
+  "en": "Magic Defense",
   "bytes": 11
  },
  {
@@ -5141,7 +5141,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "%sは仲間技%%C1%s%%C0を覚えた！",
-  "en": "%s got Team Skill %%C1%s%%C0!",
+  "en": "%s learned the Team Skill %%C1%s%%C0!",
   "bytes": 31
  },
  {
@@ -5177,7 +5177,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "リーダー経験値を%d獲得した",
-  "en": "Leader: Got %d experience.",
+  "en": "Gained %d leader experience.",
   "bytes": 27
  },
  {
@@ -5402,7 +5402,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "油断するなよ！",
-  "en": "Stay sharp, now",
+  "en": "Stay sharp, now!",
   "bytes": 15
  },
  {
@@ -5636,7 +5636,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "どんな敵にも　　　油断はするな",
-  "en": "No foe is weak!",
+  "en": "Never grow lax!",
   "bytes": 31
  },
  {
@@ -5708,7 +5708,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "呆ける",
-  "en": "Daze",
+  "en": "Space Out",
   "bytes": 7
  },
  {
@@ -5717,7 +5717,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "リーダー技",
-  "en": "Leader",
+  "en": "Leader Skill",
   "bytes": 11
  },
  {
@@ -5762,7 +5762,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "仲間を呼ぶ",
-  "en": "Call",
+  "en": "Call Allies",
   "bytes": 11
  },
  {
@@ -5926,7 +5926,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "その仲間技は使えません",
-  "en": "Can't use Team Skill.",
+  "en": "You can't use that Team Skill.",
   "bytes": 23
  },
  {
@@ -5998,7 +5998,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "どの敵",
-  "en": "Enemy?",
+  "en": "Which enemy?",
   "bytes": 7
  },
  {
@@ -6043,7 +6043,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "仲間技",
-  "en": "Team",
+  "en": "Team Skill",
   "bytes": 7
  },
  {
@@ -6169,7 +6169,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "あと%s人で技が%%K発動します",
-  "en": "This skill needs%%K%s more",
+  "en": "Need %s more%%Kto use this skill.",
   "bytes": 27
  },
  {
@@ -6178,7 +6178,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "状態異常なので%K命令できません！",
-  "en": "Can't%Korder!",
+  "en": "Status ailment!%KCan't give orders!",
   "bytes": 35
  },
  {
@@ -6196,7 +6196,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": " 指 示",
-  "en": "Direct",
+  "en": "Instruct",
   "bytes": 7
  },
  {
@@ -6457,7 +6457,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "水の使い魔を召喚した！",
-  "en": "called Water Familiar!",
+  "en": "summoned a Water Familiar!",
   "bytes": 23
  },
  {
@@ -6673,7 +6673,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "呪いが解けた",
-  "en": "broke the curse",
+  "en": "is free of the curse",
   "bytes": 15
  },
  {
@@ -6862,7 +6862,7 @@
   "storage": "nul",
   "encoding": "cp932",
   "jp": "%sは%s%dのダメージを受けた",
-  "en": "%s, %s, took %d damage",
+  "en": "%s was %s and took %d damage as a result.",
   "bytes": 27
  },
  {

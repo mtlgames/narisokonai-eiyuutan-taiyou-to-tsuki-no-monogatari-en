@@ -3480,7 +3480,7 @@
    "sol05:0043B8"
   ],
   "jp": "半人前だった冒険者の旅もこれで終わり",
-  "en": "So ends the journey of a once half-baked",
+  "en": "So ends a once half-baked adventurer's",
   "dup": "sol00:0039CB"
  },
  {
@@ -3496,7 +3496,7 @@
    "sol05:0043E0"
   ],
   "jp": "さぁ、世界樹の転生を見届けよう",
-  "en": "adventurer. Let's see the World Tree reborn.",
+  "en": "journey. Let's see the World Tree reborn. When",
   "dup": "sol00:0039CB"
  },
  {
@@ -3512,7 +3512,7 @@
    "sol05:004402"
   ],
   "jp": "準備ができたら、月の神官に話しかけよう",
-  "en": "When we're ready, let's go to the moon priest.",
+  "en": "we're ready, let's talk to the moon priest.",
   "dup": "sol00:0039CB"
  },
  {
@@ -3543,7 +3543,7 @@
    "sol05:004476"
   ],
   "jp": "%r邪竜を英雄と共に倒した（？）",
-  "en": "%rBeat evil dragon with a hero (?)"
+  "en": "%rBeat the evil dragon with the hero (?)"
  },
  {
   "id": "sol00:003AB9",
@@ -3573,7 +3573,7 @@
    "sol05:0044D4"
   ],
   "jp": "%r親の仇といわれ命を狙われた",
-  "en": "%rShe tried to avenge her parents"
+  "en": "%rSomeone tried to kill me to avenge their parents"
  },
  {
   "id": "sol00:003B15",
@@ -3753,7 +3753,7 @@
    "sol05:0046CD"
   ],
   "jp": "%r世界樹の実が落ちてきた",
-  "en": "%rWorld Tree fruit came falling"
+  "en": "%rWorld Tree fruit came falling down"
  },
  {
   "id": "sol00:003D0A",
@@ -3858,7 +3858,7 @@
    "sol05:00481B"
   ],
   "jp": "%r火の巫女%PN09様と出会った",
-  "en": "%rMet priestess %PN09-sama"
+  "en": "%rMet %PN09-sama, fire priestess"
  },
  {
   "id": "sol00:003E5B",
@@ -4203,7 +4203,7 @@
    "sol05:004C02"
   ],
   "jp": "%r巫女カティアの裏切りを暴いた",
-  "en": "%rExposed traitor priestess Katia"
+  "en": "%rExposed the priestess Katia's betrayal"
  },
  {
   "id": "sol00:004245",
@@ -4233,7 +4233,7 @@
    "sol05:004C66"
   ],
   "jp": "%r占いくじの神託を受けた",
-  "en": "%rFortune Slip gave divine message"
+  "en": "%rReceived a divine message from the Fortune Slip"
  },
  {
   "id": "sol00:0042A3",
@@ -122916,7 +122916,7 @@
    "sol05:054D49"
   ],
   "jp": "逆にいうとリーダーの責任は重大！",
-  "en": "On the other hand, the leader's",
+  "en": "A leader bears a heavy burden!",
   "dup": "sol00:05435C"
  },
  {
@@ -122932,7 +122932,7 @@
    "sol05:054D6D"
   ],
   "jp": "戦闘で%P1リーダーが死んだら%P0",
-  "en": "responsibility is huge! If %P1the leader%P0",
+  "en": "If %P1the leader dies in battle,%P0",
   "dup": "sol00:05435C"
  },
  {
@@ -122948,7 +122948,7 @@
    "sol05:054D8F"
   ],
   "jp": "%P1冒険は終わり%P0になってしまうわ！\\E",
-  "en": "%P1dies in battle, the adventure is over%P0!\\E",
+  "en": "%P1the adventure is over%P0!\\E",
   "dup": "sol00:05435C"
  },
  {
@@ -147004,7 +147004,7 @@
    "sol05:06AC79"
   ],
   "jp": "階段を下りて港の反対側の方向へ……\\E",
-  "en": "Down, away from the port...\nTake the stairs, then head away from it......\\E"
+  "en": "Down, away from the port...\nTake the stairs down and head that way......\\E"
  },
  {
   "id": "sol00:06A360",

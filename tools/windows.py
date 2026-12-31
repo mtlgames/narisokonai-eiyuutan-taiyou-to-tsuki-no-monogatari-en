@@ -4,6 +4,9 @@ from pathlib import Path
 import json
 import re
 
+import condense
+import engine
+
 ROOT = Path(__file__).resolve().parents[1]
 BOXES = ROOT/"docs/boxes.tsv"
 SPEAKERS = ROOT/"tbl/speakers.txt"
@@ -63,6 +66,12 @@ def group(row):
         i = table_indices()[key]
         if "%X" in row["jp"]:
             return "menu_list"
+        if i == 23:
+            return "button_pair"  # behind two arrow icons
+        if i == 266:
+            return "leader_level"
+        if i in (309, 312):
+            return "compare"  # the shop's before-and-after panel
         if i in (23,24,25,71,251,252,314,315,338):
             return "button"
         if i in (26,27,28,29,31,32,45,73):
@@ -163,9 +172,10 @@ def problems(row, en, token):
     if not added and len(lines) > len(display(row.get("jp",""), token).split("\n")):
         result.append("extra line in a fixed field")
     longest = max(map(cells, lines))
-    if longest > maximum:
+    if condense.scale(longest, box, maximum) is None:
         result.append(f"{box}: {longest} cells, limit {maximum}")
     if row.get("storage"):
+        stored = condense.mark(row, en, token)
         n = row.get("bytes")
         if row["storage"] == "suffix":
             n = len(row["jp"].encode("cp932")) | 3
@@ -174,10 +184,12 @@ def problems(row, en, token):
             if addr in SUFFIXES:
                 n = SUFFIXES[addr]-addr-1
                 tail = shared(SUFFIXES[addr])
-                if tail and en.encode("cp932", "replace")[n+1:] == tail:
+                if tail and stored.encode("cp932", "replace")[n+1:] == tail:
                     n = None  # ends in the very text stored there, as the Japanese did
+            if engine.movable(addr):
+                n = 127  # tools/insert.py moves it and its pointers when it outgrows its slot
         try:
-            size = len(en.replace("[0A]", "\n").encode(row["encoding"]))
+            size = len(stored.replace("[0A]", "\n").encode(row["encoding"]))
         except UnicodeEncodeError:
             return result + ["character outside " + row["encoding"]]
         if n is not None and size > n:

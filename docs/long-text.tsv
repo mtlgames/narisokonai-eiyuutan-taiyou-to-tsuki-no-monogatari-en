@@ -1,100 +1,15 @@
 id	jp	now	wanted
-eboot:088F33B8	%v保存には%W003KB以上の空き容量が必要です	%vSaving needs %W003KB or more free space.	%vSaving requires at least %W003KB of free space.
 eboot:088F34B4	%vスリープモードに移行したため	%vSleep Mode was entered, so	%vThe system entered Sleep Mode, so
 eboot:088F34D4	%v処理が中断されました	%vthe process stopped.	%vthe process was interrupted.
 eboot:088F48C4	なりそこない英雄譚～太陽と月の物語～[0A]のインストールデータです	Narisokonai Eiyuutan[0A]This is the install data.	Narisokonai Eiyuutan: Taiyou to Tsuki no Monogatari[0A]Install data
 eboot:088F4938	なりそこない英雄譚～太陽と月の物語～[0A]のシステムデータです	Narisokonai Eiyuutan[0A]This is the system data.	Narisokonai Eiyuutan: Taiyou to Tsuki no Monogatari[0A]System data
 eboot:088F4990	なりそこない英雄譚～太陽と月の物語～	Narisokonai Eiyuutan	Narisokonai Eiyuutan: Taiyou to Tsuki no Monogatari
-eboot:088F6148	%%vキャンセル料 %d SOLを支払い､	%%vPay the %d SOL canceling fee	%%vPay the %d SOL cancellation fee
-eboot:088F6194	タイム %d秒　のこり %d秒	Time: %d sec  Left: %d sec	Time: %d seconds  Left: %d seconds
-eboot:088F61D4	未修得	Unknown	Not Learned
-eboot:088F621C	たれ目の	Droopy	Droopy-Eyed
-eboot:088F6228	キツネ目の	Foxy	Fox-Eyed
-eboot:088F6264	そばかすの	Dotted	Freckled
-eboot:088F62BC	大口の	Loud	Big-Mouthed
-eboot:088F6314	色男な	Sleek	Dashing
-eboot:088F6350	ャoカスの	Dotted	Freckled
-eboot:088F636C	ゲジ眉の	Bushy	Bushy-Browed
-eboot:088F63A4	丸顔	Round	Round-Faced
-eboot:088F63BC	美声の	Vocal	Sweet-Voiced
-eboot:088F63DC	垂目の	Saggy	Droopy-Eyed
-eboot:088F63E4	猫好き	Catty	Cat-Loving
-eboot:088F63EC	犬好き	Doggy	Dog-Loving
-eboot:088F6414	歌う	Lyric	Singing
-eboot:088F642C	裸足の	Bare	Barefoot
-eboot:088F64A4	丸顔の	Round	Round-Faced
-eboot:088F64B8	鼻高	Nosy	Long-Nosed
-eboot:088F64D8	若作り	Spry	Youthfully Dressed
-eboot:088F64E0	福耳	Lucky	Big-Lobed
-eboot:088F64E8	小顔な	Dinky	Small-Faced
-eboot:088F6500	たぬき顔	Cuddly	Tanuki-Faced
-eboot:088F650C	福耳な	Lucky	Big-Lobed
-eboot:088F6528	茶色い目の	Hazel	Brown-Eyed
-eboot:088F6534	青い目の	Azure	Blue-Eyed
-eboot:088F6540	困り顔	Upset	Worried
-eboot:088F6578	吊目の	Sharp	Upturned-Eyed
-eboot:088F6594	福耳の	Lucky	Big-Lobed
-eboot:088F65A4	鼻高い	Nosy	Long-Nosed
-eboot:088F65B4	二重の	Dewy	Double-Lidded
-eboot:088F65C4	キツネ顔の	Foxy	Fox-Faced
-eboot:088F65DC	細目の	Sly	Narrow-Eyed
-eboot:088F65E4	犬好きな	Doggy	Dog-Loving
-eboot:088F65F0	猫好きな	Catty	Cat-Loving
-eboot:088F6610	たぬき顔の	Cuddly	Tanuki-Faced
-eboot:088F6688	一重の	Keen	Single-Lidded
-eboot:088F66A4	白い歯の	Toothy	White-Toothed
-eboot:088F6704	若作りな	Spry	Youthfully Dressed
-eboot:088F6734	武器好き	Armed	Weapon-Loving
-eboot:088F6EB9	芽の	Grow	Sprout
-eboot:088F6EBE	双葉	Twin	Twin Leaves
-eboot:088F6ED2	花の	Posy	Bloom
-eboot:088F6EE1	紅葉	Fall	Red Leaves
-eboot:088F6EE6	実の	Ripe	Fruit
-eboot:088F7634	大工系	Builder	Carpenter
-eboot:088F767C	盾	Shd	Shield
-eboot:0893F570	元海賊の船長の怨念%K夜に船を徘徊する	Vengeful captain%Khaunts ship nightly	Pirate captain's%Kvengeful ghost haunts the ship at night
-eboot:0893F5B8	体中がコケに覆わた%Kゴーレム	Golem covered%Kin moss all over	Golem completely%Kcovered in moss
-eboot:0893F650	音無く忍び寄り    %K毒牙で敵を仕留める	Creeps up silently;%Kvenom fangs kill	Creeps up silently%Kand kills with venomous fangs
-eboot:0893F738	鋭い牙が特徴%K狙われたら注意	Sharp fangs. Don't%Kbe its prey	Sharp fangs. Beware%Kif it targets you!
-eboot:0893F79C	相手を毒で麻痺させ%K血を吸おうとする	Numbs prey by venom%Kto suck its blood	Paralyzes prey with%Kvenom to suck blood
-eboot:0893F9D0	月の神殿を守る%K聖なる獣	Moon Temple's%Kholy guard	Holy beast guarding%Kthe Moon Temple
-eboot:0893FBC8	戦士姿の巨大トカゲ%K自慢の盾で防御する	Big lizard warrior%Kproud of its shield	Big lizard warrior%Kblocks with its shield
-eboot:0893FE6C	怪力がじまんだが%K足は遅い	Strong and proud%Kbut slow	Proud of its might%Kbut slow on its feet
-eboot:0893FF9C	ダイバー姿の魚人%K美脚が自慢	Fishman diver;%Kvain about legs	Fishman diver%Kproud of its lovely legs
-eboot:0894002C	上半身が女性の魔物%K寄る人を誘惑する	Woman above; tempts%Kall who come near	Woman from the waist up%Klures passersby
-eboot:08940140	盗賊手下%K	Henchman%K	Bandit Henchman%K
-eboot:0894014C	盗賊幹部%K	Captain%K	Bandit Captain%K
-eboot:089401A4	風の神官の分身	Priest's Double	Wind Priest's Double
-eboot:089402B8	迷いの森の主で%K巨大な魔物	Huge lord of%KLost Woods	Huge lord of%Kthe Lost Woods
-eboot:089402FC	水の神官アラネイの%K使い魔　主人を守る	Priest Aranei's%Kguardian familiar	Water Priest Aranei's%Kguardian familiar
-eboot:08940394	既に穢れていた種%K魔物化してしまった	Seed, long tainted,%Know a monster	Already tainted,%Kthe seed became a monster
-eboot:0894042C	火の神官%K	Priest%K	Fire Priest%K
-eboot:089404F0	黄昏の国の門番%K心優しい性格	Land of Twilight%Kkind gateman	Kind gatekeeper of%Kthe Land of Twilight
-eboot:08940510	黄昏の国の門番%K気性が激しい性格	Land of Twilight%Kfierce gateman	Hot-tempered guard%Kof the Land of Twilight
-eboot:08940534	水の神官%K	Priest%K	Water Priest%K
-eboot:08940568	風の神官%K	Priest%K	Wind Priest%K
 eboot:08940618	魔攻撃　%W802　 魔防御　%W902	Magic   %W802  Resist  %W902	Magic Attack %W802  Magic Defense %W902
-eboot:08941820	魔法攻撃力	Mag	Magic Attack
-eboot:0894182C	魔法防御力	Res	Magic Defense
-eboot:089419F4	%sは仲間技%%C1%s%%C0を覚えた！	%s got Team Skill %%C1%s%%C0!	%s learned the Team Skill %%C1%s%%C0!
-eboot:08941A64	リーダー経験値を%d獲得した	Leader: Got %d experience.	Gained %d leader experience.
-eboot:089434D0	油断するなよ！	Stay sharp, now	Stay sharp, now!
 eboot:089434F4	俺の命を力に代えて	Life for power!	My life for power!
 eboot:08943734	神女さま！ラブ！　あた～～～っく！！	Oracle! Looove!!	Lady Oracle! Looove Attaaack!!
-eboot:08943784	どんな敵にも　　　油断はするな	No foe is weak!	Underestimate no foe!
+eboot:08943784	どんな敵にも　　　油断はするな	Never grow lax!	Underestimate no foe!
 eboot:089437E0	私が出るまでも　　ないわね…	Beneath me...	You hardly need me...
 eboot:08943824	神女様、私に力を！	O Oracle, aid me	Lady Oracle, lend me strength!
-eboot:0894415C	呆ける	Daze	Space Out
-eboot:08944164	リーダー技	Leader	Leader Skill
-eboot:08944368	その仲間技は使えません	Can't use Team Skill.	You can't use that Team Skill.
-eboot:08944420	どの敵	Enemy?	Which enemy?
-eboot:08944450	仲間技	Team	Team Skill
-eboot:08944504	あと%s人で技が%%K発動します	This skill needs%%K%s more	Need %s more allies%%Kto use this skill.
-eboot:08944520	状態異常なので%K命令できません！	Can't%Korder!	Status ailment!%KCan't give orders!
-eboot:08944544	 指 示	Direct	Instruct
-eboot:08944ACC	水の使い魔を召喚した！	called Water Familiar!	summoned a Water Familiar!
-eboot:08944CA8	呪いが解けた	broke the curse	is free of the curse
-eboot:08944E2C	%sは%s%dのダメージを受けた	%s, %s, took %d damage	%s was %s and took %d damage as a result.
 eboot:08946FB0	%v書込み禁止です	%vis protected.	%vis write-protected.
 niko0000:00F566	%NT1よ　心の声を聞きながら、なぜ私の思いが解らぬ？	%NT1! You hear the voice of the heart! Can't you see how I feel?	%NT1! You hear the voice of the heart! Why can't you understand how I feel?
 niko0042:00F5ED	%NT0よ　心の声を聞きながら、なぜ私の思いが解らぬ？	%NT0! You hear the voice of the heart! Can't you see how I feel?	%NT0! You hear the voice of the heart! Why can't you understand how I feel?
@@ -102,62 +17,12 @@ niko0043:00F4E6	%NT1よ　心の声を聞きながら、なぜ私の思いが解
 niko:00BCFD	革命万歳革命万歳革命万歳	Hail the revolution! Hail the revolution! Hail the revolution!	Long live the revolution! Long live the revolution! Long live the revolution!
 niko:00F439	忘れないで、忘れないで、忘れないで、忘れないで、忘れないで、忘れないで	Don't forget, don't forget, don't forget, don't forget me...	Don't forget, don't forget, don't forget, don't forget, don't forget, don't forget me...
 plate:『心の声』…？	『心の声』…？	Heart's voice...?	'The voice of the heart'...?
-plate:実が落とされた！	実が落とされた！	The fruit's down!	The fruit was knocked down!
 plate:心の声の呪い…	心の声の呪い…	Heart-Voice Curse	The curse of the voice of the heart...
-sol00:003A89	邪竜を英雄と共に倒した（？）	Beat evil dragon with a hero (?)	Beat the evil dragon with the hero (?)
-sol00:003AE7	親の仇といわれ命を狙われた	She tried to avenge her parents	Someone tried to kill me for allegedly killing their parents
-sol00:003CE0	世界樹の実が落ちてきた	World Tree fruit came falling	World Tree fruit came falling down
-sol00:003E2E	火の巫女%PN09様と出会った	Met priestess %PN09-sama	Met %PN09-sama, fire priestess
-sol00:004215	巫女カティアの裏切りを暴いた	Exposed traitor priestess Katia	Exposed the priestess Katia's betrayal
-sol00:004279	占いくじの神託を受けた	Fortune Slip gave divine message	Received a divine message from the Fortune Slip
 sol03:0981F0	俺が最後の砦、風の流れをかえさせるものか！	I'm the last bastion! The wind shall not turn!	I'm the last line of defense! I won't let you change which way the wind blows!
-sol03:0986CD	こいつら、馬鹿だ、じっとしていれば、俺に会わずにすんだものを！	Fools! Stand still and we'd never have met!	Fools! If they'd just stood still, they'd never have run into me!
+sol03:0986CD	こいつら、馬鹿だ、じっとしていれば、俺に会わずにすんだものを！	Fools! Stay still and we'd never have met!	Fools! If they'd just stood still, they'd never have run into me!
 sol03:098765	音が鳴っても、じっとしていれば、警戒は解除されるのにな、馬鹿な奴らだ	The alarm ends if you just stand still! Fools!	Even if the alarm sounds, the alert clears if you just stand still! Fools!
 sol03:0987B8	音が鳴っても、じっとしていれば、警戒は解除されるのにな、ベロベロバ～カティア様万歳！	Nyah! Stay still, alarm ends! Hail Katia-sama!	Even if the alarm sounds, stand still and the alert clears! Nyah-nyah! All hail Katia-sama!
 sol03:09881B	宝箱に近づく奴は、カティア様の敵、革命軍の敵、排除する排除する	At chest? Katia-sama's foe! Rebels' foe! Kill!	Anyone who comes near the chest is Katia-sama's enemy! The rebels' enemy! Destroy! Destroy!
-tables:044938	投てき移動の着地点	Throw landing spot	Where you land after a throw
-tables:044988	光の矢の到達点	Arrow of Light goal	Arrow of Light destination
-tables:0449D4	光の矢の到達点	Arrow of Light goal	Arrow of Light destination
-tables:044A20	光の矢の到達点	Arrow of Light goal	Arrow of Light destination
-tables:044A6C	光の矢の到達点	Arrow of Light goal	Arrow of Light destination
-tables:04639B	伝説の騎士の宝%K樹の国に伝わる神具	Fabled knight's own%Ktree sacred relic	A legendary knight's treasure%KTree Country's sacred relic
-tables:0463FF	樹の国に伝わる神具%K紅く輝く聖剣	Tree Country relic:%Kcrimson holy sword	Tree Country's sacred relic%KA holy sword glowing crimson
-tables:047603	火の国に伝わる神具%K世界樹の発芽に必要	Fire's sacred relic%KSprouts World Tree	Land of Fire's sacred relic%KNeeded for the World Tree to sprout
-tables:0479E3	闇に紛れるほど黒く%K艶やかな服	Sleek garb so black%Kit blends with dark	Sleek black garb%Kthat blends into the dark
-tables:04A061	風の国に伝わる神具%K世界樹の発芽に必要	Wind's sacred relic%KSprouts World Tree	Land of Wind's sacred relic%KNeeded for the World Tree to sprout
-tables:04A0D1	風の神官ラスボス全体技	Wind priest: all	Wind priest's final boss attack against all
-tables:04A77D	２ターン敵全体の%K物理攻撃を無効化	Voids foe physical%Kattacks for 2 turns	Blocks all foes'%Kphysical hits for 2 turns
-tables:04B1FD	不完全樹の特殊単体攻撃	Tree special: one	Incomplete Tree's single-target special attack
-tables:04B25F	不完全火の特殊単体攻撃	Fire special: one	Incomplete Fire's single-target special attack
-tables:04B2C5	不完全水の特殊単体攻撃	Water special: one	Incomplete Water's single-target special attack
-tables:04B325	不完全風の特殊単体攻撃	Wind special: one	Incomplete Wind's single-target special attack
-tables:04B3DB	種の守人の特殊単体攻撃	Seed Warden: one	Seed Warden's single-target special attack
-tables:04BC7D	世界樹の祠の鍵	World Tree Shrine	World Tree Shrine key
-tables:04C4AF	１５年前に奪われた%K風の国に伝わる神具	Land of Wind relic%Kstolen 15 years ago	Land of Wind's sacred relic%KStolen 15 years ago
-tables:04C51D	黄昏王の特殊	Twilight special	King of Twilight's special
-tables:04C96B	１ターン敵全体の%K物理攻撃を無効化	Voids foe physical%Kattacks for 1 turn	Blocks all foes'%Kphysical hits for 1 turn
-tables:04CD65	３ターン敵全体の%K物理攻撃を半減	Halves foe physical%Kattacks for 3 turns	All foes' physical%Khits halved, 3 turns
-tables:04E889	不完全樹の特殊全体攻撃	Tree special: all	Incomplete Tree's special attack against all
-tables:04E8F5	不完全火の特殊全体攻撃	Fire special: all	Incomplete Fire's special attack against all
-tables:04E959	不完全水の特殊全体攻撃	Water special: all	Incomplete Water's special attack against all
-tables:04E9C1	不完全風の特殊全体攻撃	Wind special: all	Incomplete Wind's special attack against all
-tables:04ED29	狩人の村の薬師の%K少女への贈りもの	For the apothecary%Kof Hunters' Village	A gift for the young%Kapothecary in Hunters' Village
-tables:04F077	神女カミラ様のサイン	Camilla Autograph	Camilla-sama's Autograph
-tables:04F5A6	暖かそうな毛皮%Kマダムに人気	A warm-looking pelt%Kfine ladies love	A warm-looking pelt%KLoved by fine ladies
-tables:04F86A	%PN08家の紋が%K刻まれたペンダント	Pendant with family%Kcrest of %PN08	Pendant engraved%Kwith %PN08's family crest
-tables:052F1F	%F1%p6%X6p0光の矢	%F1%p6%X6p0Arrow	%F1%p6%X6p0Arrow of Light
-tables:0530F2	%F1%v 光の矢	%F1%v Arrow	%F1%v Arrow of Light
-tables:0530FF	武器　%iMW	Wpn %iMW	Weapon %iMW
-tables:053120	盾　　%iMS	Shld %iMS	Shield %iMS
-tables:053136	装飾　%iM1	Acc %iM1	Accessory %iM1
-tables:0531B5	%F1%p6%X1p0仲間技	%F1%p6%X1p0Team	%F1%p6%X1p0Team Skill
-tables:0532A7	%F1%p6%X0p0命令登録	%F1%p6%X0p0Orders	%F1%p6%X0p0Register Orders
-tables:0532ED	%F1%v命令登録	%F1%vOrders	%F1%vRegister Orders
 tables:0533C6	画像切替	Image	Switch Image
-tables:0533F0	魔法攻撃力	Magic Atk	Magic Attack
-tables:0533FB	魔法防御力	Magic Def	Magic Defense
-tables:05343E	武器　	Wpn	Weapon
-tables:053453	盾　　	Shld	Shield
-tables:053461	装飾　	Acc	Accessory
 tables:0535B7	魔攻撃	Magic Atk	Magic Attack
 tables:0535C8	魔防御	Magic Def	Magic Defense

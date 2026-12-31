@@ -18,6 +18,10 @@ no edits, no git, no subagents. Return the report as your final message.
 ## Judge
 - Is each finding dealt with? A line may be fixed with other words than those proposed. A finding about a wrong speaker is dealt with when the
   label now names the right one; the name plate itself belongs to the original game.
+- Battle comment speakers (niko files) are settled (`tools/voices.py`): the event whose lines are emoticons in katakana is
+  Schneider, the one with the childish `～` `♪` drawl is Roll (%PN07), including her lines without a `～`. An earlier finding
+  that swaps those two with each other or with Panini is dealt with; a label alone is a finding only if the Japanese of
+  that very line contradicts it.
 - Does a changed line break anything: meaning against the JP, the speaker's voice, the opening shared with its choice, the lines beside it?
 - Leave alone what you would only word differently, and all lines that did not change.
 

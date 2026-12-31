@@ -5,6 +5,7 @@
     python -X utf8 tools/longtext.py             list the rows still shortened, with what stops the full wording
     python -X utf8 tools/longtext.py check       exit 1 if a "now" is not the script's text any more, or a row is done
     python -X utf8 tools/longtext.py refresh     write the script's text into "now"; read "wanted" again after it
+    python -X utf8 tools/longtext.py drop KEY ... remove rows whose new wording says it all
 
 Phase 7 widens the field or moves the string, sets the wanted text, and drops the row.
 """
@@ -58,7 +59,9 @@ def main(groups):
             if row[1] != now:
                 print(f"{key}\n   was    {row[1]}\n   now    {now}\n   wanted {row[2]}")
                 row[1] = now
-        return write(known)
+        return write({k: row for k, row in known.items() if row[1] != row[2]})
+    if groups[:1] == ["drop"]:      # rows whose new wording says it all, though not in the reviewer's words
+        return write({k: row for k, row in known.items() if k not in groups[1:]})
     if not groups:
         for key, (_, now, wanted) in known.items():
             print(f"{key}: {now} -> {wanted}: {'; '.join(batches.problems(entries[key], wanted, terms)) or 'fits now'}")

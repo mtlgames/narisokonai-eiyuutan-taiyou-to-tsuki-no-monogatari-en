@@ -1,9 +1,13 @@
 """Insert English or probe strings by original physical offset. No debug code in the image."""
+import re
 import struct
 from bisect import bisect_right
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
+import batches
+import condense
+import engine
 import scr
 from extract import UMD, originals
 from textfields import BASE, SECTIONS, SUFFIXES, elf_fields, require, sol_fields, title_field
@@ -15,6 +19,11 @@ def encode(row, text):
     if row["id"] == "eboot:088F7220" and text == "...":
         # 08837C64 compares and copies a halfword followed by a NUL.
         text = "…"
+    # A trailing space parts the string from what the game prints after it (the timeline's date); TSVs drop it.
+    if row["id"].startswith("eboot:") and row.get("jp", "").endswith(" ") and not text.endswith(" "):
+        text += " "
+    # "%F1P.." and "%F1S.." are codes to the parser, which would eat those letters: a no-op marker parts them.
+    text = re.sub(r"(%F\d)(?=[PS][a-z])", "\\1" + condense.RESET, text)
     data = text.replace("[0A]", "\n").encode(row.get("encoding", "cp932"))
     require(b"\0" not in data and b"\xfe" not in data, row["id"])
     if row["box"] in ("party_comment","battle_comment"):
@@ -32,6 +41,8 @@ def edits(rows, override=None):
         if not value:
             continue
         require(row.get("kind") != "data", f'data edit: {row["id"]}')
+        if override is None:
+            value = condense.mark(row, value, batches.TOKEN)
         data = encode(row, value)
         for key in row.get("slots", [row["id"]]):
             file, offset = key.split(":")
@@ -99,52 +110,128 @@ def capacity(field):
     return field.capacity
 
 
+# (address, word, patched word). OSK data.outtextlength includes NUL. Give both UTF-16 buffers 11 units, in the unused
+# tails of the two 1024-byte error prompts (max 55 bytes). Keep the 12-byte CP932 result conversion. Latin and digits.
+OSK = (
+    (0x8812254, 0x24020006, 0x2402000B),
+    (0x8812B08, 0x2405000C, 0x24050016),
+    (0x8812B14, 0x26A4A8F8, 0x26A49CD8),
+    (0x8812BD8, 0x26A2A8F8, 0x26A29CD8),
+    (0x8812D8C, 0x26A2A8F8, 0x26A29CD8),
+    (0x894954C, 0x08A298EC, 0x08A2A0D8),
+    (0x8949554, 0x5300, 0x0007),
+    (0x8812230, 0x8C4898E8, 0x24080002),
+)
+# Aligned heap allocations at startup and the matching read limits on each reload: (old, new, lui sites, ori sites).
+HEAP = (
+    (0x91000, TABLE_SIZE, (0x880D740, 0x88075B4), (0x880D760, 0x880D778, 0x88075C4)),
+    (0xEB000, SCRIPT_SIZE, (0x880D738, 0x8807624), (0x880D770, 0x880D7A0, 0x8807638)),
+)
+
+
 def executable(blob, pending):
     out = bytearray(blob)
     pending = pending.copy()
     for parent, suffix in SUFFIXES.items():
         if suffix-BASE in pending:
             require(parent-BASE in pending, f"translate parent {parent:#x} with suffix {suffix:#x}")
+    fields, texts, moving = {}, {}, {}
     for f in elf_fields(blob):
+        addr = BASE+f.pos
+        fields[addr] = f
         if f.pos not in pending:
             continue
-        raw = pending.pop(f.pos)
+        raw = texts[addr] = pending.pop(f.pos)
+        require(not f.data, f"data edit: {addr:#x}")
         n = capacity(f)
-        if f.pos+BASE in SUFFIXES:  # it may run on into the suffix when it ends in the same text
-            at = SUFFIXES[f.pos+BASE]-BASE
+        if addr in SUFFIXES:  # it may run on into the suffix when it ends in the same text
+            at = SUFFIXES[addr]-BASE
             tail = pending.get(at, blob[at:blob.index(b"\0", at)])
             if raw[n+1:] == tail and tail:
                 out[f.pos:at] = raw[:n+1]
                 continue
-        require(not f.data and len(raw) <= n, f"EBOOT {BASE+f.pos:#x}: {len(raw)} bytes, slot {n}")
-        out[f.pos:f.pos+n+1] = raw.ljust(n+1, b"\0")
+        if len(raw) > n:
+            require(engine.movable(addr), f"EBOOT {addr:#x}: {len(raw)} bytes, slot {n}")
+            moving[addr] = raw
+        else:
+            out[f.pos:f.pos+n+1] = raw.ljust(n+1, b"\0")
     require(not pending, "unknown EBOOT edit")
-    # OSK data.outtextlength includes NUL. Give both UTF-16 buffers 11 units,
-    # in the unused tails of the two 1024-byte error prompts (max 55 bytes).
-    # Keep the 12-byte CP932 result conversion. Use the Latin alphabet and digits.
-    for pc, before, after in (
-        (0x8812254, 0x24020006, 0x2402000B),
-        (0x8812B08, 0x2405000C, 0x24050016),
-        (0x8812B14, 0x26A4A8F8, 0x26A49CD8),
-        (0x8812BD8, 0x26A2A8F8, 0x26A29CD8),
-        (0x8812D8C, 0x26A2A8F8, 0x26A29CD8),
-        (0x894954C, 0x08A298EC, 0x08A2A0D8),
-        (0x8949554, 0x5300, 0x0007),
-        (0x8812230, 0x8C4898E8, 0x24080002),
-    ):
+    image = engine.Image(out)
+    engine.condense(image)
+    homes = relocate(image, fields, texts, moving)
+    copied = {c[0] for c in engine.COPIES}
+    engine.copy_stubs(image, {a: homes.get(a, a) for a in copied
+                              if a in texts and len(texts[a]) > len(fields[a].raw)})
+    engine.months(image, homes)
+    for pc, before, after in OSK:
         require(struct.unpack_from("<I", out, pc-BASE)[0] == before, hex(pc))
         struct.pack_into("<I", out, pc-BASE, after)
-    # Aligned heap allocations at startup and the matching read limits on each reload.
-    for old, new, high, low in (
-        (0x91000, TABLE_SIZE, (0x880D740, 0x88075B4), (0x880D760, 0x880D778, 0x88075C4)),
-        (0xEB000, SCRIPT_SIZE, (0x880D738, 0x8807624), (0x880D770, 0x880D7A0, 0x8807638)),
-    ):
+    for old, new, high, low in HEAP:
         for sites, shift, op in ((high, 16, 15), (low, 0, 13)):
             for pc in sites:
                 word, = struct.unpack_from("<I", blob, pc-BASE)
                 require(word >> 26 == op and word & 65535 == (old >> shift) & 65535, hex(pc))
                 struct.pack_into("<H", out, pc-BASE, (new >> shift) & 65535)
     return bytes(out)
+
+
+def relocate(image, fields, texts, moving):
+    """Give every string that outgrew its slot a new home and repoint it: {old address: new address}.
+
+    A pointer word can name any address. A lui+addiu pair keeps its lui, so such a string goes into the slot of a
+    neighbour that only words point at, and the neighbour goes to a cave."""
+    refs, homes = engine.refs(), {}
+    copied = {c[0] for c in engine.COPIES}
+
+    def cave(addr, raw):
+        homes[addr] = at = image.alloc(len(raw)+1)
+        image.out[at-BASE:at-BASE+len(raw)+1] = raw+b"\0"
+
+    pairs = []
+    for addr, raw in sorted(moving.items()):
+        words, addiu = refs.get(addr, ([], []))
+        if addr in copied:          # read by the copy alone, which tools/engine.py redoes from the new address
+            require(not words, f"copied string {addr:#x} has pointer words")
+            cave(addr, raw)
+        elif addiu:
+            pairs.append((addr, raw))
+        else:
+            cave(addr, raw)
+            if addr not in engine.MONTHS:
+                engine.repoint(image, addr, homes[addr])
+    # neighbours: battle voices and nicknames, both reached through pointer tables only
+    spare = [a for a, (words, addiu) in refs.items()
+             if words and not addiu and a in fields and a not in copied and a not in moving and a not in SUFFIXES
+             and fields[a].box in ("nickname", "battle_voice")]
+    for addr, raw in sorted(pairs, key=lambda p: -len(p[1])):
+        run = neighbours(fields, spare, addr, len(raw)+1)
+        for slot in run:
+            spare.remove(slot)
+            cave(slot, texts.get(slot, fields[slot].raw))
+            engine.repoint(image, slot, homes.pop(slot))
+        start, size = run[0], sum(capacity(fields[a])+1 for a in run)
+        image.out[start-BASE:start-BASE+size] = raw.ljust(size, b"\0")
+        homes[addr] = start
+        engine.repoint(image, addr, start)
+    return homes
+
+
+def neighbours(fields, spare, addr, need):
+    """The smallest run of adjacent spare slots of at least `need` bytes that a lui made for `addr` reaches."""
+    best = None
+    free = set(spare)
+    for start in spare:
+        if engine.split(start)[0] != engine.split(addr)[0]:
+            continue
+        run, size, at = [], 0, start
+        while at in free and size < need:
+            run.append(at)
+            size += capacity(fields[at])+1
+            at += capacity(fields[at])+1
+        if size >= need and (not best or size < best[0]):
+            best = size, run
+    require(best, f"no room near {addr:#x} for {need} bytes")
+    return best[1]
 
 
 def sign(elf):

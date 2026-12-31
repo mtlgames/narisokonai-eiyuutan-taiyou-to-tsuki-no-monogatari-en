@@ -3218,7 +3218,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "投てき移動の着地点",
-  "en": "Throw landing spot",
+  "en": "Throw's landing spot",
   "bytes": 59
  },
  {
@@ -3236,7 +3236,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "光の矢の到達点",
-  "en": "Arrow of Light goal",
+  "en": "Arrow of Light destination",
   "bytes": 59
  },
  {
@@ -3254,7 +3254,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "光の矢の到達点",
-  "en": "Arrow of Light goal",
+  "en": "Arrow of Light destination",
   "bytes": 59
  },
  {
@@ -3272,7 +3272,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "光の矢の到達点",
-  "en": "Arrow of Light goal",
+  "en": "Arrow of Light destination",
   "bytes": 59
  },
  {
@@ -3290,7 +3290,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "光の矢の到達点",
-  "en": "Arrow of Light goal",
+  "en": "Arrow of Light destination",
   "bytes": 59
  },
  {
@@ -4424,7 +4424,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "伝説の騎士の宝%K樹の国に伝わる神具",
-  "en": "Fabled knight's own%Ktree sacred relic",
+  "en": "Fabled knight's treasure%KTree Country sacred relic",
   "bytes": 59
  },
  {
@@ -4442,7 +4442,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "樹の国に伝わる神具%K紅く輝く聖剣",
-  "en": "Tree Country relic:%Kcrimson holy sword",
+  "en": "Tree Country sacred relic:%Ka crimson holy sword",
   "bytes": 59
  },
  {
@@ -5306,7 +5306,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "火の国に伝わる神具%K世界樹の発芽に必要",
-  "en": "Fire's sacred relic%KSprouts World Tree",
+  "en": "Land of Fire sacred relic%KSprouts the World Tree",
   "bytes": 59
  },
  {
@@ -5486,7 +5486,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "闇に紛れるほど黒く%K艶やかな服",
-  "en": "Sleek garb so black%Kit blends with dark",
+  "en": "Sleek black garb%Kthat blends into the dark",
   "bytes": 59
  },
  {
@@ -7304,7 +7304,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "風の国に伝わる神具%K世界樹の発芽に必要",
-  "en": "Wind's sacred relic%KSprouts World Tree",
+  "en": "Land of Wind sacred relic%KSprouts the World Tree",
   "bytes": 59
  },
  {
@@ -7322,7 +7322,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "風の神官ラスボス全体技",
-  "en": "Wind priest: all",
+  "en": "Wind Priest boss: hits all",
   "bytes": 59
  },
  {
@@ -7628,7 +7628,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "２ターン敵全体の%K物理攻撃を無効化",
-  "en": "Voids foe physical%Kattacks for 2 turns",
+  "en": "Blocks all foes'%Kphysical hits for 2 turns",
   "bytes": 59
  },
  {
@@ -8132,7 +8132,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "不完全樹の特殊単体攻撃",
-  "en": "Tree special: one",
+  "en": "Incomplete Tree: one foe",
   "bytes": 59
  },
  {
@@ -8150,7 +8150,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "不完全火の特殊単体攻撃",
-  "en": "Fire special: one",
+  "en": "Incomplete Fire: one foe",
   "bytes": 59
  },
  {
@@ -8168,7 +8168,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "不完全水の特殊単体攻撃",
-  "en": "Water special: one",
+  "en": "Incomplete Water: one foe",
   "bytes": 59
  },
  {
@@ -8186,7 +8186,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "不完全風の特殊単体攻撃",
-  "en": "Wind special: one",
+  "en": "Incomplete Wind: one foe",
   "bytes": 59
  },
  {
@@ -8222,7 +8222,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "種の守人の特殊単体攻撃",
-  "en": "Seed Warden: one",
+  "en": "Seed Warden: hits one foe",
   "bytes": 59
  },
  {
@@ -8618,7 +8618,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "世界樹の祠の鍵",
-  "en": "World Tree Shrine",
+  "en": "World Tree Shrine key",
   "bytes": 59
  },
  {
@@ -9032,7 +9032,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "１５年前に奪われた%K風の国に伝わる神具",
-  "en": "Land of Wind relic%Kstolen 15 years ago",
+  "en": "Land of Wind sacred relic,%Kstolen 15 years ago",
   "bytes": 59
  },
  {
@@ -9050,7 +9050,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "黄昏王の特殊",
-  "en": "Twilight special",
+  "en": "King of Twilight's special",
   "bytes": 59
  },
  {
@@ -9266,7 +9266,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "１ターン敵全体の%K物理攻撃を無効化",
-  "en": "Voids foe physical%Kattacks for 1 turn",
+  "en": "Blocks all foes'%Kphysical hits for 1 turn",
   "bytes": 59
  },
  {
@@ -9446,7 +9446,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "３ターン敵全体の%K物理攻撃を半減",
-  "en": "Halves foe physical%Kattacks for 3 turns",
+  "en": "All foes' physical%Khits halved, 3 turns",
   "bytes": 59
  },
  {
@@ -10688,7 +10688,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "不完全樹の特殊全体攻撃",
-  "en": "Tree special: all",
+  "en": "Incomplete Tree: all foes",
   "bytes": 59
  },
  {
@@ -10706,7 +10706,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "不完全火の特殊全体攻撃",
-  "en": "Fire special: all",
+  "en": "Incomplete Fire: all foes",
   "bytes": 59
  },
  {
@@ -10724,7 +10724,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "不完全水の特殊全体攻撃",
-  "en": "Water special: all",
+  "en": "Incomplete Water: all foes",
   "bytes": 59
  },
  {
@@ -10742,7 +10742,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "不完全風の特殊全体攻撃",
-  "en": "Wind special: all",
+  "en": "Incomplete Wind: all foes",
   "bytes": 59
  },
  {
@@ -10922,7 +10922,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "狩人の村の薬師の%K少女への贈りもの",
-  "en": "For the apothecary%Kof Hunters' Village",
+  "en": "For the young apothecary%Kin Hunters' Village",
   "bytes": 59
  },
  {
@@ -11075,7 +11075,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "神女カミラ様のサイン",
-  "en": "Camilla Autograph",
+  "en": "Camilla-sama's Autograph",
   "bytes": 59
  },
  {
@@ -11336,7 +11336,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "暖かそうな毛皮%Kマダムに人気",
-  "en": "A warm-looking pelt%Kfine ladies love",
+  "en": "A warm-looking pelt%KLoved by fine ladies",
   "bytes": 59
  },
  {
@@ -11462,7 +11462,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "%PN08家の紋が%K刻まれたペンダント",
-  "en": "Pendant with family%Kcrest of %PN08",
+  "en": "Pendant engraved with%K%PN08's family crest",
   "bytes": 59
  },
  {
@@ -15008,7 +15008,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "%F1%p6%X6p0光の矢",
-  "en": "%F1%p6%X6p0Arrow",
+  "en": "%F1%p6%X6p0Arrow of Light",
   "bytes": 69
  },
  {
@@ -15215,7 +15215,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "%F1%v 光の矢",
-  "en": "%F1%v Arrow",
+  "en": "%F1%v Arrow of Light",
   "bytes": 69
  },
  {
@@ -15224,7 +15224,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "武器　%iMW",
-  "en": "Wpn %iMW",
+  "en": "Weapon %iMW",
   "bytes": 69
  },
  {
@@ -15251,7 +15251,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "盾　　%iMS",
-  "en": "Shld %iMS",
+  "en": "Shield %iMS",
   "bytes": 69
  },
  {
@@ -15269,7 +15269,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "装飾　%iM1",
-  "en": "Acc %iM1",
+  "en": "Trinket %iM1",
   "bytes": 69
  },
  {
@@ -15359,7 +15359,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "%F1%p6%X1p0仲間技",
-  "en": "%F1%p6%X1p0Team",
+  "en": "%F1%p6%X1p0Team Skill",
   "bytes": 69
  },
  {
@@ -15584,7 +15584,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "%F1%p6%X0p0命令登録",
-  "en": "%F1%p6%X0p0Orders",
+  "en": "%F1%p6%X0p0Set Orders",
   "bytes": 69
  },
  {
@@ -15629,7 +15629,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "%F1%v命令登録",
-  "en": "%F1%vOrders",
+  "en": "%F1%vSet Orders",
   "bytes": 69
  },
  {
@@ -15809,7 +15809,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "魔法攻撃力",
-  "en": "Magic Atk",
+  "en": "Magic Attack",
   "bytes": 69
  },
  {
@@ -15818,7 +15818,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "魔法防御力",
-  "en": "Magic Def",
+  "en": "Magic Defense",
   "bytes": 69
  },
  {
@@ -15908,7 +15908,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "武器　",
-  "en": "Wpn",
+  "en": "Weapon",
   "bytes": 69
  },
  {
@@ -15935,7 +15935,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "盾　　",
-  "en": "Shld",
+  "en": "Shield",
   "bytes": 69
  },
  {
@@ -15953,7 +15953,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "装飾　",
-  "en": "Acc",
+  "en": "Trinket",
   "bytes": 69
  },
  {
@@ -19184,7 +19184,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "昔の仲間の娘に…",
-  "en": "For an old friend's daughter",
+  "en": "For an old friend's daughter...",
   "bytes": 63
  },
  {

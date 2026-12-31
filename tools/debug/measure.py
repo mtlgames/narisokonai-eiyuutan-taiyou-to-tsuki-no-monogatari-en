@@ -12,8 +12,11 @@ import iso9660
 import sfo
 
 ROOT = warp.ROOT
+# measure.py ROUTE shoots build/markers.iso; measure.py ROUTE ISO OUTDIR shoots any other build by the same route.
 ISO = ROOT/"build/markers.iso"
 OUT = ROOT/"work/qa/marker"
+if len(sys.argv) == 4:
+    ISO, OUT = ROOT/sys.argv[2], ROOT/sys.argv[3]
 
 
 def route(name):
@@ -113,7 +116,8 @@ def route(name):
             if name == "book":
                 data = warp.disc_file(ISO, "sol00.scr")
                 base = 3+3*int.from_bytes(data[:3], "little")
-                start = data.index(b"%r[5R]") - base
+                # the marker build's "%r[5R]"; a translated build's first timeline entry
+                start = (data.find(b"%r[5R]") if b"%r[5R]" in data else data.index(b"%r")) - base
                 shot("book", "5*(6 down;20 -);6 circle;90 -")
                 shot("empty", "2*(6 down;20 -);6 circle;90 -")
                 game.write(0x097cc9dc, struct.pack("<I", 2))

@@ -40,7 +40,10 @@ command_prompt	none	40	work/qa/marker/battle/step3.png	Battle heading x=16..336 
 battle	px	58	work/qa/marker/turn/f06.png	Action log x=10..474 at 8 px including actor and arguments.
 battle_voice	self	16	work/qa/marker/battle/step2.png	Bubble x=137..281, 9 px. Wrap starts too late. Reserve bottom right for icon.
 travel	none	52	work/qa/marker/travel/target.png	World map top strip centred at 240, leave 32 px each side.
-month	none	4	work/qa/marker/book/timeline.png	Four-byte field in the date at x=110, 8 px.
+button_pair	px	4	work/qa/marker/buy/buy.png	A button hint after two arrow icons: the next icon follows 32 px on.
+leader_level	none	11	work/qa/marker/stats/status.png	Label before the leader level's title.
+compare	px	9	work/qa/marker/buy/buy.png	Label before the before-and-after values, 7 px letters.
+month	none	6	work/qa/marker/book/timeline.png	The date at x=110, 8 px, up to the entry at x=190 (tools/engine.py drops the four-byte array).
 timeline	px	32	work/qa/marker/book/timeline.png	Date prefix then entry from x=190 to scrollbar at x=460, leave 14 px.
 party_comment	none	78	work/qa/marker/comments/scroll4.png	Scrolling queue x=480 to off left, 10 px. 80-byte slot, even pairs.
 battle_comment	none	78	work/qa/marker/comments/scroll4.png	Same queue after colour and speed prefix removal. Check prefixed staging buffer too.
