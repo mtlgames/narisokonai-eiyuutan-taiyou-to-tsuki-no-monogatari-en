@@ -9,8 +9,6 @@ RESET = "\x10"
 # characters: always full width.
 PLAIN = {"save", "disc_title", "name_entry", "place", "hero_name", "name",
          "dialogue", "portrait", "choice", "battle_voice"}
-# Fields whose string the game may follow with more text on the same line: end these at full width again.
-COMPOSED = {"nickname", "speaker", "item", "inventory", "battle", "menu", "system", "job", "trait", "month", "command"}
 EMBEDDED = re.compile(r"(?=%iM)")       # a slot label draws the equipped item's name through this code: full width again
 # Groups whose field was measured in 7 px letters; every other in 8 px. Some screens draw the same field at 8 px, so
 # the scale is always picked for 8 px letters.
@@ -34,7 +32,10 @@ def scale(cells, group, limit):
 
 
 def mark(row, text, token):
-    """`text` with a marker before each line that is wider than its field. `token`: batches.TOKEN."""
+    """`text` with a marker before each line that is wider than its field. `token`: batches.TOKEN.
+
+    Every marked line ends at full width again: the game puts strings into "%s" sentences and after one another, and in
+    a menu layout the scale carries over a line break."""
     group = windows.group(row)
     if not group or group in PLAIN:
         return text
@@ -44,7 +45,6 @@ def mark(row, text, token):
         s = scale(windows.cells(windows.display(parts[i], token)), group, limit)
         if s and s < 32:
             start = PREFIX.match(parts[i]).end()
-            tail = RESET if group in COMPOSED else ""
             body = EMBEDDED.sub(RESET, parts[i][start:])
-            parts[i] = parts[i][:start] + chr(s) + body + tail
+            parts[i] = parts[i][:start] + chr(s) + body + RESET
     return "".join(parts)

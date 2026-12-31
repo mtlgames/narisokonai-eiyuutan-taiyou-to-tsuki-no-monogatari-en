@@ -8,8 +8,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   leaks, Japanese left in moved slots, box gate, strict lint, dropped blanks). Phase 7 now also runs `tools/audit.py`
   (hooks and references), `romdiff.py --writes` on the built EBOOT and `tools/jp_scan.py`. Left as Minor: stale rows in
   `docs/term-waived.tsv` and `docs/review-waived.tsv`, `engine.find_refs` scanning `addiu` only (the audit covers it).
+  The second review's one finding (stat names narrowing the "%s rose by %d" sentences) is fixed: every condensed line
+  now ends at full width, whatever its group (`tools/condense.py`).
 - **To see in phase 8 too:** a "*" nickname before a name, "No Memory Stick" at save, a timeline date in a long month,
-  "readied Team Skill!" in the battle log, the four Magic Attack/Attack/Defense labels.
+  "readied Team Skill!" in the battle log, the four Magic Attack/Attack/Defense labels, a "Magic Attack rose by" line in
+  battle or at level up.
 - **Done:** repo wired; recon (`tools/recon_check.py`, `docs/re/`); debug tool (`docs/re/debug.md`): warp to any event
   (`tools/debug/warp.py`), 48 scenes regenerated with proofs (`tools/debug/regen.py`), string viewer (`tools/debug/show.py`).
   Identity build, extraction (41,225 rows), marker build, translation and the build with text, graphics and movies.

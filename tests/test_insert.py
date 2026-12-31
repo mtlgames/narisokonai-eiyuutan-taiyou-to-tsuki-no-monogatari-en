@@ -54,7 +54,11 @@ def test_shared_slots_and_insert_safety():
     # what follows on the same line is at full width again
     ("eboot:088F6EBE", "month", "Twin Leaves", "\x15Twin Leaves\x10"),
     ("eboot:08944450", "command", "Team Skill", "\x18Team Skill\x10"),
-    ("tables:0530FF", "slot", "Weapon %iMW", "\x15Weapon \x10%iMW"),
+    ("tables:0530FF", "slot", "Weapon %iMW", "\x15Weapon \x10%iMW\x10"),
+    # a stat name goes into "%s's %s rose by %d!"
+    ("eboot:08941820", "stat", "Magic Attack", "\x15Magic Attack\x10"),
+    # every condensed line, whatever its group: a shorter one after it is not condensed
+    ("eboot:0893FBC8", "bestiary", "Creeps up silently and%KYes", "\x18Creeps up silently and\x10%KYes"),
 ])
 def test_condense_markers(monkeypatch, key, group, text, marked):
     monkeypatch.setattr(windows, "group", lambda row: group)
