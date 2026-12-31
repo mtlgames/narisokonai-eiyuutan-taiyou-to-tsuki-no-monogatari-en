@@ -3,6 +3,8 @@
     python -X utf8 tools/longtext.py GROUP ...   add the reviewer's wording from work/review/<GROUP>.md wherever the
                                                  check refuses it for size, and waive the finding in docs/review-waived.tsv
     python -X utf8 tools/longtext.py             list the rows still shortened, with what stops the full wording
+    python -X utf8 tools/longtext.py check       exit 1 if a "now" is not the script's text any more, or a row is done
+    python -X utf8 tools/longtext.py refresh     write the script's text into "now"; read "wanted" again after it
 
 Phase 7 widens the field or moves the string, sets the wanted text, and drops the row.
 """
@@ -33,8 +35,30 @@ def refused(group, entries, terms):
                 yield key, wanted, "; ".join(bad)
 
 
+def write(known):
+    LIST.write_text("id\tjp\tnow\twanted\n" + "".join("\t".join([k, *v]) + "\n" for k, v in sorted(known.items())),
+                    encoding="utf-8", newline="\n")
+
+
+def check(entries, known):
+    """Rows that no longer say what the script says, and rows whose full wording is already in."""
+    bad = [k for k, (jp, now, wanted) in known.items()
+           if k not in entries or (jp, now) != (entries[k]["jp"], entries[k].get("en")) or now == wanted]
+    print(f"{len(known)} texts wait for more room, {len(bad)} rows out of date {bad}")
+    return 1 if bad else 0
+
+
 def main(groups):
     entries, terms, known = review.everything(), batches.glossary(), rows()
+    if groups == ["check"]:
+        return check(entries, known)
+    if groups == ["refresh"]:
+        for key, row in known.items():
+            now = entries[key].get("en") or ""
+            if row[1] != now:
+                print(f"{key}\n   was    {row[1]}\n   now    {now}\n   wanted {row[2]}")
+                row[1] = now
+        return write(known)
     if not groups:
         for key, (_, now, wanted) in known.items():
             print(f"{key}: {now} -> {wanted}: {'; '.join(batches.problems(entries[key], wanted, terms)) or 'fits now'}")
@@ -48,8 +72,7 @@ def main(groups):
             if key not in waived:
                 waived.add(key)
                 new.append(f"{key}\tno room for it ({why}); the full wording is in docs/long-text.tsv")
-    LIST.write_text("id\tjp\tnow\twanted\n" + "".join("\t".join([k, *v]) + "\n" for k, v in sorted(known.items())),
-                    encoding="utf-8", newline="\n")
+    write(known)
     with WAIVED.open("a", encoding="utf-8", newline="\n") as f:
         f.writelines(line + "\n" for line in new)
     print(f"{len(known)} rows in docs/long-text.tsv, {len(new)} findings waived")

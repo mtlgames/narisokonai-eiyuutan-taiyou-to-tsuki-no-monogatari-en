@@ -3,8 +3,9 @@
     python -X utf8 tools/phase6.py
 
 Runs side by side: batches.py lint (every line English, 0 problems), echo.py (spoken lines open as their choices do),
-review.py check (every batch reviewed, no Critical or Important finding open), the story pass gate, and the checks of the
-redrawn textures (gfx.py) and movies (movies.py). A row of docs/re/graphics.md still marked "redraw" fails too.
+review.py check (every batch reviewed, no Critical or Important finding open), chapters.py check (the chapter files are
+the script as it is now), the story pass gate over them, longtext.py check (the list for phase 7 is current), and the
+checks of the redrawn textures (gfx.py) and movies (movies.py). A row of docs/re/graphics.md still marked "redraw" fails too.
 """
 import re
 import subprocess
@@ -19,6 +20,8 @@ CHECKS = {
     "lint": ["tools/batches.py", "lint"],
     "choices": ["tools/echo.py"],
     "reviews": ["tools/review.py", "check"],
+    "chapters": ["tools/chapters.py", "check"],
+    "long text": ["tools/longtext.py", "check"],
     "story pass": [str(Path(SCRIPTS) / "qa_gate.py"), "check", "work/qa/story/manifest.tsv", "work/qa/story/verdicts"],
     "textures": ["tools/gfx.py", "check"],
     "movies": ["tools/movies.py", "check"],

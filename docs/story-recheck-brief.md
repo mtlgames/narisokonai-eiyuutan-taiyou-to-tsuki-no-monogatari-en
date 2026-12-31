@@ -10,6 +10,9 @@ no edits, no git, no subagents. Return the report as your final message.
   give a better one within the limit (count the characters).
 - Every line of the chapter that changed since, with two lines around it: `>> id | speaker | JP` / `now: EN` / `was: EN`. Lines without
   `was:` are context and unchanged.
+  `=  id` is a line the script repeats from another place. `## SCENE`, `-- event N (after "option" in M)` and `-- when: ...` say what leads
+  to the lines below them; lines under other options or conditions are alternatives. The lines before `-- event` are the options of a choice
+  (25 cells each); the first line after it is the spoken line, which has three rows and opens with the option's words.
 - `docs/synopsis.md` (plot, reveals), `docs/style-reference.md` (voices), `glossary.md` (binding terms).
 
 ## Judge

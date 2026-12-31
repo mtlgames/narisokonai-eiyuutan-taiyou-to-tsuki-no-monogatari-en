@@ -12070,7 +12070,7 @@
    "sol02:0AACEC"
   ],
   "jp": "またリウレーシア神殿までおこしください",
-  "en": "come to the Liuresia temple again.",
+  "en": "come to Liuresia Temple again.",
   "dup": "sol02:0AACD6"
  },
  {
@@ -12355,7 +12355,7 @@
    "sol02:0AB29A"
   ],
   "jp": "げ、水が10000 SOLだよ！？",
-  "en": "Eeew, 10000 SOL for water!?",
+  "en": "Yikes, 10000 SOL for water!?",
   "dup": "sol02:0AB29A"
  },
  {
@@ -12423,7 +12423,7 @@
    "sol02:0AB3E9"
   ],
   "jp": "おいしくない…\\E",
-  "en": "That's not good...\\E"
+  "en": "This doesn't taste good...\\E"
  },
  {
   "id": "sol02:0AB412",
@@ -24586,7 +24586,7 @@
    "sol02:0B7846"
   ],
   "jp": "%Sところであなたは",
-  "en": "%SBy the way, sir..."
+  "en": "%SBy the way..."
  },
  {
   "id": "sol02:0B7874",
@@ -24684,7 +24684,7 @@
    "sol02:0B7972"
   ],
   "jp": "ところであなたは",
-  "en": "By the way, sir...",
+  "en": "By the way...",
   "dup": "sol02:0B7972"
  },
  {
@@ -27182,7 +27182,7 @@
    "sol02:0BAF3A"
   ],
   "jp": "%Sそうだな…",
-  "en": "%SYeah..."
+  "en": "%SWell..."
  },
  {
   "id": "sol02:0BA3A6",
@@ -27245,7 +27245,7 @@
    "sol02:0BA496"
   ],
   "jp": "そうだな…",
-  "en": "Yeah...",
+  "en": "Well...",
   "dup": "sol02:0BA496"
  },
  {
@@ -27577,7 +27577,7 @@
    "sol02:0BAA86"
   ],
   "jp": "%Sそうですね…　でもやっぱり、",
-  "en": "%SYes... But still, um..."
+  "en": "%SHmm... But still, um..."
  },
  {
   "id": "sol02:0BAAC8",
@@ -27619,7 +27619,7 @@
    "sol02:0BAB62"
   ],
   "jp": "そうですね…",
-  "en": "Yes... There might not",
+  "en": "Well... There might not",
   "dup": "sol02:0BAB62"
  },
  {
@@ -27674,7 +27674,7 @@
    "sol02:0BAC18"
   ],
   "jp": "そうですね…　でもやっぱり、",
-  "en": "Yes... But still, um, we won't",
+  "en": "Hmm... But still, um, we won't",
   "dup": "sol02:0BAC18"
  },
  {
@@ -27917,7 +27917,7 @@
    "sol02:0BB026"
   ],
   "jp": "そうだな…",
-  "en": "Yeah... Could be",
+  "en": "Well... Could be",
   "dup": "sol02:0BB026"
  },
  {
@@ -28053,7 +28053,7 @@
    "sol02:0BB284"
   ],
   "jp": "いやいやいや…",
-  "en": "No, no, no... That's all",
+  "en": "No, no, no...",
   "dup": "sol02:0BB284"
  },
  {
@@ -28064,7 +28064,7 @@
    "sol02:0BB296"
   ],
   "jp": "そうは言ってもねえ",
-  "en": "very well to say, but there",
+  "en": "Even so, you know,",
   "dup": "sol02:0BB284"
  },
  {
@@ -28075,7 +28075,7 @@
    "sol02:0BB2AC"
   ],
   "jp": "ないかもしれませんよ\\E",
-  "en": "may not be one, you know.\\E",
+  "en": "there may not be one.\\E",
   "dup": "sol02:0BB284"
  },
  {

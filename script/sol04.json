@@ -2226,7 +2226,7 @@
    "sol04:09AF2C"
   ],
   "jp": "やめてください！",
-  "en": "Please stop it! We're all human",
+  "en": "Please stop that! We're all",
   "dup": "sol04:09AF2C"
  },
  {
@@ -2237,7 +2237,7 @@
    "sol04:09AF40"
   ],
   "jp": "ボクたち人間同士が争って",
-  "en": "beings here! What would we",
+  "en": "human beings here! What would",
   "dup": "sol04:09AF2C"
  },
  {
@@ -2248,7 +2248,7 @@
    "sol04:09AF5C"
   ],
   "jp": "何になるっていうんですか！\\E",
-  "en": "gain by fighting each other!?\\E",
+  "en": "we gain by fighting each other!?\\E",
   "dup": "sol04:09AF2C"
  },
  {
@@ -2336,7 +2336,7 @@
    "sol04:09B0B0"
   ],
   "jp": "%S止めるのだ、火の巫女様！",
-  "en": "%SDesist, fire priestess!"
+  "en": "%SDesist, Fire Priestess!"
  },
  {
   "id": "sol04:09B0CE",
@@ -2376,7 +2376,7 @@
    "sol04:09B143"
   ],
   "jp": "止めるのだ、火の巫女様！",
-  "en": "Desist, fire priestess!",
+  "en": "Desist, Fire Priestess!",
   "dup": "sol04:09B143"
  },
  {
@@ -2860,7 +2860,7 @@
    "sol04:09B825"
   ],
   "jp": "やめてください！",
-  "en": "Please stop it!",
+  "en": "Please stop that!",
   "dup": "sol04:09B825"
  },
  {
@@ -6226,7 +6226,7 @@
    "sol04:09F113"
   ],
   "jp": "いったん逃げるべきだと",
-  "en": "The World Tree fruit must wait. My brain is",
+  "en": "My brain is telling me that",
   "dup": "sol04:09F0E5"
  },
  {
@@ -6237,7 +6237,7 @@
    "sol04:09F12D"
   ],
   "jp": "ボクの頭脳が言っている！\\E",
-  "en": "telling me that we ought to flee for now!\\E",
+  "en": "we ought to flee for now!\\E",
   "dup": "sol04:09F0E5"
  },
  {
@@ -8485,7 +8485,7 @@
    "sol04:0A164D"
   ],
   "jp": "はい　これから、『無垢なる世界樹の実』を",
-  "en": "Yes. We will now carry the 'Pure",
+  "en": "Well, we will now carry the 'Pure",
   "dup": "sol04:0A164D"
  },
  {
@@ -9346,7 +9346,7 @@
    "sol04:0A31EC"
   ],
   "jp": "神殿の一部の者を除いては、",
-  "en": "on earth... Only a few people in",
+  "en": "in this world... Only a few people in",
   "dup": "sol04:0A31BE"
  },
  {
@@ -9555,7 +9555,7 @@
    "sol04:0A3A8F"
   ],
   "jp": "で、でたわね！　吸血鬼！\\E",
-  "en": "Th-there you are! A vampire!\\E"
+  "en": "Th-there it is! A vampire!\\E"
  },
  {
   "id": "sol04:0A3AD1",
@@ -13107,7 +13107,7 @@
    "sol04:0A85C1"
   ],
   "jp": "うむ　こうなっては、『樹』『火』『水』『風』の",
-  "en": "Yes. The only way now is for the four",
+  "en": "Hm. The only way now is for the four",
   "dup": "sol04:0A85C1"
  },
  {
@@ -21923,7 +21923,7 @@
    "sol04:0B2C4D"
   ],
   "jp": "これって、やっぱり口封じなの…？\\E",
-  "en": "So was this to keep him quiiiet, after all...?\\E",
+  "en": "So was this to keep him quiet, after all...?\\E",
   "dup": "sol04:0B2C23"
  },
  {
@@ -27024,7 +27024,7 @@
    "sol04:0BA027"
   ],
   "jp": "そうだよ！　フォリアを誘拐して、",
-  "en": "That's right! We're not giving",
+  "en": "That's right! We're not giving the World",
   "dup": "sol04:0BA027"
  },
  {
@@ -27035,7 +27035,7 @@
    "sol04:0BA04B"
   ],
   "jp": "ボクたちの邪魔をしようとする人たちに、",
-  "en": "the World Tree fruit to people who",
+  "en": "Tree fruit to people who'd kidnap",
   "dup": "sol04:0BA027"
  },
  {
@@ -27046,7 +27046,7 @@
    "sol04:0BA075"
   ],
   "jp": "世界樹の実は渡せないよ！\\E",
-  "en": "kidnap Folia and try to get in our way!\\E",
+  "en": "Folia and try to get in our way!\\E",
   "dup": "sol04:0BA027"
  },
  {
@@ -28925,7 +28925,7 @@
    "sol04:0BCE94"
   ],
   "jp": "%Sではでは！　さっそくご褒美を…",
-  "en": "%SAnd nooow! Our reward..."
+  "en": "%SNow then! Our reward..."
  },
  {
   "id": "sol04:0BCEB8",
@@ -28967,7 +28967,7 @@
    "sol04:0BCF2E"
   ],
   "jp": "ではでは！　さっそくご褒美を…\\E",
-  "en": "And nooow! Our reward... Hand it over!\\E"
+  "en": "Now then! Our reward... Hand it over!\\E"
  },
  {
   "id": "sol04:0BCF5F",
@@ -29975,7 +29975,7 @@
    "sol04:0BE70E"
   ],
   "jp": "実は月の神女様の祝福があって初めて",
-  "en": "In truth, only with the Moon oracle's blessing",
+  "en": "Only with the Moon oracle's blessing does",
   "dup": "sol04:0BE70E"
  },
  {
@@ -29986,7 +29986,7 @@
    "sol04:0BE734"
   ],
   "jp": "世界樹として芽吹く資格を得る",
-  "en": "does it earn the right to sprout. Without it,",
+  "en": "the fruit earn the right to sprout as a World",
   "dup": "sol04:0BE70E"
  },
  {
@@ -29997,7 +29997,7 @@
    "sol04:0BE754"
   ],
   "jp": "祝福がなければ、世界樹として育たぬのだ\\E",
-  "en": "it will never grow into a World Tree.\\E",
+  "en": "Tree. Unblessed, it will never grow into one.\\E",
   "dup": "sol04:0BE70E"
  },
  {
@@ -34465,7 +34465,7 @@
    "sol05:0BA7DB"
   ],
   "jp": "武器・道具、見て行っておくれよ\\E",
-  "en": "Weapons, tools, come and have a look!\\E",
+  "en": "Weapons, items, come and have a look!\\E",
   "dup": "sol04:0C329A"
  },
  {
@@ -39073,7 +39073,7 @@
    "sol04:0CB3E2"
   ],
   "jp": "ね…………\\E",
-  "en": "Yeah............\\E",
+  "en": "huh............\\E",
   "dup": "sol04:0CB3D2"
  },
  {
@@ -39824,7 +39824,7 @@
    "sol04:0CC92B"
   ],
   "jp": "よっ、ここは道具屋だよ～！",
-  "en": "Hey there, this is the tool shop!",
+  "en": "Hey there, this is the item shop!",
   "dup": "sol04:0CC92B"
  },
  {
@@ -43614,7 +43614,7 @@
    "sol04:0D2A6D"
   ],
   "jp": "ここは道具屋だ",
-  "en": "This is the tool shop.",
+  "en": "This is the item shop.",
   "dup": "sol04:0D2A5B"
  },
  {
@@ -47674,7 +47674,7 @@
    "sol04:0D7381"
   ],
   "jp": "クッ……　無念……！\\E",
-  "en": "Grr... I've failed...!\\E",
+  "en": "Ngh... I have failed...!\\E",
   "dup": "sol04:0D7371"
  },
  {
@@ -53062,7 +53062,7 @@
    "sol04:0DD9CD"
   ],
   "jp": "それでは、",
-  "en": "In that case, might you",
+  "en": "Well, then, might you",
   "dup": "sol04:0DD9CD"
  },
  {

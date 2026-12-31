@@ -36,15 +36,18 @@ Already English, checked and left alone: 029_0 (damage popups), 1649_0 (HP/MP/Lv
 |---|---|---|
 | `v7_op_m`, `v7_op_w`, `v7_title` | scrolling opening narration burned in, 世界樹に支えられた世界“クラウグラウン”... then the logo | done: `tools/movies.py`, `gfx/movies.tsv`; logo kept (D5) |
 | `end_roll` | cast cards and staff roll, about 280 s | done: `tools/movies.py`, `gfx/credits.tsv` (D3; `?` in its last column marks a guessed reading of a name) |
-| `v7_tako` | no Japanese on the sampled frames, **but voiced** and without subtitles in the original | done: `tools/movies.py`, `gfx/subtitles.tsv`: two English subtitles (below) |
+| `v7_tako` | no Japanese on the sampled frames, **but voiced** and without subtitles in the original | done: `tools/movies.py`, `gfx/subtitles.tsv`: three English subtitles (below) |
 | `fin`, `movie_01`, `v7_dragon`, `v7_tensei`, `ICON1` | no Japanese on the sampled frames | none: no speech found (below) |
 
-Voices (speech recognition and spectrograms of every movie's sound on 2026-12-29; nobody has listened to them):
+Voices (speech recognition and spectrograms of every movie's sound on 2026-12-29; `tools/pmf_audio.py` writes a movie's sound as
+a WAV). On 2026-12-31 a model that takes sound (`antigravity:gemini-4-neon-high`) listened to `v7_tako` twice, the second time also to
+slowed-down cuts, and the frames were looked at beside it. No person has listened to any of them:
 
 | file | speech | subtitles |
 |---|---|---|
 | `v7_op_m`, `v7_op_w`, `v7_title` | a narrator reads the five lines, 10.8-31 s; the sound is the same in all three | the lines on screen are the subtitles |
-| `v7_tako` | 5.2-7.4 s Cornet, 見つけたわよ！　そこの悪ガキ二人！ (as in `sol00:0AFB3F`, "Found you, you two brats!"); 8.0-10.1 s the children, a scream and 見つかった！ (close to `sol00:0AFAFB`, "Waaah! They found us...!"); 11.8-12.1 s a short sound that could not be made out (Cornet's mouth stays shut; the recogniser gave あれ？, ありゃ and アリア); perhaps wordless cries at 16.1, 25.1 and 31.5 s | the first two lines, `gfx/subtitles.tsv`; the sound at 11.8 s and the cries have none |
+| `v7_tako` | 5.2-7.4 s Cornet, 見つけたわよ！　そこの悪ガキ二人！ (as in `sol00:0AFB3F`, "Found you, you two brats!"); 8.0-10.1 s the children, a scream and 見つかった！ (close to `sol00:0AFAFB`, "Waaah! They found us...!"); 11.7-12.2 s ありゃ？, puzzled and rising (both listens and two recognisers): the voice of one of the children, off screen, which of the two is not certain; the picture shows Cornet with her mouth shut, tilting her head, the tentacle behind her | these three lines, `gfx/subtitles.tsv`; "Huh?" stays until 13.0 s to be readable |
+| `v7_tako`, no words | 14.7-15.0 s perhaps a faint ん？ (one listen of two; Cornet has turned to look at the sea); 16.1 and 25.1 s no voice, an impact and its roar; 31.4-31.8 s a strained wordless cry, about くっ, as Cornet lands on her head in front of the children | none: no words |
 | `end_roll` | the ending theme is sung, about 18-246 s | the original shows no lyrics; none needed |
 | `movie_01`, `v7_dragon`, `v7_tensei` | none found (music and effects) | none |
 | `fin` | silent | none |

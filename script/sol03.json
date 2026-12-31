@@ -2754,7 +2754,7 @@
    "sol03:09D97E"
   ],
   "jp": "ほっとけないわね",
-  "en": "Can't let this slide! Okaaay!",
+  "en": "Can't let this slide! All right!",
   "dup": "sol03:09D97E"
  },
  {
@@ -3895,7 +3895,7 @@
    "sol03:09F878"
   ],
   "jp": "うわーッ！　ま、魔物だ！",
-  "en": "Waaah! M-monsters!",
+  "en": "Waaah! A m-monster!",
   "dup": "sol03:09F868"
  },
  {
@@ -3906,7 +3906,7 @@
    "sol03:09F894"
   ],
   "jp": "いつの間に！\\E",
-  "en": "Where did they come from!?\\E",
+  "en": "Where'd it come from!?\\E",
   "dup": "sol03:09F868"
  },
  {
@@ -4414,7 +4414,7 @@
    "sol03:0A1004"
   ],
   "jp": "あの方は、先代様を超えるために",
-  "en": "That gentleman ought to be traveling from",
+  "en": "That person ought to be traveling from",
   "dup": "sol03:0A0FF6"
  },
  {
@@ -4425,7 +4425,7 @@
    "sol03:0A1026"
   ],
   "jp": "商売をしながら各地を旅されて",
-  "en": "land to land, doing business as he goes,",
+  "en": "land to land, doing business along the way,",
   "dup": "sol03:0A0FF6"
  },
  {
@@ -4436,7 +4436,7 @@
    "sol03:0A1046"
   ],
   "jp": "おるはずじゃ…さて、\\E",
-  "en": "to surpass the previous head. Now, then...\\E",
+  "en": "to surpass the previous master... Now, then...\\E",
   "dup": "sol03:0A0FF6"
  },
  {
@@ -4502,7 +4502,7 @@
    "sol03:0A10F8"
   ],
   "jp": "とある方が、旅先で集めたものを",
-  "en": "A certain gentleman means to have the things",
+  "en": "A certain person means to put the things they",
   "dup": "sol03:0A10EA"
  },
  {
@@ -4513,7 +4513,7 @@
    "sol03:0A111A"
   ],
   "jp": "ここで展示していく予定じゃで",
-  "en": "he collects on his travels put on display",
+  "en": "collect on their travels on display here.",
   "dup": "sol03:0A10EA"
  },
  {
@@ -4524,7 +4524,7 @@
    "sol03:0A113A"
   ],
   "jp": "まだ今は準備中といったところじゃな\\E",
-  "en": "here. We're still getting ready, you see.\\E",
+  "en": "We're still getting ready, you see.\\E",
   "dup": "sol03:0A10EA"
  },
  {
@@ -4612,7 +4612,7 @@
    "sol03:0A14DA"
   ],
   "jp": "あの方が、各地のギルドの仕事を請けて",
-  "en": "That gentleman is supposed to take",
+  "en": "That person is supposed to take on",
   "dup": "sol03:0A14DA"
  },
  {
@@ -4623,7 +4623,7 @@
    "sol03:0A1502"
   ],
   "jp": "ここに馬車を送ってくる",
-  "en": "on guild jobs in every land and",
+  "en": "guild jobs in every land and send",
   "dup": "sol03:0A14DA"
  },
  {
@@ -4634,7 +4634,7 @@
    "sol03:0A151C"
   ],
   "jp": "手はずなんじゃがなぁ～\\K",
-  "en": "send wagons back here, but, well...\\K",
+  "en": "wagons back here, but, well...\\K",
   "dup": "sol03:0A14DA"
  },
  {
@@ -8168,7 +8168,7 @@
    "sol03:0A6AE3"
   ],
   "jp": "よおし、この奥を探索するよっ！\\E",
-  "en": "Okaaay, let's go explore back there!\\E",
+  "en": "All right, let's go explore back there!\\E",
   "dup": "sol03:0A5B33"
  },
  {
@@ -8701,7 +8701,7 @@
    "sol03:0A7141"
   ],
   "jp": "巫女カティアの机がある\\E",
-  "en": "Here is the desk of the priestess Katia.\\E"
+  "en": "This is the priestess Katia's desk.\\E"
  },
  {
   "id": "sol03:0A7438",
@@ -9835,7 +9835,7 @@
    "sol03:0A89ED"
   ],
   "jp": "私たちと共に実を探す旅をしている仲間です",
-  "en": "A friend who is traveling with us to search",
+  "en": "A companion traveling with us to search",
   "dup": "sol03:0A89ED"
  },
  {
@@ -9846,7 +9846,7 @@
    "sol03:0A8A19"
   ],
   "jp": "自分でもなぜこのような姿をしているのか",
-  "en": "for the fruit. Even our friend doesn't",
+  "en": "for the fruit. Not even our little friend",
   "dup": "sol03:0A89ED"
  },
  {
@@ -9857,7 +9857,7 @@
    "sol03:0A8A43"
   ],
   "jp": "わからないそうなのですが…\\E",
-  "en": "know the reason for looking like this...\\E",
+  "en": "knows the reason for looking like this...\\E",
   "dup": "sol03:0A89ED"
  },
  {
@@ -13414,7 +13414,7 @@
    "sol03:0AC9C1"
   ],
   "jp": "神女カナ様も、",
-  "en": "Our oracle, Kana-sama, is also grieved",
+  "en": "Even our oracle, Kana-sama, is grieved",
   "dup": "sol03:0AC7B0"
  },
  {
@@ -14521,7 +14521,7 @@
    "sol03:0ADCED"
   ],
   "jp": "確かに、フォリアのせいで",
-  "en": "True, because of Folia...",
+  "en": "True, because of Folia... maybe that's",
   "dup": "sol03:0ADCED"
  },
  {
@@ -14532,7 +14532,7 @@
    "sol03:0ADD09"
   ],
   "jp": "世界樹の実が見つからないっていうのは",
-  "en": "we can't find the World Tree fruit.",
+  "en": "why we can't find the World Tree fruit.",
   "dup": "sol03:0ADCED"
  },
  {
@@ -17017,7 +17017,7 @@
    "sol03:0B092D"
   ],
   "jp": "フォリア様についているのですから",
-  "en": "and you're at Folia-sama's side.",
+  "en": "and you are at Folia-sama's side.",
   "dup": "sol03:0B0912"
  },
  {
@@ -17437,7 +17437,7 @@
    "sol03:0B0FA1"
   ],
   "jp": "あっ、あれっ！？",
-  "en": "Huh? Wha--!? But just now,",
+  "en": "Huh? W-wait a second!?",
   "dup": "sol03:0B0FA1"
  },
  {
@@ -17448,7 +17448,7 @@
    "sol03:0B0FB5"
   ],
   "jp": "さっき、向こうの部屋で……\\E",
-  "en": "in the other room...\\E",
+  "en": "Just now, in the other room...\\E",
   "dup": "sol03:0B0FA1"
  },
  {
@@ -18092,7 +18092,7 @@
    "sol03:0B1DDB"
   ],
   "jp": "風の巫女様…",
-  "en": "Priestess of the wind...",
+  "en": "The wind priestess...",
   "dup": "sol03:0B1DDB"
  },
  {
@@ -18103,7 +18103,7 @@
    "sol03:0B1DEB"
   ],
   "jp": "いや革命軍の一味でしたね！",
-  "en": "Ah, no, you were one of the rebels!",
+  "en": "Ah, no, you're one of the rebels!",
   "dup": "sol03:0B1DDB"
  },
  {
@@ -21723,7 +21723,7 @@
    "sol03:0B62BD"
   ],
   "jp": "夢じゃねえよ！",
-  "en": "This ain't a dream! Hey, you!",
+  "en": "This is no dream! Hey, you!",
   "dup": "sol03:0B62BD"
  },
  {
@@ -24730,7 +24730,7 @@
    "sol03:0B999C"
   ],
   "jp": "よっ、ここは道具屋だよ！",
-  "en": "Hey there, this is the tool shop!",
+  "en": "Hey there, this is the item shop!",
   "dup": "sol03:0B999C"
  },
  {
@@ -24983,7 +24983,7 @@
    "sol03:0B9D2A"
   ],
   "jp": "あっ、%PN07ねえちゃん！",
-  "en": "Ah, big sister %PN07!",
+  "en": "Ah, Big Sister %PN07!",
   "dup": "sol03:0B9D16"
  },
  {
@@ -30004,7 +30004,7 @@
    "sol03:0BFA36"
   ],
   "jp": "%Sひょっとして、あなたが風の神官ですか？",
-  "en": "%SMight you be the priest?"
+  "en": "%SAre you the wind priest?"
  },
  {
   "id": "sol03:0BFA62",
@@ -30034,7 +30034,7 @@
    "sol03:0BFAD8"
   ],
   "jp": "ひょっとして、あなたが風の神官ですか？\\E",
-  "en": "Might you be the priest of the wind?\\E"
+  "en": "Are you the wind priest, by any chance?\\E"
  },
  {
   "id": "sol03:0BFB16",
@@ -33039,7 +33039,7 @@
    "sol03:0C3B5F"
   ],
   "jp": "%Sここはあえて…",
-  "en": "%SWhat if we dared..."
+  "en": "%SWhat if we just don't..."
  },
  {
   "id": "sol03:0C3B97",
@@ -33089,7 +33089,7 @@
    "sol03:0C3CF8"
   ],
   "jp": "ここはあえて、",
-  "en": "What if we dared not",
+  "en": "What if we just don't",
   "dup": "sol03:0C3CF8"
  },
  {
@@ -33100,7 +33100,7 @@
    "sol03:0C3D0A"
   ],
   "jp": "見ないというのはどうだろう？\\E",
-  "en": "to look at it at all?\\E",
+  "en": "look at it at all?\\E",
   "dup": "sol03:0C3CF8"
  },
  {
@@ -44696,7 +44696,7 @@
    "sol03:0D2007"
   ],
   "jp": "大人しくして\\E",
-  "en": "Just settle down.\\E",
+  "en": "Just stand down.\\E",
   "dup": "sol03:0D189B"
  },
  {

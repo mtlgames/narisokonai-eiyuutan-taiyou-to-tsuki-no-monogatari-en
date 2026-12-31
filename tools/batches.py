@@ -14,8 +14,8 @@
                                                           script/keep_jp.txt line "id reason" (the one-command check)
     python -X utf8 tools/batches.py pairs bNNN ... --out FILE [--lang2 FIELD]   reviewer pairs file, +-2 context lines;
                                                           --lang2 also lists each entry's FIELD (the existing translation)
-    python -X utf8 tools/batches.py chapters [--synopsis docs/synopsis.md] [--out work/qa/story/chapters]
-                                                          one story-pass file per chapter, in story order
+    python -X utf8 tools/batches.py chapters [--out work/qa/story/chapters]
+                                                          one story-pass file per chapter, in play order (tools/chapters.py)
     python -X utf8 tools/batches.py fit "text" [--box GROUP | --id ID]   width per line against that box's limit;
                                                           --id: that entry's limit and every check, as check runs them
     python -X utf8 tools/batches.py terms                 names and term families in 2+ batches missing from glossary.md
@@ -33,7 +33,6 @@ import sys
 import units
 import windows
 from collections import Counter
-from fnmatch import fnmatch
 from functools import lru_cache
 from pathlib import Path
 
@@ -183,37 +182,6 @@ def width_problems(entry, en):
         return [f"over the {entry['max']} limit"]
     return windows.problems(entry, en, TOKEN) if entry.get("id", "").startswith(
         ("sol", "niko", "tables:", "eboot:", "sfo:")) else []
-
-
-def story(synopsis):
-    """[(chapter, [entries in story order])]: each `## heading` of the synopsis with a `scripts: GLOB ..` line (globs
-    under script/, in story order). Replace when chapters split inside one script file or follow a route table."""
-    out, heading, loaded = [], None, unit_docs()
-    for line in synopsis.read_text(encoding="utf-8").splitlines():
-        if line.startswith("## "):
-            heading = line[3:].strip()  # "Who is who" has no scripts line: no empty chapter to review
-        elif heading and line.lower().startswith("scripts:"):
-            out.append((heading, []))
-            for g in line.split(":", 1)[1].split():
-                # "sol00@2/8" is part 2 of 8, cut between events; "niko*" is every file so named
-                name, _, part = g.partition("@")
-                k, m = map(int, part.split("/")) if part else (1, 1)
-                for path, mine in loaded:
-                    if fnmatch(path.stem, name):
-                        out[-1][1].extend(cut(mine, k, m))
-    return out
-
-
-def cut(mine, k, m):
-    """Part k of m of a file's units, by length, never inside an event."""
-    total, seen, out, part, event = sum(len(u["jp"]) for u in mine), 0, [], 1, None
-    for u in mine:
-        if u["event"] != event:
-            part, event = min(m, seen * m // max(total, 1) + 1), u["event"]
-        seen += len(u["jp"])
-        if part == k:
-            out.append(u)
-    return out
 
 
 def unit_docs():
@@ -606,27 +574,6 @@ def pairs(names, out, lang2=None):
     return 0
 
 
-def chapters(synopsis, out):
-    """One file per chapter for the story pass, `>> id | speaker | JP` / EN in story order (story() maps them)."""
-    out.mkdir(parents=True, exist_ok=True)
-    placed, written = set(), set()
-    for n, (name, entries) in enumerate(story(synopsis), 1):
-        slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
-        path = out / f"{n:02d}_{slug}.txt"
-        rows = [f">> {entry_key(e)} | {e.get('speaker', '')} | {e['jp']}\n   {e.get('en', '')}\n" for e in entries if e.get("jp")]
-        path.write_text("".join(rows) + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
-        placed |= {entry_key(e) for e in entries}
-        written.add(path.name)
-    lost = [k for k, e in index().items() if e.get("jp") and k not in placed]
-    stray = sorted(p.name for p in out.glob("*.txt") if p.name not in written)
-    print(f"{len(written)} chapters in {out}")
-    if stray:
-        print(f"warning: old chapter files not written this run: {stray[:8]}")
-    if lost:
-        print(f"{len(lost)} entries in no chapter (add `scripts:` globs to {synopsis}): {lost[:8]}")
-    return 1 if lost or not written else 0
-
-
 def fit(text, box=None, key=None):
     """Dry run for translators: width per line against the limit of an entry in that box; with key, that entry's
     own limit and every check problems() runs (codes, glossary, stub against its JP), as check would see it."""
@@ -692,7 +639,8 @@ def main(argv):
         box, key = opt(args, "--box"), opt(args, "--id")
         return fit(" ".join(args), box, key)
     if cmd == "chapters":
-        return chapters(ROOT / opt(args, "--synopsis", "docs/synopsis.md"), ROOT / opt(args, "--out", "work/qa/story/chapters"))
+        import chapters  # it reads the script through this module
+        return chapters.write(ROOT / opt(args, "--out", "work/qa/story/chapters"))
     if cmd == "pairs":
         out, lang2 = opt(args, "--out"), opt(args, "--lang2")
         if not out or not args:

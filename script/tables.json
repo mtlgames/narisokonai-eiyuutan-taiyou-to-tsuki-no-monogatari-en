@@ -6386,7 +6386,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "木の香りと程よい%K揺れで安らげる馬車",
-  "en": "Relaxing wagon with%Kwood scent and sway",
+  "en": "Wood-scented wagon%Kwith a gentle sway",
   "bytes": 59
  },
  {
@@ -9734,7 +9734,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "強そうな敵から%K攻撃してもらう",
-  "en": "Please attack the%Kstrong ones first",
+  "en": "Have them attack%Kstrong foes first",
   "bytes": 59
  },
  {
@@ -9842,7 +9842,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "弱そうな敵から%K攻撃してもらう",
-  "en": "Please attack the%Kweak ones first",
+  "en": "Have them attack%Kweak foes first",
   "bytes": 59
  },
  {
@@ -10112,7 +10112,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "装備している武器で%K攻撃をしてもらう",
-  "en": "Please attack with%Kequipped weapons",
+  "en": "Have them attack%Kwith their weapons",
   "bytes": 59
  },
  {
@@ -10157,7 +10157,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "援護して！",
-  "en": "Cover me!",
+  "en": "Cover us!",
   "bytes": 59
  },
  {
@@ -10274,7 +10274,7 @@
   "storage": "u8",
   "encoding": "cp932",
   "jp": "リーダーを守って%Kもらうようにする",
-  "en": "Please protect%Kthe leader",
+  "en": "Have them protect%Kthe leader",
   "bytes": 59
  },
  {

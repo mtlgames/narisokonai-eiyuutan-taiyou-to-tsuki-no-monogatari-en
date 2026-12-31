@@ -1,4 +1,4 @@
-"""Independent reviews by the review agent (docs/decisions.md D8: codex), and the gate over them.
+"""Independent reviews by the review agent (AGENT; docs/decisions.md D13), and the gate over them.
 
     python -X utf8 tools/review.py batch b052+b053 b054 ...   review merged batches (+ joins batches in one report):
                                                   work/review/<b052+b053>.txt (pairs) and .md (report)
@@ -31,7 +31,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "work/review"
 STORY = ROOT / "work/qa/story"
 WAIVED = ROOT / "docs/review-waived.tsv"
-AGENT = "codex"
+AGENT = "antigravity:gemini-4-neon-high"
 ID = re.compile(r"(?:sol|niko|tables|eboot|plate|sfo)[0-9]*:[^\s|`*,;]+")
 
 
@@ -58,7 +58,7 @@ def prompt(brief, name, text, kind):
     return "\n\n".join([
         "Everything you need is in this message; you need no tools and no files. Your last message must be the complete report.",
         read(brief), "# glossary.md\n" + rulings(), "# Glossary terms in this text\n" + "\n".join(items),
-        read("docs/style-reference.md"), read("docs/synopsis.md").split("## Quest log")[0], f"# {kind}: {name}\n{text}"])
+        read("docs/style-reference.md"), read("docs/synopsis.md"), f"# {kind}: {name}\n{text}"])
 
 
 def review(group):
@@ -154,9 +154,10 @@ def reported():
 
 
 def lines_of(folder, name):
-    """[(heading, English)] of a chapter file."""
+    """[(id, heading, English)] of a chapter file, repeated lines (`=`) too; id and English are empty for a label."""
     lines = (STORY / folder / f"{name}.txt").read_text(encoding="utf-8").splitlines()
-    return [(a, b.strip()) for a, b in zip(lines, lines[1:]) if a.startswith(">> ")]
+    return [(a[3:].split(" | ")[0], a, b.strip()) if a.startswith((">> ", "=  ")) else ("", a, "")
+            for a, b in zip(lines, lines[1:]) if a.startswith((">> ", "=  ", "-- ", "## "))]
 
 
 def limits(keys):
@@ -172,25 +173,25 @@ def limits(keys):
 
 def recheck(name):
     """A second look at a corrected chapter: the earlier findings and the lines they name, and every line changed since."""
-    before = {a.split(" | ")[0]: (a, b) for a, b in lines_of("seen", name)}
+    before = {key: (a[3:], b) for key, a, b in lines_of("seen", name) if key}
     now = lines_of("chapters", name)
     old = findings(STORY / "reports" / f"{name}.md")
     again = STORY / "rechecks" / f"{name}.md"
     if again.exists():
         old |= findings(again)
-    changed = {i for i, (a, b) in enumerate(now)
-               if before.get(a.split(" | ")[0]) != (a, b) or a.split(" | ")[0].removeprefix(">> ") in old}
+    changed = {i for i, (key, a, b) in enumerate(now) if key and (before.get(key) != (a[3:], b) or key in old)}
     if not changed:
         print(f"{name}: nothing changed")
         return True
     text, last = [], -1
-    for i in sorted({j for c in changed for j in range(max(0, c-2), min(len(now), c+3))}):
+    for i in sorted({j for c in changed for j in range(max(0, c-3), min(len(now), c+3))}):
         if i != last+1:
             text.append("...")
         last = i
-        text += [now[i][0], f"   now: {now[i][1]}"]
+        key, heading, english_ = now[i]
+        text += [heading, f"   now: {english_}"] if key else [heading]
         if i in changed:
-            text.append(f"   was: {before.get(now[i][0].split(' | ')[0], ('', '(new)'))[1]}")
+            text.append(f"   was: {before.get(key, ('', '(new)'))[1]}")
     message = prompt("docs/story-recheck-brief.md", name, "\n".join(
         ["## The earlier findings", *old.values(), "", "## Limits on these lines", *limits(old), "",
          "## Changed lines", *text]), "Corrected chapter")

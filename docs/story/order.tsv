@@ -1,0 +1,117 @@
+# Play order of the story files for the story pass (tools/batches.py chapters). Columns: chapter, file, scene, starts.
+# A start is an event number, or six hex digits: a place inside an event that mixes scenes. Its part runs to the file's next start
+# listed anywhere here, in storage order, so nothing can fall out. Worked out from docs/story/*.md and tbl/flow.tsv.
+Quest log and first side quests	sol00	Quest log, system lines, the gentleman's past, the clumsy helper, smith Bargival, the Fire guild	1520
+Galiaria side quests	sol00	Cooks' fan club, the artist, wish branches, the gem engraver, Dan's two children, the bar tab, the mad bomber	246
+Galiaria side quests: the Balganique elder to the border	sol00	The elder's vase, the lost pet, Alfred's crush, supplies for the border	310
+Wind side quests	sol00	Panini's letter and the side quests of the Wind guild	575
+Clinic, Hunters' Village and other side quests	sol00	Wanted thief, phantom thief, lighthouse, broken wagon, furs, flowers, Roll's mother, Croque's demon	539
+Lilyavan side quests	sol00	Dahliadil guild and the side quests of Lilyavan	2
+Iron-Arm Weed	sol00	Danish's father, then Cornet's father	620
+Elen side quests and guild	sol00	Elen guild and the side quests of Elen; Bread's quest	1514
+Elen side quests: old folk, lovers, wizards	sol00	The old man in the woods, Julia and Robert, the magic university, Savarin's quest	465
+Prologue: Danish	sol00	Danish arrives in Lilyavan and takes on the delivery to Kidra	899
+Prologue: Danish	sol00	Kidra takes Danish for the hero Graham; he accepts	0C2C71
+Prologue: Danish	sol00	The north gate: is he ready?	955
+Prologue: Danish	sol00	The dragon; the real Graham; the voice of the heart; the feast	0C7455
+Prologue: Danish	sol00	Dahliadil: Pudding ambushes "Graham"	0A618E
+Prologue: Cornet	sol00	Cornet arrives in Lilyavan	900
+Prologue: Cornet	sol00	The queue at the gate, Bread, the two children	0A43FA
+Prologue: Cornet	sol00	At the guild door without a license	98
+Prologue: Cornet	sol00	The search: the weapon shop and Graham	0B3B58
+Prologue: Cornet	sol00	The harbor, the children, the giant octopus, Graham	0AF5DA
+Prologue: Cornet	sol00	Back at the guild with the license	0A893B
+Prologue: the Sun Sword	sol00	The twins at the guild: asking them along (both routes)	4
+Prologue: the Sun Sword	sol00	Folia explains the job at the Tree Temple	0BD0F7
+Prologue: the Sun Sword	sol00	The World Tree Shrine: the sword breaks, the floor gives way	099539
+Prologue: the Sun Sword	sol00	The sanctuary ghost, the chest, the tiny creature, the first fruit monster	32
+Prologue: the Sun Sword	sol00	Fruits fall from the World Tree; the creature gets a name	09E7AD
+Prologue: the Sun Sword	sol00	Kidra after the fall: the path at the spring	906
+Prologue: the Sun Sword	sol00	Dahliadil after the fall: Bread on guard	0B2220
+Prologue: the Sun Sword	sol00	The audience: Jokia, Tilis and Folia	0B9A39
+Prologue: the Sun Sword	sol00	Companions, the wagon, the leader	0B80E6
+Prologue: the Sun Sword	sol00	Setting sail for Galiaria	0AE2A7
+Dahliadil and Kidra: town talk	sol00	Leftover debug menu	981
+Dahliadil and Kidra: town talk	sol00	Name prompts for the companions	914
+Dahliadil and Kidra: town talk	sol00	Signposts and the road	09DE57
+Dahliadil and Kidra: town talk	sol00	Adventurers in the guild	0A0314
+Dahliadil and Kidra: town talk	sol00	Inn, streets and gate of Dahliadil	926 0A9597
+Dahliadil and Kidra: town talk	sol00	Harbor	0AED46
+Dahliadil and Kidra: town talk	sol00	Weapon shop, tavern, temple road	0B4395
+Dahliadil and Kidra: town talk	sol00	Tree Temple	0B8E0B 0BF8A7
+Dahliadil and Kidra: town talk	sol00	Kidra Village and the Adventurers' Tower	0C1676 0C3EB3 0C4A4B 0C8939
+Fire	sol01	Arrival in Galiaria, the border gate, the haughty woman	726 29 43
+Fire	sol01	Balganique: the priestess Panini dismisses Savarin; the temple is closed	925 870
+Fire	sol01	At the inn: the priest Holto	897
+Fire	sol01	Savarin is looking for work (alone, or with Panini courting her)	874 0AB6B5
+Fire	sol01	Way A to stand the heat: buying a Water Charm	994
+Fire	sol01	Way B to stand the heat: the Sea Helm through the mine, with Savarin	28 871 09CE3E
+Mount Dongalion	sol01	Too hot without protection; Panini in trouble; the dragon and Graham; the tainted fruit	924
+Mount Dongalion	sol01	The audience with Camilla	0A88C5
+Mount Dongalion	sol01	Panini begs for another chance	875
+Mount Dongalion	sol01	Leaving Galiaria by ship	960
+Mount Dongalion	sol01	Town talk	888 09D545
+Mount Dongalion	sol01	The wagon and monster museum	1438
+Water	sol02	The dry river; Liuresia; the water seller	909 915 0AA5E2
+Water	sol02	The Water Temple: priest Aranei, oracle Nasha	0AF9D3
+Water	sol02	Calabaran Harbor: the kind merchant and his wagon	1536
+Water	sol02	The Lost Woods: the water seller has the wagon; Folia is back; he asks to join	6
+Water	sol02	Back at the Water Temple: who stopped the water?	0B426B
+Water	sol02	The oracle opens the underground lake	911
+The sunken ship and the sea	sol02	The dry water source	951 920
+The sunken ship and the sea	sol02	The sunken ship and its ghosts; the tainted fruit; the water returns	37
+The sunken ship and the sea	sol02	The oracle's thanks: the Earth Armor	0B2684
+The sunken ship and the sea	sol02	Setting sail for Falfvert; Folia at sea; the World Tree tilts	1546
+The sunken ship and the sea	sol02	Town talk, Adventurers' Tower	941 34 15 1008 0B625F 1547
+Wind	sol03	Fransonia: the girl with the glasses	0C80D2
+Wind	sol03	The gate of the Wind Temple; the priestess Katia	5
+Wind	sol03	The priest Zelf and the oracle Kana	136
+Wind: the deserter and the false Folia	sol03	Quarrel at night: whom to believe	2024
+Wind: the deserter and the false Folia	sol03	Next morning, version A: a companion has left with the Earth Armor	1982
+Wind: the deserter and the false Folia	sol03	Next morning, version B: the false Folia; finding the real one; judging Roll	0B36BB 955
+Wind: the deserter and the false Folia	sol03	Version A goes on: Roll at the inn, the black market, the armor back	0C0B1F 0BAED1
+Wind: the rebels	sol03	The fortress door	989
+Wind: the rebels	sol03	Katia sneaks about	0A2453
+Wind: the rebels	sol03	Katia's room and the skull	1548
+Wind: the rebels	sol03	On the desktop: alarm traps and the quiz door	979 163 977
+Wind: the rebels	sol03	The store of tainted fruit	978
+Wind: the rebels	sol03	The Blood Oath Dagger	138 09B0A0 1614
+Wind: the rebels	sol03	Showing Katia the dagger	0B1219
+Wind: the rebels	sol03	The dragon at the fortress gate	09F70C
+Wind: the rebels	sol03	The fortress: Katia and Auguste (event 1692: the bad ending)	173
+Wind: after the fortress	sol03	Report to Zelf; the fortune slip	32 0B0637
+Wind: after the fortress	sol03	Who reads the slip: every way ends at the Land of Twilight	0C39EC
+Wind: after the fortress	sol03	Back to Lilyavan	1999
+Wind: after the fortress	sol03	Town talk of Fransonia, Zantoff and the Wind Temple	803 61 0B28E0 0B08A0 0C0715 0C910B 09FAD7
+Wind: after the fortress	sol03	Museum, books, leader's tutorial, Hunters' Village	1985 1003 2023
+The way to the Land of Twilight	sol04	Back in Dahliadil: Holto at the Tree Temple; the Arrow of Light	14
+The way to the Land of Twilight	sol04	By ship to Valda	2044 39
+The way to the Land of Twilight	sol04	Talking of vampires	18
+The way to the Land of Twilight	sol04	The scholar at the Moon Temple: Croque	0A38EC
+The way to the Land of Twilight	sol04	Climbing down	1010
+The way to the Land of Twilight	sol04	The statue at the sealed door	0D3BCB
+The Land of Twilight	sol04	The vampires and King Altair; what the plague was	1047
+The Land of Twilight	sol04	The World Tree's root: the pure fruit	140
+Valda	sol04	The pure fruit reaches Dahliadil	0BC9C2 1734
+Valda	sol04	At the gate of the Moon Temple	26
+Valda	sol04	Zelf comes to help; Holto demands the fruit	0AC662
+Valda	sol04	The Moon oracle's coffin	0A555B
+Valda	sol04	Leaving the Moon Temple	0B3953
+Valda	sol04	Town talk	36 965 1318 0BEBAF 123
+Villages in the time of Twilight	sol04	Talk in the lands above and in the village at the hole	2045 2090
+The four blessings	sol05	Water is not ready yet	26
+The four blessings	sol05	The Tree's blessing	2321
+The four blessings	sol05	The Fire Temple in disguise; Camilla's blessing (before or after Wind)	24 1091 2352
+The four blessings	sol05	The Wind Temple: Kana's blessing (before or after Fire)	0DFB05
+Graham	sol05	The Water Temple again: the fruit is tainted; Graham, his confession and his death	29 1024
+Graham	sol05	The Lunar Eclipse Mirror: what the Spirit must do	2353
+The last ceremony	sol05	The Moon Temple; who tainted the fruit; Zelf	999
+Rebirth and farewells	sol05	The cornerstone of the rebirth	2336
+Rebirth and farewells	sol05	Farewells and endings, one per hero	64
+The world before the rebirth	sol05	Dahliadil and Lilyavan	2348 1004 0B5473
+The world before the rebirth	sol05	Other towns	164 0C05DF 992 0DA2B1 1092 0DC37E 2358 2324
+Battle and party comments	niko*		
+System text, tables and name plates	eboot		
+System text, tables and name plates	tables		
+System text, tables and name plates	plates		
+System text, tables and name plates	sfo		

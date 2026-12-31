@@ -63,7 +63,7 @@
    "sol01:097230"
   ],
   "jp": "でることになったの\\K",
-  "en": "to find an unspoiled World Tree fruit.\\K",
+  "en": "to find an untainted World Tree fruit.\\K",
   "dup": "sol01:0971E6"
  },
  {
@@ -3083,7 +3083,7 @@
    "sol01:09B64A"
   ],
   "jp": "%S『心の声』とは何だ？",
-  "en": "%SThe 'voice of the heart'?"
+  "en": "%S'The voice of the heart'?"
  },
  {
   "id": "sol01:09B67E",
@@ -3169,7 +3169,7 @@
    "sol01:09B794"
   ],
   "jp": "『心の声』とは何だ？\\E",
-  "en": "The 'voice of the heart'? What is that?\\E"
+  "en": "'The voice of the heart'? What is that?\\E"
  },
  {
   "id": "sol01:09B81A",
@@ -3448,7 +3448,7 @@
    "sol01:09BC62"
   ],
   "jp": "だが、そんなことを言っていられるのも今だけだ\\E",
-  "en": "But you won't be saying that for long.\\E",
+  "en": "But you won't be so carefree for long.\\E",
   "dup": "sol01:09BC32"
  },
  {
@@ -7040,7 +7040,7 @@
    "sol01:0A0B96"
   ],
   "jp": "%Sう～ん　性格がキツそうな子だな…",
-  "en": "%SHmm, quite the temper..."
+  "en": "%SHmm, you seem a bit mean."
  },
  {
   "id": "sol01:0A0BBC",
@@ -7133,7 +7133,7 @@
    "sol01:0A0D70"
   ],
   "jp": "う～ん　性格がキツそうな子だな…",
-  "en": "Hmm, quite the temper, by the look",
+  "en": "Hmm, you seem a bit mean, miss... Not that I",
   "dup": "sol01:0A0D70"
  },
  {
@@ -7144,7 +7144,7 @@
    "sol01:0A0D94"
   ],
   "jp": "嫌いじゃないが、一緒に旅するのはちょっとな…\\E",
-  "en": "of you... Not that I dislike that,\nbut traveling together? Well...\\E",
+  "en": "dislike that, but traveling together? Well...\\E",
   "dup": "sol01:0A0D70"
  },
  {
@@ -14328,7 +14328,7 @@
    "sol01:0A8D3D"
   ],
   "jp": "いえそんな！　畏れ多いことです…！\\E",
-  "en": "Oh, please, no! That is far\nmore than we deserve...!\\E"
+  "en": "Oh, please, no! You mustn't\nhumble yourself before us...!\\E"
  },
  {
   "id": "sol01:0A8D83",
@@ -16580,7 +16580,7 @@
    "sol01:0AB769"
   ],
   "jp": "だ・か・ら♪\\K",
-  "en": "And so, my dear♪\\K"
+  "en": "And so...♪\\K"
  },
  {
   "id": "sol01:0AB77B",
@@ -18961,7 +18961,7 @@
    "sol01:0AE105"
   ],
   "jp": "“ご協力”とは！　これはこれはありがたい",
-  "en": "\"Cooperation,\" you say! My, my, how gracious",
+  "en": "\"Cooperation,\" you say! Why, how gracious",
   "dup": "sol01:0AE105"
  },
  {
@@ -19120,7 +19120,7 @@
    "sol01:0AE3A3"
   ],
   "jp": "%S尊大だった？　そりゃあ失礼しました",
-  "en": "%SOh, was that arrogant?"
+  "en": "%SWere we arrogant? Sorry."
  },
  {
   "id": "sol01:0AE3E1",
@@ -19162,7 +19162,7 @@
    "sol01:0AE45D"
   ],
   "jp": "尊大だった？　そりゃあ失礼しました\\E",
-  "en": "Oh, was that arrogant? Well, pardon us!\\E"
+  "en": "Were we arrogant? Sorry about that.\\E"
  },
  {
   "id": "sol01:0AE4B9",
@@ -19370,7 +19370,7 @@
    "sol01:0AE871"
   ],
   "jp": "これは失礼しました",
-  "en": "My apologies.",
+  "en": "My apologies. I'll be more",
   "dup": "sol01:0AE871"
  },
  {
@@ -19381,7 +19381,7 @@
    "sol01:0AE887"
   ],
   "jp": "以後気をつけます\\E",
-  "en": "I'll be more careful in future.\\E",
+  "en": "careful in the future.\\E",
   "dup": "sol01:0AE871"
  },
  {

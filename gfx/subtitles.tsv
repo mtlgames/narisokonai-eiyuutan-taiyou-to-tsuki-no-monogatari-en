@@ -1,4 +1,6 @@
 # Subtitles for voiced movies that had none (tools/movie_subtitles.py). Columns: movie, start, end (seconds, of the voice),
 # speaker, JP as heard, EN (the wording of the same lines in script/: sol00:0AFB3F, sol00:0AFAFB). A line stays at least 1 s.
+# "Huh?": the voice is heard at 11.7-12.2 s; the child is not in the picture (docs/re/graphics.md, Voices).
 v7_tako	5.2	7.4	Cornet	見つけたわよ！　そこの悪ガキ二人！	Found you, you two brats!
 v7_tako	8.0	10.1	the children	わああ！　見つかった！	Waaah! They found us...!
+v7_tako	11.7	13.0	a child (?)	ありゃ？	Huh?

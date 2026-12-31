@@ -8,6 +8,7 @@ Small things to settle in phase 7 (its gate wants every box ticked). The story p
 - [ ] Stat labels, 10 cells (tables:0533F0 0533FB 0535B7 0535C8): "Magic Atk", "Magic Def" -> Magic Attack, Magic Defense.
 - [ ] Menu tabs, 9 cells, and headings, 10 cells (tables:052F1F 0530F2 0531B5 0532A7 0532ED): "Arrow", "Team", "Orders" -> Arrow of Light, Team Skill, Register Orders.
 - [ ] Image button, 6 cells (tables:0533C6): "Image" -> Switch Image.
+- [ ] Item name, 20 cells (tables:04F077; glossary.md too): "Camilla Autograph" -> Camilla-sama's Autograph, as the dialogue says (D1, D11).
 - [ ] EBOOT labels in 3-byte slots (eboot:08941820 0894182C 088F767C): "Mag", "Res", "Shd" -> Magic Attack, Magic Defense, Shield. Needs the string moved and its references patched.
 - [ ] EBOOT short labels: 08944450 "Team" (Team Skill), 08944164 "Leader" (Leader Skill), 08944190 "Call" (Call Allies), 088F6100 "Pending" (Unsolved), 088F61D4 "Unknown" (Not learned).
 
@@ -18,6 +19,7 @@ Small things to settle in phase 7 (its gate wants every box ticked). The story p
 ## To see in the game
 
 - [ ] sol03:0B08A0 keeps the original's stray % ("%%P0"): does a % show?
+- [ ] eboot:088F3610 keeps the original's stray % ("%v%"): does "%v% is corrupt." draw a % or read "% i" as a number? If it does, drop the %.
 - [ ] Field buttons (texture 1636_0) with the circle icon drawn over them, and the 1648_0 messages (their sprite cells were not found; 14-pixel rows assumed).
 - [ ] tex01.pak.gz grows because edited textures are stored uncompressed: does it still load?
 - [ ] sol00:02D5D2 - The Spirit suggests collecting the reward after Alfred leaves - The honorific departs from the Spirit's established bare-name voice - Alfred's gone off already, so let's go get our reward at the guild!
@@ -33,23 +35,15 @@ Small things to settle in phase 7 (its gate wants every box ticked). The story p
 - [ ] sol04:09B7E8 - Muffin begins his declaration of love at first sight - The choice ends on the nearly meaningless "when I", giving little indication of the romantic option - %PN09-sama, I fell...
 - [ ] sol02:0B85D0 - Danish and Cornet immediately propose pursuing the kidnappers - "Chase Folia" makes Folia sound like the fleeing culprit - We have to go after her!
 - [ ] sol02:0B866A - Danish and Cornet immediately propose pursuing the kidnappers - Match the revised choice - We have to go after her!
-- [ ] sol02:0BCBE4 - Muffin sympathizes with Folia's loneliness - The Japanese explicitly uses Folia-san here, but the English style reference assigns Muffin Folia-sama - Folia-sama, how lonely...
-- [ ] sol02:0BCD02 - Muffin sympathizes with Folia's loneliness - Match his prescribed form of address and the revised choice - Folia-sama, how lonely... you must have been all this time.
 - [ ] sol04:0ADF54 - Roll praises Cornet - The missing exclamation point makes this one response noticeably flatter than Roll's other praise choices. - Good job, %PN05-chan!
 - [ ] sol04:0AE34C - Roll enthusiastically backs Pudding's hunch - The choice reads as a disconnected cheer for Pudding instead of the beginning of Roll's reassurance at 0B06A1. - Yeaaah! %PN06-chan's...
 - [ ] sol04:0BC36D - Holto insists the vampires have died out without their food - Making "food" explicit would strengthen the later joke when the heroes realize they qualify as 'food' themselves. - Hmph! What is there to fear!? Fresh blood is their food, and they have been sealed away without it for 15 long years! Surely they have died out by now!
-- [ ] sol04:0BE70E - Jokia explains what qualifies the fruit to sprout - The opening misreads the fruit as an introductory "In truth," leaving two successive pronouns without a clear subject in this optional explanation. - Only with the Moon oracle's blessing does the fruit earn the right to sprout into a World Tree. Without that blessing, it will never grow into one.
 - [ ] sol05:0B3221 - Bread boasts that the priest regretted picking a fight - Repeating "sorry" and "regretted" makes his suave boast unnecessarily labored. - Heh. We made him sorry. He picked the wrong people to mess with.
 - [ ] sol05:0B6C8E - The senior adventurer wants to start over with his junior partner - "My junior" sounds unnatural and weakens the reciprocal partner gag at 0B6F21. - I'm going to take my junior partner on a journey and start over from scratch... Honestly, where's that scatterbrain wandered off to now!?
 - [ ] sol04:0C4EC8 - Savarin respectfully acknowledges Folia's efforts before instructing the leader - "You have my respect" sounds like a fresh declaration of esteem rather than the knight's customary greeting. - Folia-sama, thank you for your tireless efforts! %PN10, in my absence, never let down your guard. See that you protect Folia-sama well.
 - [ ] sol05:0D5BAA - Bread suggests stepping outside - Restore his easy conversational delivery and match the choice. - He gives me the creeps... How about we step outside for a little fresh air?
-- [ ] sol00:017A88 - Ingredient acquired - "Another" assumes a previous ingredient has been collected, which the Japanese leaves open - Ingredient! GOT iiiit!
-- [ ] sol00:017CD3 - For now, ingredient acquired - The same assumption could contradict the first pickup - For now... Ingredient! GOT iiiiiit!
-- [ ] sol00:017E24 - Hooray, ingredient acquired - The same assumption could contradict the first pickup - We did it! Ingredient! GOT iiiit!
-- [ ] sol00:06A28C - Down the stairs and away from the port - The added choice opening makes the leader repeat the entire direction, switching from "port" to "harbor" mid-thought. - Down, away from the port... We take the stairs......
 - [ ] sol03:0986CD - The intruders could have avoided meeting the guardian by standing still - The imperative followed by a past counterfactual makes the first version of the puzzle hint awkward - Fools! If you'd kept still, we'd never have met!
 - [ ] sol03:0A749E - Zelf wishes Panini success in finding the World Tree fruit - The opening exchange uses "the fruit" before establishing the term in this scene - Not at all! Please, think nothing of it. To have been of help is our greatest joy. I pray with all my heart that you find the World Tree fruit.
-- [ ] sol03:0A89ED - Folia introduces the Spirit as a traveling companion who cannot explain its own appearance - Repeating "friend" makes Folia sound unnaturally detached from someone she treats affectionately - A dear friend who's traveling with us in search of the World Tree fruit. Even our little friend doesn't know why, well... why this is how things are...
 - [ ] sol05:0CD325 - The Spirit repeats that he had fun six times - The past tense restores the farewell echo, but two repetitions are missing - It was fun it was fun it was fun it was fun it was fun it was fun
 - [ ] `eboot:088F63E4` - Fond of cats - "Catty" suggests spitefulness and loses the animal-loving characterization. - Cat-Loving
 - [ ] `eboot:088F63EC` - Fond of dogs - "Doggy" describes resemblance rather than affection. - Dog-Loving
