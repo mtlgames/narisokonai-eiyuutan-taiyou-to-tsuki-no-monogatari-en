@@ -1,5 +1,9 @@
 # Playtest bugs
 
+## 2027-01-01 - reported by the user (ROM 16304684, v1.0 patch)
+
+- [x] (fixed in 693ab9fa: `tools/pmf.py` keeps each movie's own sequence header, timing and IDR frames; all five edited movies play to the end in the PPSSPP app, `tools/movieplay.py`) The New Game movie is cut short: PPSSPP 2.0.2 ended it at the first re-encoded GOP (frame 303 of 1308), because x264's sequence header differs from the original's. `v7_tako` was cut the same way; `v7_op_w`, `v7_title` and `end_roll` had the same fault. The headless QA build plays such movies on, so QA missed it
+
 ## 2026-12-31 - ch1_danish (ROM fff15d5d09bb, evidence `work/playtest/ch1_danish-bugs`)
 
 - [x] (fixed in 16304684: shortened `tables:0532CD`/`0532D7` to `Front`/`Back`, verified clear of portrait icon and slot highlight in-game) step 0029 - text - Tactics > Formation menu - "Front Row" is overlapped and partially covered by the first party slot's character icon (hiding "ow"), and "Back Row" overlaps the slot highlight - "Front Row" / "Back Row"

@@ -11,7 +11,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - GUI keys: `python -X utf8 tools/guikeys.py` (proves tools/ppsspp takes keyboard input; takes the foreground for ~3 s)
 - Warp:     `python -X utf8 tools/debug/warp.py SCRIPT EVENT`; all scenes `tools/debug/regen.py`; any line `tools/debug/show.py SCRIPT:OFFSET` (docs/re/debug.md). Never ask the user to play to a scene
 - Text:     `python -X utf8 tools/phase6.py` (all text, review and graphics gates, ~20 s); fix lines with `tools/batches.py fix FILE --since none` (id<TAB>English), then `tools/echo.py`; story chapters in play order: `tools/chapters.py`, stale ones: `tools/review.py recheck CHAPTER` (steps in docs/status.md)
-- Graphics: `python -X utf8 tools/gfx.py check`; movies `tools/movies.py build|check` (output in gfx/out/, not in git)
+- Graphics: `python -X utf8 tools/gfx.py check`; movies `tools/movies.py build|check` (output in gfx/out/, not in git), then after any movie change `tools/movieplay.py` (plays them to the end in the PPSSPP app, 90 s to 6 min; the headless build hides cut movies)
 - Release:  `python -X utf8 tools/release.py` (phase 9; patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/skill.py clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Fresh clone: `git config core.hooksPath tools/hooks`, then `python tools/skill.py fetch_emu.py ppsspp` and `... ppsspp-headless`

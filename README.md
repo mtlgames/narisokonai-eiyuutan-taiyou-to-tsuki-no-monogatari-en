@@ -26,7 +26,7 @@ Apply the `.xdelta` patch from the release zip to your own **unmodified** Japane
 - **CRC32:** `33D1F040`
 - **MD5:** `bf29e158973c5c08eaa49534ce5065ae`
 - **SHA-1:** `164ff21b00b460062ca3254a5a204c29ad9014d0`
-- **Patched ISO (v1.0):** `718,430,208` bytes, CRC32 `8AFD8D83`, SHA-1 `16304684a1900b06aafa85075a20bd0441589ad6`
+- **Patched ISO (v1.0):** `718,430,208` bytes, CRC32 `FDF8A9AD`, SHA-1 `693ab9fa01e1271e1ba544b318496b62944c477e`
 
 ```sh
 xdelta3 -d -s "Narisokonai Eiyuutan - Taiyou to Tsuki no Monogatari.iso" Narisokonai_Eiyuutan_EN_v1.0.xdelta narisokonai_en.iso

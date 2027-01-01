@@ -10,6 +10,8 @@ pictures (GOP) that open with an IDR frame and a 0xBF index packet, and ATRAC3pl
 openings, 21 to 49 in end_roll. Only GOPs with a changed frame are encoded again; their data goes into the same packs, so
 the movie keeps its size and all other packs keep their bytes. Pictures stay in the movie's own YUV: a pixel nobody
 touches reaches the encoder as it was.
+A movie has one sequence header (SPS) from start to end, and the new pictures keep it, with the original's timing (SEI) and
+IDR frames: PPSSPP 2.0.2 ends a movie at a GOP with another SPS (the QA build of PPSSPPHeadless plays on).
 (Container code after twinkle-crusaders-starlit-brave-en tools/pmf.py; new here: frames over 64 KB in the index, GOPs of
 changing length, decoding a range of frames.)"""
 import functools
@@ -26,8 +28,9 @@ import numpy as np
 HDR, PACK, W, H, FPS = 0x800, 2048, 480, 272, "30000/1001"
 PTS_FRAMES = (16, 32, 48)
 CRF = 15, 44                    # the best quality ever used (better only grows the patch), and the worst tried
-X264 = ("profile=main:level=2.1:ref=1:bframes=0:keyint=600:min-keyint=600:scenecut=0:aud=1:nal-hrd=vbr:pic-struct=1"
+X264 = ("profile=main:level=2.1:ref=1:bframes=0:keyint=600:min-keyint=600:scenecut=0:aud=1"
         ":no-8x8dct=1:weightp=0:colorprim=smpte170m:transfer=smpte170m:colormatrix=smpte170m:threads=1")
+SLICE, IDR, SEI, SPS, PPS, AUD = 1, 5, 6, 7, 8, 9       # NAL unit types
 
 
 def pts_of(b):
@@ -171,33 +174,140 @@ def frame_count(pmf):
     return sum(not line.startswith(b"#") for line in r.stdout.splitlines())
 
 
-def drop_version(unit):
-    """An access unit without x264's version string (SEI type 5)."""
-    at = [m.start() - (m.start() > 0 and unit[m.start() - 1] == 0) for m in re.finditer(b"\0\0\1", unit)]
-    parts = [unit[a:b] for a, b in zip(at, at[1:] + [len(unit)])]
-    return b"".join(p for p in parts if not (p.lstrip(b"\0")[1] & 31 == 6 and p.lstrip(b"\0")[2] == 5))
+class Bits:
+    """Reads the fields of a NAL unit."""
+    def __init__(self, nal):
+        raw = nal.replace(b"\0\0\3", b"\0\0")
+        self.text, self.at = bin(int.from_bytes(b"\1" + raw, "big"))[3:], 8     # behind the NAL's own byte
+
+    def u(self, n):
+        self.at += n
+        return int(self.text[self.at - n:self.at], 2)
+
+    def ue(self):
+        zeros = self.text.index("1", self.at) - self.at
+        self.at += zeros
+        return self.u(zeros + 1) - 1
 
 
-def encode(frames, crf, tune=None):
-    """Access units of the I420 frames as one GOP."""
+def nals(unit):
+    """The NAL units of an access unit, without start codes."""
+    return [n.rstrip(b"\0") for n in unit.split(b"\0\0\1") if n.rstrip(b"\0")]
+
+
+def kind(nal):
+    return nal[0] & 31
+
+
+def sequence(sps):
+    """(bits of a frame number, bit/s, buffer size in bits) of a Main profile SPS; the last two None without an HRD."""
+    b = Bits(sps)
+    profile = b.u(24) >> 16
+    b.ue()
+    frame_bits = b.ue() + 4
+    if profile != 77 or b.ue() != 2:            # the picture order has no bits of its own in a slice
+        raise ValueError("another kind of SPS")
+    b.ue(), b.u(1), b.ue(), b.ue()
+    if b.u(1) != 1 or b.u(2) & 1 or not b.u(1):
+        raise ValueError("an SPS with fields or cropping, or without VUI")
+    if b.u(1) and b.u(8) == 255:
+        b.u(32)
+    if b.u(1):
+        b.u(1)
+    if b.u(1) and b.u(5) & 1:
+        b.u(24)
+    if b.u(1):
+        b.ue(), b.ue()
+    if b.u(1):
+        b.u(65)
+    if not b.u(1):
+        return frame_bits, None, None
+    b.ue()
+    rate, size = b.u(4) + 6, b.u(4) + 4
+    return frame_bits, (b.ue() + 1) << rate, (b.ue() + 1) << size
+
+
+def reslice(nal, was, bits, idr_id):
+    """A slice of x264 with a frame number of `bits` bits (it had `was`) and the IDR number idr_id. The header changes
+    its length, so the picture data, which starts on a whole byte, is moved."""
+    b = Bits(nal)
+    b.ue()
+    intra = b.ue() % 5 == 2
+    b.ue()
+    head, number = b.text[8:b.at], b.u(was)
+    head += format(number, f"0{bits}b")
+    if kind(nal) == IDR:
+        b.ue()
+        code = bin(idr_id + 1)[2:]
+        head += "0" * (len(code) - 1) + code
+    rest = b.at
+    if not intra and b.u(2):
+        raise ValueError("a slice with its own references")
+    if b.u(2 if kind(nal) == IDR else 1):
+        raise ValueError("a slice that marks references")
+    if not intra:
+        b.ue()                                  # cabac_init_idc
+    b.ue()                                      # slice_qp_delta
+    if b.ue() != 1:
+        b.ue(), b.ue()                          # the deblocking filter's offsets
+    head += b.text[rest:b.at]
+    head += "1" * (-len(head) % 8)
+    body = b.text[b.at + -b.at % 8:]
+    raw = b"".join(int(t, 2).to_bytes(len(t) // 8, "big") for t in (head, body))
+    return bytes([1 << 5 | kind(nal)]) + re.sub(b"\0\0(?=[\0-\3])", b"\0\0\3", raw)
+
+
+def idr_number(nal, bits):
+    b = Bits(nal)
+    b.ue(), b.ue(), b.ue(), b.u(bits)
+    return b.ue()
+
+
+def dress(units, old):
+    """x264's pictures in the original's access units: its SPS and SEI, x264's PPS and slices."""
+    first = {kind(n): n for n in nals(units[0])}
+    sps = next(n for n in nals(old[0]) if kind(n) == SPS)
+    was, bits, out = sequence(first[SPS])[0], sequence(sps)[0], []
+    for unit, model in zip(units, old, strict=True):
+        new, = (n for n in nals(unit) if kind(n) in (SLICE, IDR))
+        parts = []
+        for n in nals(model):
+            if kind(n) in (SLICE, IDR):
+                if kind(n) != kind(new):
+                    raise ValueError("an IDR frame in another place")
+                parts.append(reslice(new, was, bits, idr_number(n, bits) if kind(n) == IDR else 0))
+            elif kind(n) != PPS:
+                parts.append(n)
+            elif not out:                       # one PPS for the GOP; the original may change it on the way
+                parts.append(first[PPS])
+        out.append(b"\0" + b"".join(b"\0\0\1" + p for p in parts))
+    return out
+
+
+def encode(frames, crf, old, tune=None):
+    """Access units of the I420 frames as one GOP, in place of the access units `old`."""
+    models = [nals(u) for u in old]
+    _, rate, size = sequence(next(n for n in models[0] if kind(n) == SPS))
+    keys = "+".join(f"eq(n,{i})" for i, m in enumerate(models) if any(kind(n) == IDR for n in m))
     with tempfile.TemporaryDirectory() as tmp:
         out = Path(tmp) / "v.264"
         ffmpeg("-f", "rawvideo", "-pix_fmt", "yuv420p", "-s", f"{W}x{H}", "-r", FPS, "-i", "-", "-c:v", "libx264",
-               "-preset", "veryslow", *(("-tune", tune) if tune else ()), "-crf", str(crf), "-maxrate", "3000k",
-               "-bufsize", "3000k", "-x264-params", X264, "-f", "h264", str(out),
-               input=np.ascontiguousarray(frames).tobytes())
-        units = [drop_version(u) for u in access_units(out.read_bytes())]
+               "-preset", "veryslow", *(("-tune", tune) if tune else ()), "-crf", str(crf), "-maxrate", str(rate),
+               "-bufsize", str(size), "-force_key_frames", f"expr:{keys}", "-forced-idr", "1",
+               "-x264-params", X264, "-f", "h264", str(out), input=np.ascontiguousarray(frames).tobytes())
+        units = access_units(out.read_bytes())
     if len(units) != len(frames):
         raise ValueError(f"{len(units)} access units for {len(frames)} frames")
-    return units
+    return dress(units, old)
 
 
 def fit(old, frames, tune=None):
     """(new packs of a GOP, crf): the best quality of the CRF range that fits the old packs."""
+    models = access_units(video(old))
     low, high, best = *CRF, None
     while low < high:
         crf = low if best is None and low == CRF[0] else (low + high) // 2      # the best often fits at once
-        data = refill(old, encode(frames, crf, tune))
+        data = refill(old, encode(frames, crf, models, tune))
         if data:
             best, high = data, crf
         else:
@@ -253,6 +363,11 @@ def problems(old, new):
         at += n
     if len(units) != at or frame_count(new) != at:
         bad.append("frames are missing")
+    for i, pair in enumerate(zip(access_units(video(a)), units)):
+        x, y = ([(kind(n), b"" if kind(n) in (SLICE, IDR) else n) for n in nals(u) if kind(n) != PPS] for u in pair)
+        if x != y:
+            bad.append(f"frame {i}: another sequence header, timing or frame type (players stop there)")
+            break
     return bad
 
 
